@@ -270,6 +270,387 @@
    ],
    "n": 22
   },
+  "Boeing": {
+   "rows": [],
+   "n": 0
+  },
+  "Danaher": {
+   "rows": [
+    [
+     "/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692",
+     "Product Management & Marketing Intern (Summer 2027 Intern)",
+     "Logan, Utah, United States",
+     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692",
+     "title_exclude",
+     "marketing",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509",
+     "Firmware Engineer Co-op",
+     "Indianapolis, Indiana, United States",
+     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509",
+     "title_exclude",
+     "firmware engineer",
+     {
+      "posted": "2026-11-06",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Vista-California-United-States/Software-Engineering-Intern_R1315719",
+     "Software Engineering Intern",
+     "Vista, California, United States",
+     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Vista-California-United-States/Software-Engineering-Intern_R1315719",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Chaska-Minnesota-United-States/Software-Engineering-Intern_R1318747",
+     "Software Engineering Intern",
+     "Chaska, Minnesota, United States",
+     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Chaska-Minnesota-United-States/Software-Engineering-Intern_R1318747",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Vista-California-United-States/Hardware-Engineering-Intern_R1315720",
+     "Hardware Engineering Intern",
+     "Vista, California, United States",
+     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Vista-California-United-States/Hardware-Engineering-Intern_R1315720",
+     "title_exclude_unless",
+     "hardware",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 5
+  },
+  "Flowserve": {
+   "rows": [],
+   "n": 0
+  },
+  "KLA": {
+   "rows": [
+    [
+     "/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1",
+     "Optical Systems Engineering Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1",
+     "title_exclude_unless",
+     "optical",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1",
+     "Software Applications Engineering Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Software-Engineering-Intern_2641572-1",
+     "Software Engineering Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern_2641572-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-2",
+     "Electrical Engineering Intern",
+     "Ann Arbor, MI",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-2",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Electrical-Engineering-Intern_2641972-1",
+     "Electrical Engineering Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Electrical-Engineering-Intern_2641972-1",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1",
+     "Machine Learning Engineer Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1",
+     "title_exclude",
+     "machine learning",
+     {
+      "posted": "2026-11-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
+     "Software Engineer (AI/ML) Intern",
+     "2 Locations (Austin TX)",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Software-Engineer-Intern_2642721-1",
+     "Software Engineer Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineer-Intern_2642721-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129-1",
+     "Software Engineering Intern \u2013 AI/ML for Diagnostics & Calibration",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705-2",
+     "Optical Engineering Intern",
+     "Ann Arbor, MI",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705-2",
+     "title_exclude_unless",
+     "optical",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Optical-Engineer-Intern_2641712-1",
+     "Optical Engineer Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Optical-Engineer-Intern_2641712-1",
+     "title_exclude_unless",
+     "optical",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2",
+     "Algorithm Engineering Intern (AI, Computer Vision & Software Engineering)",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1",
+     "Software Engineering Intern (C++, Unix)",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 13
+  },
+  "Booz Allen Hamilton": {
+   "rows": [
+    [
+     "/job/McLean-VA/University--AI-RAN-Telecommunications-Engineer-Intern_R0253024",
+     "University, AI RAN Telecommunications Engineer Intern",
+     "McLean, VA",
+     "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--AI-RAN-Telecommunications-Engineer-Intern_R0253024",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482",
+     "Design and Verification Engineer Intern",
+     "Beavercreek, OH",
+     "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482",
+     "title_exclude_unless",
+     "verification",
+     {
+      "posted": "2026-11-05",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Beavercreek-OH/University---Summer-2027-Electronic-Warfare-FPGA-Engineering-Intern_R0248465-1",
+     "University - Spring 2027 Electronic Warfare FPGA Engineering Intern",
+     "Beavercreek, OH",
+     "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/University---Summer-2027-Electronic-Warfare-FPGA-Engineering-Intern_R0248465-1",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
+  "Teledyne FLIR": {
+   "rows": [
+    [
+     "/job/US---Huntsville-AL/EADSIM-Software-Engineering-Intern--Summer-2027-_REQ36667",
+     "EADSIM Software Engineering Intern (Summer 2027)",
+     "US - Huntsville, AL",
+     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-Software-Engineering-Intern--Summer-2027-_REQ36667",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36193",
+     "NHRC Software Engineering Internship (Summer 2027)",
+     "US - Huntsville, AL",
+     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36193",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36194-2",
+     "NHRC Software Engineering Internship (Summer 2027)",
+     "US - Huntsville, AL",
+     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36194-2",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
+  "Trimble": {
+   "rows": [
+    [
+     "/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210",
+     "AI Software Developer Engineer in Test Intern",
+     "US - OR, Lake Oswego",
+     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/US---CO-Westminster/Workplace-Experience-Data-and-Automation-Intern_R58488-1",
+     "Workplace Experience Data and Automation Intern",
+     "US - CO, Westminster",
+     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Workplace-Experience-Data-and-Automation-Intern_R58488-1",
+     "title_exclude",
+     "workplace experience",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/US---OH-Dayton/AI-Automation-Intern_R58148",
+     "AI Automation Intern",
+     "2 Locations (US   OH Dayton)",
+     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/AI-Automation-Intern_R58148",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-06",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/US---CO-Westminster/Hardware-Software-Testing-Intern_R57677-1",
+     "Hardware/Software Testing Intern",
+     "3 Locations (US   CO Westminster)",
+     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Hardware-Software-Testing-Intern_R57677-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/US---CO-Westminster/Software-Engineering-Intern_R57676",
+     "Software Engineering Intern",
+     "7 Locations (US   CO Westminster)",
+     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Engineering-Intern_R57676",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-03",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 5
+  },
   "Relativity Space": {
    "rows": [],
    "n": 0
@@ -301,18 +682,6 @@
      }
     ],
     [
-     "8042094003",
-     "Ground Systems Engineering Intern Spring 2027",
-     "Middle River, MD",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/8042094003",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-11-02",
-      "first_seen": ""
-     }
-    ],
-    [
      "8007204003",
      "Ground Systems Engineering Intern Spring 2027",
      "Stennis Space Center, MS",
@@ -321,6 +690,18 @@
      "spring 2027",
      {
       "posted": "2026-10-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8042094003",
+     "Ground Systems Engineering Intern Spring 2027",
+     "Middle River, MD",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/8042094003",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-11-02",
       "first_seen": ""
      }
     ],
@@ -2628,10 +3009,6 @@
    ],
    "n": 10
   },
-  "Boeing": {
-   "rows": [],
-   "n": 0
-  },
   "Caterpillar": {
    "rows": [],
    "n": 0
@@ -3078,71 +3455,6 @@
     ]
    ],
    "n": 9
-  },
-  "Danaher": {
-   "rows": [
-    [
-     "/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692",
-     "Product Management & Marketing Intern (Summer 2027 Intern)",
-     "Logan, Utah, United States",
-     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692",
-     "title_exclude",
-     "marketing",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509",
-     "Firmware Engineer Co-op",
-     "Indianapolis, Indiana, United States",
-     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509",
-     "title_exclude",
-     "firmware engineer",
-     {
-      "posted": "2026-11-06",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Vista-California-United-States/Software-Engineering-Intern_R1315719",
-     "Software Engineering Intern",
-     "Vista, California, United States",
-     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Vista-California-United-States/Software-Engineering-Intern_R1315719",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Chaska-Minnesota-United-States/Software-Engineering-Intern_R1318747",
-     "Software Engineering Intern",
-     "Chaska, Minnesota, United States",
-     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Chaska-Minnesota-United-States/Software-Engineering-Intern_R1318747",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Vista-California-United-States/Hardware-Engineering-Intern_R1315720",
-     "Hardware Engineering Intern",
-     "Vista, California, United States",
-     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Vista-California-United-States/Hardware-Engineering-Intern_R1315720",
-     "title_exclude_unless",
-     "hardware",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 5
   },
   "Xylem": {
    "rows": [],
@@ -3929,18 +4241,6 @@
      }
     ],
     [
-     "/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951",
-     "Module Engineer PhD Intern New 2027",
-     "US, Oregon, Hillsboro",
-     "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951",
-     "description_exclude",
-     "phd-only title",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
      "/job/US-Oregon-Hillsboro/Process-Integration-Development-Engineer-PhD-Intern-New-2027_JR0287977",
      "Process Integration Development Engineer PhD Intern New 2027",
      "US, Oregon, Hillsboro",
@@ -4041,6 +4341,18 @@
      "Module Engineering PhD Intern - Wet Etch",
      "US, Oregon, Hillsboro",
      "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineering-PhD-Intern---Wet-Etch_JR0287047",
+     "description_exclude",
+     "phd-only title",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951",
+     "Module Engineer PhD Intern New 2027",
+     "US, Oregon, Hillsboro",
+     "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951",
      "description_exclude",
      "phd-only title",
      {
@@ -5569,10 +5881,6 @@
    ],
    "n": 2
   },
-  "Flowserve": {
-   "rows": [],
-   "n": 0
-  },
   "Graco": {
    "rows": [
     [
@@ -6030,167 +6338,6 @@
   "ResMed": {
    "rows": [],
    "n": 0
-  },
-  "KLA": {
-   "rows": [
-    [
-     "/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1",
-     "Optical Systems Engineering Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1",
-     "title_exclude_unless",
-     "optical",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1",
-     "Software Applications Engineering Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Software-Engineering-Intern_2641572-1",
-     "Software Engineering Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern_2641572-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-2",
-     "Electrical Engineering Intern",
-     "Ann Arbor, MI",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-2",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Electrical-Engineering-Intern_2641972-1",
-     "Electrical Engineering Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Electrical-Engineering-Intern_2641972-1",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1",
-     "Machine Learning Engineer Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1",
-     "title_exclude",
-     "machine learning",
-     {
-      "posted": "2026-11-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
-     "Software Engineer (AI/ML) Intern",
-     "2 Locations (Austin TX)",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Software-Engineer-Intern_2642721-1",
-     "Software Engineer Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineer-Intern_2642721-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129-1",
-     "Software Engineering Intern \u2013 AI/ML for Diagnostics & Calibration",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705-2",
-     "Optical Engineering Intern",
-     "Ann Arbor, MI",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705-2",
-     "title_exclude_unless",
-     "optical",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Optical-Engineer-Intern_2641712-1",
-     "Optical Engineer Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Optical-Engineer-Intern_2641712-1",
-     "title_exclude_unless",
-     "optical",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2",
-     "Algorithm Engineering Intern (AI, Computer Vision & Software Engineering)",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1",
-     "Software Engineering Intern (C++, Unix)",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 13
   },
   "Tokyo Electron US": {
    "rows": [],
@@ -7659,47 +7806,6 @@
     ]
    ],
    "n": 8
-  },
-  "Booz Allen Hamilton": {
-   "rows": [
-    [
-     "/job/McLean-VA/University--AI-RAN-Telecommunications-Engineer-Intern_R0253024",
-     "University, AI RAN Telecommunications Engineer Intern",
-     "McLean, VA",
-     "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--AI-RAN-Telecommunications-Engineer-Intern_R0253024",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482",
-     "Design and Verification Engineer Intern",
-     "Beavercreek, OH",
-     "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482",
-     "title_exclude_unless",
-     "verification",
-     {
-      "posted": "2026-11-05",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Beavercreek-OH/University---Summer-2027-Electronic-Warfare-FPGA-Engineering-Intern_R0248465-1",
-     "University - Spring 2027 Electronic Warfare FPGA Engineering Intern",
-     "Beavercreek, OH",
-     "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/University---Summer-2027-Electronic-Warfare-FPGA-Engineering-Intern_R0248465-1",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
   },
   "Parsons": {
    "rows": [],
@@ -14585,47 +14691,6 @@
    ],
    "n": 5
   },
-  "Teledyne FLIR": {
-   "rows": [
-    [
-     "/job/US---Huntsville-AL/EADSIM-Software-Engineering-Intern--Summer-2027-_REQ36667",
-     "EADSIM Software Engineering Intern (Summer 2027)",
-     "US - Huntsville, AL",
-     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-Software-Engineering-Intern--Summer-2027-_REQ36667",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36193",
-     "NHRC Software Engineering Internship (Summer 2027)",
-     "US - Huntsville, AL",
-     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36193",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36194-2",
-     "NHRC Software Engineering Internship (Summer 2027)",
-     "US - Huntsville, AL",
-     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36194-2",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
-  },
   "Draper Laboratory": {
    "rows": [
     [
@@ -17909,71 +17974,6 @@
    "rows": [],
    "n": 0
   },
-  "Trimble": {
-   "rows": [
-    [
-     "/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210",
-     "AI Software Developer Engineer in Test Intern",
-     "US - OR, Lake Oswego",
-     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/US---CO-Westminster/Workplace-Experience-Data-and-Automation-Intern_R58488-1",
-     "Workplace Experience Data and Automation Intern",
-     "US - CO, Westminster",
-     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Workplace-Experience-Data-and-Automation-Intern_R58488-1",
-     "title_exclude",
-     "workplace experience",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/US---OH-Dayton/AI-Automation-Intern_R58148",
-     "AI Automation Intern",
-     "2 Locations (US   OH Dayton)",
-     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/AI-Automation-Intern_R58148",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-06",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/US---CO-Westminster/Hardware-Software-Testing-Intern_R57677-1",
-     "Hardware/Software Testing Intern",
-     "3 Locations (US   CO Westminster)",
-     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Hardware-Software-Testing-Intern_R57677-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/US---CO-Westminster/Software-Engineering-Intern_R57676",
-     "Software Engineering Intern",
-     "7 Locations (US   CO Westminster)",
-     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Engineering-Intern_R57676",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-03",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 5
-  },
   "Autodesk": {
    "rows": [],
    "n": 0
@@ -18539,54 +18539,6 @@
   "Qualcomm": {
    "rows": [
     [
-     "446720737089",
-     "Embedded Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720737089",
-     "title_exclude_unless",
-     "embedded",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740529",
-     "Software Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740529",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740636",
-     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740636",
-     "title_exclude_unless",
-     "cyber",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740540",
-     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740540",
-     "title_exclude",
-     "citizenship required",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
      "446720740637",
      "Wireless Systems Engineering Internship - Summer 2027",
      "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Santa Clara, California, United States of America",
@@ -18635,6 +18587,54 @@
      }
     ],
     [
+     "446720737089",
+     "Embedded Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720737089",
+     "title_exclude_unless",
+     "embedded",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740529",
+     "Software Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740529",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740525",
+     "Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | New York City, New York, United States of America | Raleigh, North Carolina, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740525",
+     "title_exclude",
+     "machine learning",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740636",
+     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740636",
+     "title_exclude_unless",
+     "cyber",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
      "446720741668",
      "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
      "San Diego, California, United States of America",
@@ -18647,12 +18647,12 @@
      }
     ],
     [
-     "446720740525",
-     "Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | New York City, New York, United States of America | Raleigh, North Carolina, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740525",
+     "446720740540",
+     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740540",
      "title_exclude",
-     "machine learning",
+     "citizenship required",
      {
       "posted": "2026-09-18",
       "first_seen": ""
