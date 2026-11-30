@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "companies": {
   "AtkinsRealis": {
    "rows": [
@@ -270,387 +270,6 @@
    ],
    "n": 22
   },
-  "Boeing": {
-   "rows": [],
-   "n": 0
-  },
-  "Danaher": {
-   "rows": [
-    [
-     "/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692",
-     "Product Management & Marketing Intern (Summer 2027 Intern)",
-     "Logan, Utah, United States",
-     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692",
-     "title_exclude",
-     "marketing",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509",
-     "Firmware Engineer Co-op",
-     "Indianapolis, Indiana, United States",
-     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509",
-     "title_exclude",
-     "firmware engineer",
-     {
-      "posted": "2026-11-06",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Vista-California-United-States/Software-Engineering-Intern_R1315719",
-     "Software Engineering Intern",
-     "Vista, California, United States",
-     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Vista-California-United-States/Software-Engineering-Intern_R1315719",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Chaska-Minnesota-United-States/Software-Engineering-Intern_R1318747",
-     "Software Engineering Intern",
-     "Chaska, Minnesota, United States",
-     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Chaska-Minnesota-United-States/Software-Engineering-Intern_R1318747",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Vista-California-United-States/Hardware-Engineering-Intern_R1315720",
-     "Hardware Engineering Intern",
-     "Vista, California, United States",
-     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Vista-California-United-States/Hardware-Engineering-Intern_R1315720",
-     "title_exclude_unless",
-     "hardware",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 5
-  },
-  "Flowserve": {
-   "rows": [],
-   "n": 0
-  },
-  "KLA": {
-   "rows": [
-    [
-     "/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1",
-     "Optical Systems Engineering Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1",
-     "title_exclude_unless",
-     "optical",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1",
-     "Software Applications Engineering Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Software-Engineering-Intern_2641572-1",
-     "Software Engineering Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern_2641572-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-2",
-     "Electrical Engineering Intern",
-     "Ann Arbor, MI",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-2",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Electrical-Engineering-Intern_2641972-1",
-     "Electrical Engineering Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Electrical-Engineering-Intern_2641972-1",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1",
-     "Machine Learning Engineer Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1",
-     "title_exclude",
-     "machine learning",
-     {
-      "posted": "2026-11-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
-     "Software Engineer (AI/ML) Intern",
-     "2 Locations (Austin TX)",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Software-Engineer-Intern_2642721-1",
-     "Software Engineer Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineer-Intern_2642721-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129-1",
-     "Software Engineering Intern \u2013 AI/ML for Diagnostics & Calibration",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705-2",
-     "Optical Engineering Intern",
-     "Ann Arbor, MI",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705-2",
-     "title_exclude_unless",
-     "optical",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Optical-Engineer-Intern_2641712-1",
-     "Optical Engineer Intern",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Optical-Engineer-Intern_2641712-1",
-     "title_exclude_unless",
-     "optical",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2",
-     "Algorithm Engineering Intern (AI, Computer Vision & Software Engineering)",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1",
-     "Software Engineering Intern (C++, Unix)",
-     "Milpitas, CA",
-     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 13
-  },
-  "Booz Allen Hamilton": {
-   "rows": [
-    [
-     "/job/McLean-VA/University--AI-RAN-Telecommunications-Engineer-Intern_R0253024",
-     "University, AI RAN Telecommunications Engineer Intern",
-     "McLean, VA",
-     "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--AI-RAN-Telecommunications-Engineer-Intern_R0253024",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482",
-     "Design and Verification Engineer Intern",
-     "Beavercreek, OH",
-     "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482",
-     "title_exclude_unless",
-     "verification",
-     {
-      "posted": "2026-11-05",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Beavercreek-OH/University---Summer-2027-Electronic-Warfare-FPGA-Engineering-Intern_R0248465-1",
-     "University - Spring 2027 Electronic Warfare FPGA Engineering Intern",
-     "Beavercreek, OH",
-     "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/University---Summer-2027-Electronic-Warfare-FPGA-Engineering-Intern_R0248465-1",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
-  },
-  "Teledyne FLIR": {
-   "rows": [
-    [
-     "/job/US---Huntsville-AL/EADSIM-Software-Engineering-Intern--Summer-2027-_REQ36667",
-     "EADSIM Software Engineering Intern (Summer 2027)",
-     "US - Huntsville, AL",
-     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-Software-Engineering-Intern--Summer-2027-_REQ36667",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36193",
-     "NHRC Software Engineering Internship (Summer 2027)",
-     "US - Huntsville, AL",
-     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36193",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36194-2",
-     "NHRC Software Engineering Internship (Summer 2027)",
-     "US - Huntsville, AL",
-     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36194-2",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
-  },
-  "Trimble": {
-   "rows": [
-    [
-     "/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210",
-     "AI Software Developer Engineer in Test Intern",
-     "US - OR, Lake Oswego",
-     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/US---CO-Westminster/Workplace-Experience-Data-and-Automation-Intern_R58488-1",
-     "Workplace Experience Data and Automation Intern",
-     "US - CO, Westminster",
-     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Workplace-Experience-Data-and-Automation-Intern_R58488-1",
-     "title_exclude",
-     "workplace experience",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/US---OH-Dayton/AI-Automation-Intern_R58148",
-     "AI Automation Intern",
-     "2 Locations (US   OH Dayton)",
-     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/AI-Automation-Intern_R58148",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-06",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/US---CO-Westminster/Hardware-Software-Testing-Intern_R57677-1",
-     "Hardware/Software Testing Intern",
-     "3 Locations (US   CO Westminster)",
-     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Hardware-Software-Testing-Intern_R57677-1",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/US---CO-Westminster/Software-Engineering-Intern_R57676",
-     "Software Engineering Intern",
-     "7 Locations (US   CO Westminster)",
-     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Engineering-Intern_R57676",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-03",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 5
-  },
   "Relativity Space": {
    "rows": [],
    "n": 0
@@ -706,10 +325,10 @@
      }
     ],
     [
-     "7987020003",
+     "7984943003",
      "Manufacturing Engineering Intern Spring 2027",
-     "Middle River, MD",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
+     "Long Beach, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
      "title_exclude",
      "spring 2027",
      {
@@ -718,10 +337,10 @@
      }
     ],
     [
-     "7984943003",
+     "7987020003",
      "Manufacturing Engineering Intern Spring 2027",
-     "Long Beach, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+     "Middle River, MD",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
      "title_exclude",
      "spring 2027",
      {
@@ -2488,7 +2107,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -2500,7 +2119,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -2512,7 +2131,7 @@
      "title_exclude_unless",
      "avionics",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -2524,7 +2143,7 @@
      "title_exclude_unless",
      "embedded",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -2536,7 +2155,7 @@
      "title_exclude_unless",
      "fpga",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -2548,7 +2167,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-15",
+      "posted": "2026-11-16",
       "first_seen": ""
      }
     ],
@@ -2560,7 +2179,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-11",
+      "posted": "2026-11-12",
       "first_seen": ""
      }
     ],
@@ -2572,7 +2191,7 @@
      "title_exclude",
      "spring",
      {
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "first_seen": ""
      }
     ],
@@ -2584,7 +2203,7 @@
      "title_exclude",
      "spring 2027",
      {
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "first_seen": ""
      }
     ],
@@ -2596,7 +2215,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -2608,7 +2227,7 @@
      "title_exclude_unless",
      "rf",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -2620,19 +2239,7 @@
      "title_exclude",
      "january",
      {
-      "posted": "2026-10-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/US-MA-CAMBRIDGE-BBN01--10--50-Moulton-St--MOULTON-B2/Hardware-Electrical-Engineering-Co-Op--Spring-2027-_01883598",
-     "Hardware Electrical Engineering Co-Op (Spring 2027)",
-     "US-MA-CAMBRIDGE-BBN01 ~ 10 & 50 Moulton St ~ MOULTON B2",
-     "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN01--10--50-Moulton-St--MOULTON-B2/Hardware-Electrical-Engineering-Co-Op--Spring-2027-_01883598",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "",
+      "posted": "2026-10-31",
       "first_seen": ""
      }
     ],
@@ -2779,6 +2386,18 @@
       "posted": "",
       "first_seen": ""
      }
+    ],
+    [
+     "/job/US-MA-CAMBRIDGE-BBN01--10--50-Moulton-St--MOULTON-B2/Hardware-Electrical-Engineering-Co-Op--Spring-2027-_01883598",
+     "Hardware Electrical Engineering Co-Op (Spring 2027)",
+     "US-MA-CAMBRIDGE-BBN01 ~ 10 & 50 Moulton St ~ MOULTON B2",
+     "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN01--10--50-Moulton-St--MOULTON-B2/Hardware-Electrical-Engineering-Co-Op--Spring-2027-_01883598",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
     ]
    ],
    "n": 25
@@ -2793,7 +2412,7 @@
      "title_exclude_unless",
      "electronics",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -2805,7 +2424,7 @@
      "title_exclude_unless",
      "electronics",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -2817,7 +2436,7 @@
      "title_exclude_unless",
      "electronics",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -2829,7 +2448,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -2841,7 +2460,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -2853,7 +2472,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -2865,7 +2484,7 @@
      "title_exclude",
      "skillbridge",
      {
-      "posted": "2026-11-12",
+      "posted": "2026-11-13",
       "first_seen": ""
      }
     ],
@@ -2877,7 +2496,7 @@
      "title_exclude",
      "skillbridge",
      {
-      "posted": "2026-11-12",
+      "posted": "2026-11-13",
       "first_seen": ""
      }
     ]
@@ -2918,7 +2537,7 @@
      "title_exclude_unless",
      "structural",
      {
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "first_seen": ""
      }
     ],
@@ -2930,7 +2549,7 @@
      "title_exclude",
      "devops",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -3009,6 +2628,10 @@
    ],
    "n": 10
   },
+  "Boeing": {
+   "rows": [],
+   "n": 0
+  },
   "Caterpillar": {
    "rows": [],
    "n": 0
@@ -3027,7 +2650,7 @@
      "title_exclude_unless",
      "business",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -3039,7 +2662,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -3051,7 +2674,7 @@
      "title_exclude",
      "supply chain",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -3063,7 +2686,7 @@
      "description_exclude",
      "phd-only title",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -3075,7 +2698,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-11-13",
+      "posted": "2026-11-14",
       "first_seen": ""
      }
     ],
@@ -3087,7 +2710,7 @@
      "title_exclude",
      "machine learning",
      {
-      "posted": "2026-11-10",
+      "posted": "2026-11-11",
       "first_seen": ""
      }
     ],
@@ -3099,7 +2722,7 @@
      "title_exclude_unless",
      "electronics",
      {
-      "posted": "2026-10-30",
+      "posted": "2026-10-31",
       "first_seen": ""
      }
     ],
@@ -3276,7 +2899,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -3288,7 +2911,7 @@
      "title_exclude_unless",
      "network",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -3300,7 +2923,7 @@
      "title_exclude",
      "data engineer",
      {
-      "posted": "2026-11-20",
+      "posted": "2026-11-21",
       "first_seen": ""
      }
     ],
@@ -3312,7 +2935,7 @@
      "title_exclude",
      "chief",
      {
-      "posted": "2026-11-13",
+      "posted": "2026-11-14",
       "first_seen": ""
      }
     ],
@@ -3324,7 +2947,7 @@
      "title_exclude_unless",
      "power delivery",
      {
-      "posted": "2026-11-10",
+      "posted": "2026-11-11",
       "first_seen": ""
      }
     ],
@@ -3353,7 +2976,7 @@
      "description_exclude",
      "undergrad-only title",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -3365,7 +2988,7 @@
      "title_exclude_unless",
      "environmental health",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -3377,7 +3000,7 @@
      "description_exclude",
      "undergrad-only title",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -3389,7 +3012,7 @@
      "description_exclude",
      "undergrad-only title",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -3456,6 +3079,71 @@
    ],
    "n": 9
   },
+  "Danaher": {
+   "rows": [
+    [
+     "/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692",
+     "Product Management & Marketing Intern (Summer 2027 Intern)",
+     "Logan, Utah, United States",
+     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Logan-Utah-United-States/Product-Management---Marketing-Intern--Summer-2027-Intern-_R1317692",
+     "title_exclude",
+     "marketing",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509",
+     "Firmware Engineer Co-op",
+     "Indianapolis, Indiana, United States",
+     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Indianapolis-Indiana-United-States/Firmware-Engineer-Co-op_R1321509",
+     "title_exclude",
+     "firmware engineer",
+     {
+      "posted": "2026-11-07",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Vista-California-United-States/Software-Engineering-Intern_R1315719",
+     "Software Engineering Intern",
+     "Vista, California, United States",
+     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Vista-California-United-States/Software-Engineering-Intern_R1315719",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Chaska-Minnesota-United-States/Software-Engineering-Intern_R1318747",
+     "Software Engineering Intern",
+     "Chaska, Minnesota, United States",
+     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Chaska-Minnesota-United-States/Software-Engineering-Intern_R1318747",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Vista-California-United-States/Hardware-Engineering-Intern_R1315720",
+     "Hardware Engineering Intern",
+     "Vista, California, United States",
+     "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Vista-California-United-States/Hardware-Engineering-Intern_R1315720",
+     "title_exclude_unless",
+     "hardware",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 5
+  },
   "Xylem": {
    "rows": [],
    "n": 0
@@ -3470,7 +3158,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -3482,7 +3170,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -3494,7 +3182,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -3506,7 +3194,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -3518,7 +3206,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ]
@@ -3539,7 +3227,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -3551,7 +3239,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-11",
+      "posted": "2026-11-12",
       "first_seen": ""
      }
     ],
@@ -3657,6 +3345,18 @@
   "Micron": {
    "rows": [
     [
+     "/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871",
+     "Intern - Product Development AI",
+     "Boise, ID - Main Site",
+     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-30",
+      "first_seen": ""
+     }
+    ],
+    [
      "/job/Boise-ID---Main-Site/Intern---EUV---Materials-Lithography_JR108053",
      "Intern - EUV & Materials Lithography",
      "Boise, ID - Main Site",
@@ -3664,7 +3364,7 @@
      "title_exclude",
      "lithography",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -3676,7 +3376,7 @@
      "title_exclude",
      "yield enhancement",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -3688,7 +3388,7 @@
      "title_exclude_unless",
      "hardware",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -3700,7 +3400,7 @@
      "title_exclude",
      "advanced packaging",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -3712,7 +3412,7 @@
      "title_exclude_unless",
      "dram",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -3724,7 +3424,7 @@
      "title_exclude",
      "ai engineer",
      {
-      "posted": "2026-11-13",
+      "posted": "2026-11-14",
       "first_seen": ""
      }
     ],
@@ -3736,7 +3436,7 @@
      "title_exclude_unless",
      "device engineer",
      {
-      "posted": "2026-11-13",
+      "posted": "2026-11-14",
       "first_seen": ""
      }
     ],
@@ -3748,7 +3448,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-11-12",
+      "posted": "2026-11-13",
       "first_seen": ""
      }
     ],
@@ -3760,7 +3460,7 @@
      "title_exclude",
      "advanced packaging",
      {
-      "posted": "2026-11-03",
+      "posted": "2026-11-04",
       "first_seen": ""
      }
     ],
@@ -3772,7 +3472,7 @@
      "title_exclude",
      "category supplier manager",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -3784,7 +3484,7 @@
      "title_exclude_unless",
      "hbm",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -3796,7 +3496,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -3945,7 +3645,7 @@
      }
     ]
    ],
-   "n": 24
+   "n": 25
   },
   "Carrier": {
    "rows": [
@@ -3957,7 +3657,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-20",
+      "posted": "2026-11-21",
       "first_seen": ""
      }
     ]
@@ -3991,7 +3691,7 @@
      "title_exclude_unless",
      "robot learning",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -4003,7 +3703,7 @@
      "title_exclude_unless",
      "analog",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -4015,7 +3715,7 @@
      "title_exclude",
      "digital design",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -4027,7 +3727,7 @@
      "title_exclude_unless",
      "embedded",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -4039,7 +3739,7 @@
      "title_exclude_unless",
      "analog",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -4051,7 +3751,7 @@
      "title_exclude_unless",
      "analog",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -4116,7 +3816,7 @@
      "title_exclude_unless",
      "signal integrity",
      {
-      "posted": "2026-11-20",
+      "posted": "2026-11-21",
       "first_seen": ""
      }
     ],
@@ -4128,7 +3828,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-11-10",
+      "posted": "2026-11-11",
       "first_seen": ""
      }
     ],
@@ -4140,7 +3840,7 @@
      "description_exclude",
      "phd-only title",
      {
-      "posted": "2026-11-04",
+      "posted": "2026-11-05",
       "first_seen": ""
      }
     ],
@@ -4152,7 +3852,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-10-30",
+      "posted": "2026-10-31",
       "first_seen": ""
      }
     ],
@@ -4233,6 +3933,18 @@
      "Thin Films Module Engineering - PhD Intern",
      "US, Oregon, Hillsboro",
      "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Thin-Films-Module-Engineering---PhD-Intern_JR0288074",
+     "description_exclude",
+     "phd-only title",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951",
+     "Module Engineer PhD Intern New 2027",
+     "US, Oregon, Hillsboro",
+     "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951",
      "description_exclude",
      "phd-only title",
      {
@@ -4347,18 +4059,6 @@
       "posted": "",
       "first_seen": ""
      }
-    ],
-    [
-     "/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951",
-     "Module Engineer PhD Intern New 2027",
-     "US, Oregon, Hillsboro",
-     "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951",
-     "description_exclude",
-     "phd-only title",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
     ]
    ],
    "n": 21
@@ -4373,7 +4073,7 @@
      "title_exclude",
      "corporate affairs",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -4402,7 +4102,7 @@
      "description_exclude",
      "undergrad-only title",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -4414,7 +4114,7 @@
      "title_exclude",
      "spring",
      {
-      "posted": "2026-11-14",
+      "posted": "2026-11-15",
       "first_seen": ""
      }
     ],
@@ -4426,7 +4126,7 @@
      "internship_year",
      "2026",
      {
-      "posted": "2026-11-11",
+      "posted": "2026-11-12",
       "first_seen": ""
      }
     ],
@@ -4438,7 +4138,7 @@
      "title_exclude",
      "winter",
      {
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "first_seen": ""
      }
     ],
@@ -4450,7 +4150,7 @@
      "description_exclude",
      "undergrad-only title",
      {
-      "posted": "2026-11-04",
+      "posted": "2026-11-05",
       "first_seen": ""
      }
     ],
@@ -4462,7 +4162,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -4474,7 +4174,7 @@
      "title_exclude",
      "spring",
      {
-      "posted": "2026-10-31",
+      "posted": "2026-11-01",
       "first_seen": ""
      }
     ],
@@ -4486,7 +4186,7 @@
      "title_exclude",
      "spring",
      {
-      "posted": "2026-10-31",
+      "posted": "2026-11-01",
       "first_seen": ""
      }
     ],
@@ -4498,7 +4198,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-10-30",
+      "posted": "2026-10-31",
       "first_seen": ""
      }
     ],
@@ -4700,7 +4400,7 @@
      "title_exclude",
      "marketing",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4712,7 +4412,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4724,7 +4424,7 @@
      "title_exclude",
      "vlsi",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4736,7 +4436,7 @@
      "title_exclude_unless",
      "ai",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4748,7 +4448,7 @@
      "title_exclude",
      "product management mba",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4760,7 +4460,7 @@
      "title_exclude_unless",
      "ai",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4772,7 +4472,7 @@
      "title_exclude",
      "mba intern",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4784,7 +4484,7 @@
      "title_exclude",
      "marketing",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4796,7 +4496,7 @@
      "title_exclude_unless",
      "electronic",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4808,7 +4508,7 @@
      "title_exclude_unless",
      "hardware",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4820,7 +4520,7 @@
      "title_exclude",
      "vlsi",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4832,7 +4532,7 @@
      "title_exclude_unless",
      "verification",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4844,7 +4544,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4856,7 +4556,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4868,7 +4568,7 @@
      "title_exclude_unless",
      "asic",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4880,7 +4580,7 @@
      "title_exclude",
      "dft",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4892,7 +4592,7 @@
      "title_exclude",
      "marketing",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4904,7 +4604,7 @@
      "title_exclude",
      "marketing",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4916,7 +4616,7 @@
      "title_exclude_unless",
      "ai",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4928,7 +4628,7 @@
      "title_exclude",
      "product management mba",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4940,7 +4640,7 @@
      "title_exclude",
      "accounting",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4952,7 +4652,7 @@
      "title_exclude",
      "accountant",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4964,7 +4664,7 @@
      "title_exclude",
      "financial",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4976,7 +4676,7 @@
      "title_exclude",
      "spring 2027",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -4988,7 +4688,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -5000,7 +4700,7 @@
      "title_exclude",
      "finance",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -5012,7 +4712,7 @@
      "title_exclude",
      "mba intern",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -5024,7 +4724,7 @@
      "title_exclude",
      "product management mba",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -5036,7 +4736,7 @@
      "description_exclude",
      "phd-only title",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -5048,7 +4748,7 @@
      "title_exclude_unless",
      "hardware",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -5060,7 +4760,7 @@
      "title_exclude",
      "product management mba",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ]
@@ -5077,7 +4777,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -5089,7 +4789,7 @@
      "title_exclude_unless",
      "ehs",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -5101,7 +4801,7 @@
      "title_exclude_unless",
      "ehs",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ]
@@ -5126,7 +4826,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -5138,7 +4838,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-20",
+      "posted": "2026-11-21",
       "first_seen": ""
      }
     ]
@@ -5482,7 +5182,7 @@
      "title_exclude",
      "spring 2027",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -5881,6 +5581,10 @@
    ],
    "n": 2
   },
+  "Flowserve": {
+   "rows": [],
+   "n": 0
+  },
   "Graco": {
    "rows": [
     [
@@ -5891,7 +5595,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -5903,7 +5607,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-11-11",
+      "posted": "2026-11-12",
       "first_seen": ""
      }
     ],
@@ -5915,7 +5619,7 @@
      "title_exclude",
      "january",
      {
-      "posted": "2026-11-11",
+      "posted": "2026-11-12",
       "first_seen": ""
      }
     ],
@@ -6016,7 +5720,7 @@
      "title_exclude_unless",
      "electronics",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -6074,7 +5778,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ]
@@ -6099,7 +5803,7 @@
      "title_exclude",
      "fall 2027",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -6111,7 +5815,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-03",
+      "posted": "2026-11-04",
       "first_seen": ""
      }
     ],
@@ -6152,7 +5856,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ]
@@ -6169,7 +5873,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -6181,31 +5885,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Fremont-California/Electrical-Engineering-Intern_JR-25271",
-     "Electrical Engineering Intern",
-     "Fremont, California",
-     "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/Fremont-California/Electrical-Engineering-Intern_JR-25271",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/San-Jose-California/Electrical-Engineering-Intern--Masters-_JR-25385",
-     "Electrical Engineering Intern (Masters)",
-     "San Jose, California",
-     "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Electrical-Engineering-Intern--Masters-_JR-25385",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-13",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -6217,7 +5897,31 @@
      "title_exclude_unless",
      "ai",
      {
-      "posted": "2026-11-11",
+      "posted": "2026-11-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Fremont-California/Electrical-Engineering-Intern_JR-25271",
+     "Electrical Engineering Intern",
+     "Fremont, California",
+     "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/Fremont-California/Electrical-Engineering-Intern_JR-25271",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/San-Jose-California/Electrical-Engineering-Intern--Masters-_JR-25385",
+     "Electrical Engineering Intern (Masters)",
+     "San Jose, California",
+     "https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Electrical-Engineering-Intern--Masters-_JR-25385",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-14",
       "first_seen": ""
      }
     ]
@@ -6316,7 +6020,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-27",
+      "posted": "2026-11-28",
       "first_seen": ""
      }
     ],
@@ -6328,7 +6032,7 @@
      "title_exclude_unless",
      "optical",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ]
@@ -6338,6 +6042,167 @@
   "ResMed": {
    "rows": [],
    "n": 0
+  },
+  "KLA": {
+   "rows": [
+    [
+     "/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1",
+     "Optical Systems Engineering Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1",
+     "title_exclude_unless",
+     "optical",
+     {
+      "posted": "2026-11-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1",
+     "Software Applications Engineering Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Software-Engineering-Intern_2641572-1",
+     "Software Engineering Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern_2641572-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-2",
+     "Electrical Engineering Intern",
+     "Ann Arbor, MI",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-2",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Electrical-Engineering-Intern_2641972-1",
+     "Electrical Engineering Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Electrical-Engineering-Intern_2641972-1",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1",
+     "Machine Learning Engineer Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1",
+     "title_exclude",
+     "machine learning",
+     {
+      "posted": "2026-11-04",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
+     "Software Engineer (AI/ML) Intern",
+     "2 Locations (Austin TX)",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Software-Engineer-Intern_2642721-1",
+     "Software Engineer Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineer-Intern_2642721-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129-1",
+     "Software Engineering Intern \u2013 AI/ML for Diagnostics & Calibration",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705-2",
+     "Optical Engineering Intern",
+     "Ann Arbor, MI",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705-2",
+     "title_exclude_unless",
+     "optical",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Optical-Engineer-Intern_2641712-1",
+     "Optical Engineer Intern",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Optical-Engineer-Intern_2641712-1",
+     "title_exclude_unless",
+     "optical",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2",
+     "Algorithm Engineering Intern (AI, Computer Vision & Software Engineering)",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1",
+     "Software Engineering Intern (C++, Unix)",
+     "Milpitas, CA",
+     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 13
   },
   "Tokyo Electron US": {
    "rows": [],
@@ -6583,7 +6448,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -6595,7 +6460,7 @@
      "title_exclude",
      "spring",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -6607,7 +6472,7 @@
      "title_exclude_unless",
      "communications",
      {
-      "posted": "2026-11-20",
+      "posted": "2026-11-21",
       "first_seen": ""
      }
     ],
@@ -6619,7 +6484,7 @@
      "title_exclude_unless",
      "transportation",
      {
-      "posted": "2026-11-20",
+      "posted": "2026-11-21",
       "first_seen": ""
      }
     ],
@@ -6704,7 +6569,7 @@
      "description_exclude",
      "undergrad-only title",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -6716,7 +6581,7 @@
      "title_exclude_unless",
      "analog",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -6728,7 +6593,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-20",
+      "posted": "2026-11-21",
       "first_seen": ""
      }
     ],
@@ -6740,7 +6605,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -6752,7 +6617,7 @@
      "description_exclude",
      "undergrad-only title",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6764,7 +6629,7 @@
      "title_exclude_unless",
      "power systems engineering",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6776,7 +6641,7 @@
      "title_exclude_unless",
      "analog",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6788,7 +6653,7 @@
      "title_exclude_unless",
      "rf",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6800,7 +6665,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6812,7 +6677,7 @@
      "title_exclude_unless",
      "rf",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6824,7 +6689,7 @@
      "title_exclude_unless",
      "rf",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6836,7 +6701,7 @@
      "title_exclude_unless",
      "optical",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6848,7 +6713,7 @@
      "title_exclude_unless",
      "optical",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6860,7 +6725,7 @@
      "title_exclude_unless",
      "embedded",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6872,7 +6737,7 @@
      "title_exclude_unless",
      "structural",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6884,7 +6749,7 @@
      "title_exclude_unless",
      "hardware",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6896,7 +6761,7 @@
      "title_exclude_unless",
      "hardware",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6908,7 +6773,7 @@
      "description_exclude",
      "undergrad-only title",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6920,7 +6785,7 @@
      "title_exclude_unless",
      "rf",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6932,7 +6797,7 @@
      "title_exclude_unless",
      "rf",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6944,7 +6809,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -6956,7 +6821,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ]
@@ -7495,7 +7360,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-12",
+      "posted": "2026-11-13",
       "first_seen": ""
      }
     ],
@@ -7716,7 +7581,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-11-20",
+      "posted": "2026-11-21",
       "first_seen": ""
      }
     ],
@@ -7728,7 +7593,7 @@
      "title_exclude",
      "high school",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -7740,7 +7605,7 @@
      "title_exclude",
      "spring 2027",
      {
-      "posted": "2026-11-06",
+      "posted": "2026-11-07",
       "first_seen": ""
      }
     ],
@@ -7752,7 +7617,7 @@
      "title_exclude",
      "spring 2027",
      {
-      "posted": "2026-11-06",
+      "posted": "2026-11-07",
       "first_seen": ""
      }
     ],
@@ -7807,6 +7672,47 @@
    ],
    "n": 8
   },
+  "Booz Allen Hamilton": {
+   "rows": [
+    [
+     "/job/McLean-VA/University--AI-RAN-Telecommunications-Engineer-Intern_R0253024",
+     "University, AI RAN Telecommunications Engineer Intern",
+     "McLean, VA",
+     "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--AI-RAN-Telecommunications-Engineer-Intern_R0253024",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482",
+     "Design and Verification Engineer Intern",
+     "Beavercreek, OH",
+     "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482",
+     "title_exclude_unless",
+     "verification",
+     {
+      "posted": "2026-11-06",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Beavercreek-OH/University---Summer-2027-Electronic-Warfare-FPGA-Engineering-Intern_R0248465-1",
+     "University - Spring 2027 Electronic Warfare FPGA Engineering Intern",
+     "Beavercreek, OH",
+     "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Beavercreek-OH/University---Summer-2027-Electronic-Warfare-FPGA-Engineering-Intern_R0248465-1",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
   "Parsons": {
    "rows": [],
    "n": 0
@@ -7829,7 +7735,7 @@
      "title_exclude",
      "spring 2027",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -7995,7 +7901,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -8007,7 +7913,7 @@
      "title_exclude_unless",
      "optical",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -8019,7 +7925,7 @@
      "title_exclude",
      "ai engineer",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -8031,7 +7937,7 @@
      "title_exclude",
      "ai engineer",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -8043,7 +7949,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -8055,7 +7961,7 @@
      "title_exclude_unless",
      "optical",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -8067,7 +7973,7 @@
      "title_exclude_unless",
      "optical",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -8079,7 +7985,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -8091,7 +7997,7 @@
      "title_exclude_unless",
      "optical",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -8103,7 +8009,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -8115,7 +8021,7 @@
      "title_exclude_unless",
      "optical",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -8127,7 +8033,7 @@
      "title_exclude_unless",
      "optical",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -8139,7 +8045,7 @@
      "title_exclude_unless",
      "optical",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -8151,7 +8057,7 @@
      "title_exclude_unless",
      "optical",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -8163,7 +8069,7 @@
      "title_exclude_unless",
      "ai",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -8175,7 +8081,7 @@
      "title_exclude_unless",
      "optical",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -8187,7 +8093,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "first_seen": ""
      }
     ],
@@ -8199,7 +8105,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -8211,7 +8117,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -8223,7 +8129,7 @@
      "title_exclude_unless",
      "optical",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -8351,10 +8257,10 @@
   "Leonardo DRS": {
    "rows": [
     [
-     "1441610200",
-     "Senior Technical Intern - Manufacturing",
+     "1441609200",
+     "Senior Technical Intern - Engineering Physics",
      "Madison, WI, US, 53704",
-     "https://careers.leonardodrs.com/job/Madison-Senior-Technical-Intern-Manufacturing-WI-53704/1441610200/",
+     "https://careers.leonardodrs.com/job/Madison-Senior-Technical-Intern-Engineering-Physics-WI-53704/1441609200/",
      "title_exclude",
      "senior",
      {
@@ -8363,10 +8269,10 @@
      }
     ],
     [
-     "1441609200",
-     "Senior Technical Intern - Engineering Physics",
+     "1441610200",
+     "Senior Technical Intern - Manufacturing",
      "Madison, WI, US, 53704",
-     "https://careers.leonardodrs.com/job/Madison-Senior-Technical-Intern-Engineering-Physics-WI-53704/1441609200/",
+     "https://careers.leonardodrs.com/job/Madison-Senior-Technical-Intern-Manufacturing-WI-53704/1441610200/",
      "title_exclude",
      "senior",
      {
@@ -9274,18 +9180,6 @@
      }
     ],
     [
-     "1445151900",
-     "Software Engineer Intern",
-     "Richardson, US, 75080",
-     "https://careers.skyworksinc.com/job/Richardson-Software-Engineer-Intern-TX-75080/1445151900/",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-27",
-      "first_seen": ""
-     }
-    ],
-    [
      "1445078400",
      "Software Engineer Intern",
      "Bend, US, 97703",
@@ -9304,6 +9198,18 @@
      "https://careers.skyworksinc.com/job/San-Jose-Analog-Design-Engineering-Intern-CA-95134/1445108300/",
      "title_exclude_unless",
      "analog",
+     {
+      "posted": "2026-11-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1445151900",
+     "Software Engineer Intern",
+     "Richardson, US, 75080",
+     "https://careers.skyworksinc.com/job/Richardson-Software-Engineer-Intern-TX-75080/1445151900/",
+     "title_exclude_unless",
+     "software",
      {
       "posted": "2026-11-27",
       "first_seen": ""
@@ -12240,7 +12146,7 @@
      "title_exclude_unless",
      "electronics",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -12318,7 +12224,7 @@
      "title_exclude",
      "spring",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -12330,7 +12236,7 @@
      "title_exclude",
      "spring",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -12502,7 +12408,7 @@
      "title_exclude",
      "january",
      {
-      "posted": "2026-11-11",
+      "posted": "2026-11-12",
       "first_seen": ""
      }
     ],
@@ -12514,7 +12420,7 @@
      "title_exclude",
      "january",
      {
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "first_seen": ""
      }
     ],
@@ -12764,7 +12670,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -12776,7 +12682,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -12788,7 +12694,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-03",
+      "posted": "2026-11-04",
       "first_seen": ""
      }
     ],
@@ -12800,7 +12706,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-03",
+      "posted": "2026-11-04",
       "first_seen": ""
      }
     ],
@@ -13332,7 +13238,7 @@
      "title_exclude",
      "spring 2027",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -13377,7 +13283,7 @@
      "title_exclude",
      "fall 2027",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -13389,7 +13295,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "first_seen": ""
      }
     ],
@@ -13637,7 +13543,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -13730,7 +13636,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-13",
+      "posted": "2026-11-14",
       "first_seen": ""
      }
     ],
@@ -13742,7 +13648,7 @@
      "internship_season",
      "months",
      {
-      "posted": "2026-11-13",
+      "posted": "2026-11-14",
       "first_seen": ""
      }
     ],
@@ -13754,7 +13660,7 @@
      "internship_season",
      "months",
      {
-      "posted": "2026-11-13",
+      "posted": "2026-11-14",
       "first_seen": ""
      }
     ],
@@ -13766,7 +13672,7 @@
      "internship_season",
      "months",
      {
-      "posted": "2026-11-10",
+      "posted": "2026-11-11",
       "first_seen": ""
      }
     ],
@@ -13778,7 +13684,7 @@
      "internship_season",
      "months",
      {
-      "posted": "2026-11-10",
+      "posted": "2026-11-11",
       "first_seen": ""
      }
     ]
@@ -13812,7 +13718,7 @@
      "title_exclude_unless",
      "electronics",
      {
-      "posted": "2026-11-11",
+      "posted": "2026-11-12",
       "first_seen": ""
      }
     ],
@@ -13824,7 +13730,7 @@
      "title_exclude_unless",
      "firmware",
      {
-      "posted": "2026-11-04",
+      "posted": "2026-11-05",
       "first_seen": ""
      }
     ],
@@ -13857,7 +13763,7 @@
      "title_exclude_unless",
      "embedded",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -13987,7 +13893,7 @@
      "title_exclude",
      "january",
      {
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "first_seen": ""
      }
     ],
@@ -14518,7 +14424,7 @@
      "title_exclude_unless",
      "ai",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -14530,7 +14436,7 @@
      "title_exclude_unless",
      "ehs",
      {
-      "posted": "2026-11-13",
+      "posted": "2026-11-14",
       "first_seen": ""
      }
     ]
@@ -14691,44 +14597,49 @@
    ],
    "n": 5
   },
-  "Draper Laboratory": {
+  "Teledyne FLIR": {
    "rows": [
     [
-     "/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189",
-     "Cyber Effects Engineering Intern (Summer 2027)",
-     "Cambridge, MA",
-     "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189",
+     "/job/US---Huntsville-AL/EADSIM-Software-Engineering-Intern--Summer-2027-_REQ36667",
+     "EADSIM Software Engineering Intern (Summer 2027)",
+     "US - Huntsville, AL",
+     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-Software-Engineering-Intern--Summer-2027-_REQ36667",
      "title_exclude_unless",
-     "cyber",
+     "software",
      {
-      "posted": "2026-11-25",
+      "posted": "",
       "first_seen": ""
      }
     ],
     [
-     "/job/Cambridge-MA/GNC-Systems-Engineering-Co-Op--Spring-2027-_JR003131",
-     "GNC Systems Engineering Co-Op (Spring 2027)",
-     "Cambridge, MA",
-     "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/GNC-Systems-Engineering-Co-Op--Spring-2027-_JR003131",
-     "title_exclude",
-     "spring 2027",
+     "/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36193",
+     "NHRC Software Engineering Internship (Summer 2027)",
+     "US - Huntsville, AL",
+     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36193",
+     "title_exclude_unless",
+     "software",
      {
-      "posted": "2026-11-06",
+      "posted": "",
       "first_seen": ""
      }
     ],
     [
-     "/job/Cambridge-MA/Systems-Engineering-Co-Op--Spring-2027-_JR002882",
-     "Systems Engineering Co-Op (Spring 2027)",
-     "Cambridge, MA",
-     "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Co-Op--Spring-2027-_JR002882",
-     "title_exclude",
-     "spring 2027",
+     "/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36194-2",
+     "NHRC Software Engineering Internship (Summer 2027)",
+     "US - Huntsville, AL",
+     "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36194-2",
+     "title_exclude_unless",
+     "software",
      {
-      "posted": "2026-11-06",
+      "posted": "",
       "first_seen": ""
      }
-    ],
+    ]
+   ],
+   "n": 3
+  },
+  "Draper Laboratory": {
+   "rows": [
     [
      "/job/Cambridge-MA/Sensor-Electrical-Engineering-Intern--Summer-2027-_JR003095",
      "Sensor Electrical Engineering Intern (Summer 2027)",
@@ -14737,19 +14648,19 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-04",
+      "posted": "2026-11-05",
       "first_seen": ""
      }
     ],
     [
-     "/job/Cambridge-MA/Electrical-Engineering-Co-Op--Spring-2027-_JR002941",
-     "Electrical Engineering Co-Op (Spring 2027)",
+     "/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189",
+     "Cyber Effects Engineering Intern (Summer 2027)",
      "Cambridge, MA",
-     "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Electrical-Engineering-Co-Op--Spring-2027-_JR002941",
-     "title_exclude",
-     "spring 2027",
+     "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189",
+     "title_exclude_unless",
+     "cyber",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -14761,7 +14672,7 @@
      "title_exclude",
      "spring 2027",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -14773,7 +14684,43 @@
      "title_exclude",
      "spring 2027",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Cambridge-MA/GNC-Systems-Engineering-Co-Op--Spring-2027-_JR003131",
+     "GNC Systems Engineering Co-Op (Spring 2027)",
+     "Cambridge, MA",
+     "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/GNC-Systems-Engineering-Co-Op--Spring-2027-_JR003131",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-11-07",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Cambridge-MA/Systems-Engineering-Co-Op--Spring-2027-_JR002882",
+     "Systems Engineering Co-Op (Spring 2027)",
+     "Cambridge, MA",
+     "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Co-Op--Spring-2027-_JR002882",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-11-07",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Cambridge-MA/Electrical-Engineering-Co-Op--Spring-2027-_JR002941",
+     "Electrical Engineering Co-Op (Spring 2027)",
+     "Cambridge, MA",
+     "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Electrical-Engineering-Co-Op--Spring-2027-_JR002941",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ]
@@ -14790,7 +14737,7 @@
      "title_exclude",
      "spring",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -14802,7 +14749,7 @@
      "title_exclude",
      "skillbridge",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -14814,7 +14761,7 @@
      "title_exclude",
      "skillbridge",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -14980,7 +14927,7 @@
      "description_exclude",
      "phd-only title",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -14992,7 +14939,7 @@
      "title_exclude_unless",
      "ai",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -15004,7 +14951,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-20",
+      "posted": "2026-11-21",
       "first_seen": ""
      }
     ],
@@ -15016,7 +14963,7 @@
      "title_exclude",
      "january",
      {
-      "posted": "2026-11-12",
+      "posted": "2026-11-13",
       "first_seen": ""
      }
     ],
@@ -15244,7 +15191,7 @@
      "title_exclude",
      "safety officer",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -15256,7 +15203,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -15268,7 +15215,7 @@
      "title_exclude_unless",
      "strategy",
      {
-      "posted": "2026-11-20",
+      "posted": "2026-11-21",
       "first_seen": ""
      }
     ],
@@ -15280,7 +15227,7 @@
      "description_exclude",
      "undergrad-only title",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -15292,7 +15239,7 @@
      "title_exclude_unless",
      "strategy",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -15304,7 +15251,7 @@
      "description_exclude",
      "undergrad-only title",
      {
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "first_seen": ""
      }
     ],
@@ -15316,7 +15263,7 @@
      "title_exclude_unless",
      "data sciences",
      {
-      "posted": "2026-11-04",
+      "posted": "2026-11-05",
       "first_seen": ""
      }
     ],
@@ -15328,7 +15275,7 @@
      "title_exclude_unless",
      "strategy",
      {
-      "posted": "2026-10-30",
+      "posted": "2026-10-31",
       "first_seen": ""
      }
     ],
@@ -15405,7 +15352,7 @@
      "description_exclude",
      "undergrad-only title",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -15417,7 +15364,7 @@
      "title_exclude",
      "materials planning",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -15429,7 +15376,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-11-12",
+      "posted": "2026-11-13",
       "first_seen": ""
      }
     ]
@@ -15450,7 +15397,7 @@
      "title_exclude",
      "fall 2027",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -15462,7 +15409,7 @@
      "title_exclude_unless",
      "structural",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -15474,7 +15421,7 @@
      "title_exclude_unless",
      "structural",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ]
@@ -17236,7 +17183,7 @@
      "title_exclude_unless",
      "wastewater",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -17248,7 +17195,7 @@
      "title_exclude_unless",
      "wastewater",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -17260,7 +17207,7 @@
      "title_exclude_unless",
      "wastewater",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -17272,7 +17219,7 @@
      "title_exclude_unless",
      "wastewater",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -17284,7 +17231,7 @@
      "title_exclude_unless",
      "wastewater",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -17296,7 +17243,7 @@
      "title_exclude_unless",
      "wastewater",
      {
-      "posted": "2026-11-06",
+      "posted": "2026-11-07",
       "first_seen": ""
      }
     ]
@@ -17358,7 +17305,7 @@
      "title_exclude_unless",
      "engineer intern",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -17370,7 +17317,7 @@
      "title_exclude_unless",
      "engineer intern",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -17382,7 +17329,7 @@
      "title_exclude_unless",
      "engineer intern",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -17394,7 +17341,7 @@
      "title_exclude_unless",
      "engineer intern",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -17406,7 +17353,7 @@
      "title_exclude_unless",
      "engineer intern",
      {
-      "posted": "2026-11-11",
+      "posted": "2026-11-12",
       "first_seen": ""
      }
     ],
@@ -17418,7 +17365,7 @@
      "title_exclude_unless",
      "engineer intern",
      {
-      "posted": "2026-11-11",
+      "posted": "2026-11-12",
       "first_seen": ""
      }
     ],
@@ -17430,7 +17377,7 @@
      "title_exclude_unless",
      "engineer intern",
      {
-      "posted": "2026-11-10",
+      "posted": "2026-11-11",
       "first_seen": ""
      }
     ],
@@ -17442,7 +17389,7 @@
      "title_exclude_unless",
      "engineer intern",
      {
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "first_seen": ""
      }
     ],
@@ -17454,7 +17401,7 @@
      "title_exclude_unless",
      "engineer intern",
      {
-      "posted": "2026-11-06",
+      "posted": "2026-11-07",
       "first_seen": ""
      }
     ],
@@ -17927,7 +17874,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-13",
+      "posted": "2026-11-14",
       "first_seen": ""
      }
     ],
@@ -17939,7 +17886,7 @@
      "title_exclude_unless",
      "is infrastructure",
      {
-      "posted": "2026-11-11",
+      "posted": "2026-11-12",
       "first_seen": ""
      }
     ],
@@ -17951,7 +17898,7 @@
      "title_exclude_unless",
      "mining",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -17973,6 +17920,71 @@
   "Cemex USA": {
    "rows": [],
    "n": 0
+  },
+  "Trimble": {
+   "rows": [
+    [
+     "/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210",
+     "AI Software Developer Engineer in Test Intern",
+     "US - OR, Lake Oswego",
+     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/US---CO-Westminster/Workplace-Experience-Data-and-Automation-Intern_R58488-1",
+     "Workplace Experience Data and Automation Intern",
+     "US - CO, Westminster",
+     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Workplace-Experience-Data-and-Automation-Intern_R58488-1",
+     "title_exclude",
+     "workplace experience",
+     {
+      "posted": "2026-11-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/US---OH-Dayton/AI-Automation-Intern_R58148",
+     "AI Automation Intern",
+     "2 Locations (US   OH Dayton)",
+     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/AI-Automation-Intern_R58148",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-07",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/US---CO-Westminster/Hardware-Software-Testing-Intern_R57677-1",
+     "Hardware/Software Testing Intern",
+     "3 Locations (US   CO Westminster)",
+     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Hardware-Software-Testing-Intern_R57677-1",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-04",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/US---CO-Westminster/Software-Engineering-Intern_R57676",
+     "Software Engineering Intern",
+     "7 Locations (US   CO Westminster)",
+     "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Engineering-Intern_R57676",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-04",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 5
   },
   "Autodesk": {
    "rows": [],
@@ -18539,6 +18551,54 @@
   "Qualcomm": {
    "rows": [
     [
+     "446720737089",
+     "Embedded Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720737089",
+     "title_exclude_unless",
+     "embedded",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740636",
+     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740636",
+     "title_exclude_unless",
+     "cyber",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740529",
+     "Software Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740529",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740540",
+     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740540",
+     "title_exclude",
+     "citizenship required",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
      "446720740637",
      "Wireless Systems Engineering Internship - Summer 2027",
      "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Santa Clara, California, United States of America",
@@ -18587,54 +18647,6 @@
      }
     ],
     [
-     "446720737089",
-     "Embedded Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720737089",
-     "title_exclude_unless",
-     "embedded",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740529",
-     "Software Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740529",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740525",
-     "Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | New York City, New York, United States of America | Raleigh, North Carolina, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740525",
-     "title_exclude",
-     "machine learning",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740636",
-     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740636",
-     "title_exclude_unless",
-     "cyber",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
      "446720741668",
      "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
      "San Diego, California, United States of America",
@@ -18647,12 +18659,12 @@
      }
     ],
     [
-     "446720740540",
-     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740540",
+     "446720740525",
+     "Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | New York City, New York, United States of America | Raleigh, North Carolina, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740525",
      "title_exclude",
-     "citizenship required",
+     "machine learning",
      {
       "posted": "2026-09-18",
       "first_seen": ""
@@ -18671,7 +18683,7 @@
      "title_exclude_unless",
      "security engineer",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -18683,7 +18695,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -18695,7 +18707,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-10",
+      "posted": "2026-11-11",
       "first_seen": ""
      }
     ],
@@ -18707,7 +18719,7 @@
      "title_exclude_unless",
      "hardware",
      {
-      "posted": "2026-11-10",
+      "posted": "2026-11-11",
       "first_seen": ""
      }
     ],
@@ -18719,7 +18731,7 @@
      "title_exclude_unless",
      "hardware",
      {
-      "posted": "2026-11-03",
+      "posted": "2026-11-04",
       "first_seen": ""
      }
     ],
@@ -18731,7 +18743,7 @@
      "title_exclude_unless",
      "hardware",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -18776,7 +18788,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -18788,7 +18800,7 @@
      "title_exclude_unless",
      "software",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -18800,7 +18812,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-20",
       "first_seen": ""
      }
     ],
@@ -18812,7 +18824,7 @@
      "title_exclude_unless",
      "rfic",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -18824,7 +18836,7 @@
      "title_exclude_unless",
      "presales",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -18865,7 +18877,7 @@
      "title_exclude",
      "finance",
      {
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "first_seen": ""
      }
     ],
@@ -18877,7 +18889,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "first_seen": ""
      }
     ],
@@ -18918,7 +18930,7 @@
      "title_exclude_unless",
      "ehs",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ]
@@ -18939,7 +18951,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -18951,7 +18963,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -18963,7 +18975,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -18975,7 +18987,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -18987,7 +18999,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -18999,7 +19011,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -19011,7 +19023,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -19023,7 +19035,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-11-19",
       "first_seen": ""
      }
     ],
@@ -19035,7 +19047,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -19047,7 +19059,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-11",
+      "posted": "2026-11-12",
       "first_seen": ""
      }
     ],
@@ -19059,7 +19071,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-10",
+      "posted": "2026-11-11",
       "first_seen": ""
      }
     ],
@@ -19986,7 +19998,7 @@
      "title_exclude",
      "device engineering",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "first_seen": ""
      }
     ],
@@ -19998,7 +20010,7 @@
      "title_exclude",
      "device engineering",
      {
-      "posted": "2026-11-20",
+      "posted": "2026-11-21",
       "first_seen": ""
      }
     ],
@@ -20010,7 +20022,7 @@
      "title_exclude",
      "analytics intern",
      {
-      "posted": "2026-11-20",
+      "posted": "2026-11-21",
       "first_seen": ""
      }
     ],
@@ -20022,7 +20034,7 @@
      "title_exclude_unless",
      "business",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -20034,7 +20046,7 @@
      "title_exclude",
      "device engineering",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -20046,7 +20058,7 @@
      "title_exclude_unless",
      "business",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -20058,7 +20070,7 @@
      "title_exclude",
      "test wafer",
      {
-      "posted": "2026-11-16",
+      "posted": "2026-11-17",
       "first_seen": ""
      }
     ],
@@ -20070,7 +20082,7 @@
      "title_exclude",
      "device engineering",
      {
-      "posted": "2026-11-06",
+      "posted": "2026-11-07",
       "first_seen": ""
      }
     ],
@@ -20082,7 +20094,7 @@
      "title_exclude_unless",
      "verification",
      {
-      "posted": "2026-11-02",
+      "posted": "2026-11-03",
       "first_seen": ""
      }
     ],
@@ -20207,7 +20219,7 @@
      "title_exclude_unless",
      "substation",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "first_seen": ""
      }
     ],
@@ -20219,7 +20231,7 @@
      "title_exclude_unless",
      "distribution engineering",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -20231,7 +20243,7 @@
      "title_exclude_unless",
      "distribution engineering",
      {
-      "posted": "2026-11-17",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -20243,7 +20255,7 @@
      "title_exclude_unless",
      "distribution engineering",
      {
-      "posted": "2026-11-12",
+      "posted": "2026-11-13",
       "first_seen": ""
      }
     ],
@@ -20255,7 +20267,7 @@
      "title_exclude_unless",
      "distribution engineering",
      {
-      "posted": "2026-11-12",
+      "posted": "2026-11-13",
       "first_seen": ""
      }
     ],
@@ -20267,7 +20279,7 @@
      "title_exclude_unless",
      "distribution engineering",
      {
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "first_seen": ""
      }
     ],
@@ -20279,7 +20291,7 @@
      "title_exclude_unless",
      "distribution engineering",
      {
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "first_seen": ""
      }
     ],
@@ -20291,7 +20303,7 @@
      "title_exclude_unless",
      "transmission system",
      {
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "first_seen": ""
      }
     ],
@@ -20303,7 +20315,7 @@
      "title_exclude_unless",
      "distribution engineering",
      {
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "first_seen": ""
      }
     ],
@@ -20315,7 +20327,7 @@
      "title_exclude_unless",
      "transmission and distribution",
      {
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "first_seen": ""
      }
     ],
@@ -20327,7 +20339,7 @@
      "title_exclude_unless",
      "distribution engineering",
      {
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "first_seen": ""
      }
     ],
@@ -20339,7 +20351,7 @@
      "title_exclude_unless",
      "telecommunications",
      {
-      "posted": "2026-11-03",
+      "posted": "2026-11-04",
       "first_seen": ""
      }
     ]
@@ -20364,7 +20376,7 @@
      "title_exclude_unless",
      "transmission planning",
      {
-      "posted": "2026-11-09",
+      "posted": "2026-11-10",
       "first_seen": ""
      }
     ],
@@ -20757,7 +20769,7 @@
      "title_exclude",
      "spring 2027",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ]
@@ -21057,7 +21069,7 @@
      "title_exclude",
      "spring 2027",
      {
-      "posted": "2026-11-04",
+      "posted": "2026-11-05",
       "first_seen": ""
      }
     ],
@@ -21098,24 +21110,24 @@
      }
     ],
     [
-     "/job/USA-SC-Orangeburg/Program-Management---Fall-Co-Op_WD225821",
-     "Program Management Co-Op - Spring 2027",
-     "USA, SC, Orangeburg",
-     "https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-SC-Orangeburg/Program-Management---Fall-Co-Op_WD225821",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
      "/job/USA-NH-Hollis/Electrical-Engineering-Co-op_WD226386",
      "Electrical Engineering Co-op",
      "USA, NH, Hollis",
      "https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-NH-Hollis/Electrical-Engineering-Co-op_WD226386",
      "title_exclude_unless",
      "electrical",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/USA-SC-Orangeburg/Program-Management---Fall-Co-Op_WD225821",
+     "Program Management Co-Op - Spring 2027",
+     "USA, SC, Orangeburg",
+     "https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-SC-Orangeburg/Program-Management---Fall-Co-Op_WD225821",
+     "title_exclude",
+     "spring 2027",
      {
       "posted": "",
       "first_seen": ""
