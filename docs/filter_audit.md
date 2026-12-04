@@ -1,60 +1,9 @@
 # Filter audit (2026-11-30)
 
-1663 roles hidden by title rules across 468 companies; 1469 look like core fits, 52 new since the last audit.
+1663 roles hidden by title rules across 468 companies; 1469 look like core fits, 0 new since the last audit.
 
 ## New flagged roles (check each rule)
-- AEP: [Electrical Engineering Intern - Summer 2027](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Electrical-Engineering-Intern---Columbus--OH-and-nearby-areas--Summer-2027_R20679) (5 Locations (Columbus OH)) hidden by title_exclude_unless: **electrical**
-- ASML US: [Internship - Electrical Engineer](https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Electrical_J-00358224) (Wilton, CT, USA) hidden by title_exclude_unless: **electrical**
-- Aerospace Corporation: [2027 Data Engineer Grad Intern](https://aero.wd5.myworkdayjobs.com/External/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343) (Colorado Springs, CO) hidden by title_exclude: **data engineer**
-- Aerospace Corporation: [2027 Mechanical Systems Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Mechanical-Systems-Undergraduate-Intern_R017302) (El Segundo, CA) hidden by description_exclude: **undergrad-only title**
-- Anduril: [2027 Business Systems Engineer Intern - AES](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) (Costa Mesa, California, United States) hidden by title_exclude_unless: **business**
-- Black and Veatch: [Structural Engineer Intern, Substation (West Region)](https://careers.bv.com/job/Greenwood-Village-Structural-Engineer-Intern%2C-Substation-%28West-Region%29-CO-80110/1434103233/) (Greenwood Village, CO, US) hidden by title_exclude_unless: **substation**
-- Black and Veatch: [Structural Engineer Intern, Transmission Line (West Region)](https://careers.bv.com/job/Tualatin-Structural-Engineer-Intern%2C-Transmission-Line-%28West-Region%29-OR/1434101633/) (Tualatin, OR, US) hidden by title_exclude_unless: **structural**
-- Black and Veatch: [Structural Engineer Intern, Transmission Line (Central Region)](https://careers.bv.com/job/Overland-Park-Structural-Engineer-Intern%2C-Transmission-Line-%28Central-Region%29-KS-66062/1434101033/) (Overland Park, KS, US) hidden by title_exclude_unless: **structural**
-- Black and Veatch: [Structural Engineer Intern, Power](https://careers.bv.com/job/Cary-Structural-Engineer-Intern%2C-Power-NC/1434098733/) (Cary, NC, US) hidden by title_exclude_unless: **structural**
-- Black and Veatch: [Structural Engineer Intern, Substation (East Region)](https://careers.bv.com/job/Cary-Structural-Engineer-Intern%2C-Substation-%28East-Region%29-NC/1434103733/) (Cary, NC, US) hidden by title_exclude_unless: **substation**
-- Black and Veatch: [Structural Engineer Intern, Water](https://careers.bv.com/job/Cary-Structural-Engineer-Intern%2C-Water-NC/1434138333/) (Cary, NC, US) hidden by title_exclude_unless: **structural**
-- Black and Veatch: [Structural Engineer Intern, Transmission Line (East Region)](https://careers.bv.com/job/Ann-Arbor-Structural-Engineer-Intern%2C-Transmission-Line-%28East-Region%29-MI-48103/1434100833/) (Ann Arbor, MI, US) hidden by title_exclude_unless: **structural**
-- CACI: [RF Systems Engineering Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/External/job/Sarasota-FL-US/RF-Systems-Engineering-Intern---Summer-2027_335455) (Sarasota, FL, US) hidden by title_exclude_unless: **rf**
-- Chemours: [Chemical Engineering Spring Co-op](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Belle/Chemical-Engineering-Spring-Co-op_JR15291) (US - WV - Belle) hidden by title_exclude: **spring**
-- Cisco: [Data Engineer I (Intern) - United States](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Data-Engineer-I--Intern----United-States_2030131) (RTP, North Carolina, US) hidden by title_exclude: **data engineer**
-- Draper Laboratory: [Electronics/Microelectronics Packaging & Manufacturing Technician Intern (Summer 2027)](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/St-Petersburg-FL/Electronics-Microelectronics-Packaging---Manufacturing-Technician-Intern--Summer-2027-_JR002563) (St. Petersburg, FL) hidden by title_exclude: **technician**
-- Fluor: [Infrastructure Construction Engineering Intern](https://careers.fluor.com/careers/job/1099557347956) (San Antonio, US-TX, United States) hidden by title_exclude_unless: **construction**
-- Gannett Fleming: [Intern - Construction Management](https://careers-gannettfleming.icims.com/jobs/15623/intern---construction-management/job) (Orlando, FL, US) hidden by title_exclude_unless: **construction management**
-- Gannett Fleming: [Intern - Construction Management](https://careers-gannettfleming.icims.com/jobs/15622/intern---construction-management/job) (Miami | US-FL-Fort Lauderdale, FL, US) hidden by title_exclude_unless: **construction management**
-- Garmin: [Embedded Software Engineer Intern (Audio Products)](https://careers.garmin.com/en-US/jobs/19887) (Portland, Oregon) hidden by title_exclude_unless: **embedded**
-- Intuitive Surgical: [AI/ML Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000164381059) (Sunnyvale, CA, us) hidden by title_exclude_unless: **ai**
-- KLA: [Software Quality Engineering Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2) (Milpitas, CA) hidden by title_exclude_unless: **software**
-- Kimley-Horn: [Civil Engineering Intern](https://careers.kimley-horn.com/jobs/30277) (Lubbock, Texas) hidden by title_exclude_unless: **civil**
-- Kimley-Horn: [Transportation Planning Intern](https://careers.kimley-horn.com/jobs/30272) (Fort Worth, Texas) hidden by title_exclude_unless: **transportation**
-- Kimley-Horn: [Civil Engineering Intern](https://careers.kimley-horn.com/jobs/30269) (Childress, Texas) hidden by title_exclude_unless: **civil**
-- Kimley-Horn: [Civil Engineering Intern](https://careers.kimley-horn.com/jobs/26632) (Spokane, Washington) hidden by title_exclude_unless: **civil**
-- Kimley-Horn: [Civil Engineering Intern](https://careers.kimley-horn.com/jobs/24889) (Lehi, Utah) hidden by title_exclude_unless: **civil**
-- Kimley-Horn: [Civil Engineering Intern](https://careers.kimley-horn.com/jobs/25490) (Seattle, Washington) hidden by title_exclude_unless: **civil**
-- Lincoln Electric: [Electrical Engineering Assistant-Intern](https://jobs.lincolnelectric.com/job/Coldwater-Electrical-Engineering-Assistant-Intern-OH-45828/1423592433/) (Coldwater, OH, US, 45828) hidden by title_exclude_unless: **electrical**
-- Micron: [Intern - Product Development AI](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871) (Boise, ID - Main Site) hidden by title_exclude_unless: **ai**
-- NREL (Golden CO): [Spring Semester Undergraduate Intern – Vehicle Infrastructure Analysis](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639) (Golden, CO) hidden by title_exclude: **spring**
-- NVIDIA: [Hardware Applications Engineering Intern, Physical AI – Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) (US, CA, Santa Clara) hidden by title_exclude_unless: **ai**
-- Nucor: [NSMEM 2027 Summer Environmental Engineer Intern](https://jobs.nucor.com/job/Memphis-NSMEM-2027-Summer-Environmental-Engineer-Intern-TN-38109/1454609300/) (Memphis, TN, US, 38109) hidden by title_exclude_unless: **environmental engineer**
-- Nucor: [NSMEM 2027 Electrical Summer Intern Program](https://jobs.nucor.com/job/Memphis-NSMEM-2027-Electrical-Summer-Intern-Program-TN-38109/1454609800/) (Memphis, TN, US, 38109) hidden by title_exclude_unless: **electrical**
-- Nucor: [Software Engineer Intern](https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/) (Rock Hill, SC, US, 29730) hidden by title_exclude_unless: **software**
-- RTX: [Software Engineering Intern (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927) (US-CA-EL SEGUNDO-R01 ~ 2000 E Imperial Hwy ~ BLDG R01) hidden by title_exclude_unless: **software**
-- RTX: [Software Engineering Intern (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Software-Engineering-Intern--Summer-2027-_01876065) (US-RI-PORTSMOUTH-PS1 ~ 1847 W Main Rd ~ NIMITZ BLDG) hidden by title_exclude_unless: **software**
-- Rockwell Automation: [Intern, Hardware Engineering (Power Motion)](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/PMB-Hardware-Engineering-Intern_R26-8346-2) (2 Locations (Mequon Wisconsin United States)) hidden by title_exclude_unless: **hardware**
-- Sierra Nevada Corp: [Electrical Engineering Intern (Summer 2027)](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Sparks-NV/Electrical-Engineering-Intern--Summer-2027-_R0030741) (Sparks, NV) hidden by title_exclude_unless: **electrical**
-- Simpson Gumpertz & Heger: [Technical Intern, Structural Engineering Summer 2027](https://www.sgh.com/careers/job-openings/view-job/8827748002?gh_jid=8827748002) (Chicago, Illinois, United States) hidden by title_exclude_unless: **structural**
-- Stantec: [Civil Engineering Intern - Water (Summer 2027)](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008990) (Phoenix, AZ, United States) hidden by title_exclude_unless: **civil**
-- Terracon: [Construction Materials Intern](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4431) (United States) hidden by title_exclude: **construction materials**
-- Terracon: [2027 Summer Materials Dept Intern](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3048) (Charlotte, NC, United States) hidden by title_exclude_unless: **materials**
-- Texas Instruments: [Systems Engineering Intern - Edge AI](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332) (Dallas, TX, United States) hidden by title_exclude_unless: **ai**
-- Trimble: [Software Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965) (US - NH, Portsmouth) hidden by title_exclude_unless: **software**
-- Trimble: [Firmware Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) (US - OH, Dayton) hidden by title_exclude_unless: **firmware**
-- Trimble: [Electrical Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162) (US - OH, Dayton) hidden by title_exclude_unless: **electrical**
-- Trimble: [Software Engineering Intern](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214) (US - OR, Lake Oswego) hidden by title_exclude_unless: **software**
-- Walter P Moore: [Structural Intern](https://careers-walterpmoore.icims.com/jobs/4969/structural-intern/job) (Kansas City, MO, US) hidden by title_exclude_unless: **structural**
-- Walter P Moore: [Structural Intern](https://careers-walterpmoore.icims.com/jobs/4967/structural-intern/job) (Philadelphia, PA, US) hidden by title_exclude_unless: **structural**
-- Waymo: [2027 Summer Intern, PhD, Generative Sensor Simulation](https://careers.withwaymo.com/jobs?gh_jid=8414710) (Mountain View, California, United States) hidden by description_exclude: **phd-only title**
-- Zebra: [2027 Summer Internship (US) - Gen AI, Product Management](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655) (2 Locations (Holtsville New York)) hidden by title_exclude_unless: **ai**
+- none
 
 ## Top rules by roles hidden
 - civil: 192
