@@ -5709,6 +5709,65 @@
     "intern"
    ],
    "max_per_term": 200
+  },
+  {
+   "name": "Lexington Medical",
+   "ats": "greenhouse",
+   "slug": "lexingtonmedical"
+  },
+  {
+   "name": "Rendezvous Robotics",
+   "ats": "greenhouse",
+   "slug": "rendezvousrobotics"
+  },
+  {
+   "name": "﻿General Matter",
+   "ats": "greenhouse",
+   "slug": "generalmatter"
+  },
+  {
+   "name": "Carlisle",
+   "ats": "smartrecruiters",
+   "slug": "Carlisle"
+  },
+  {
+   "name": "Farnsworth Group",
+   "ats": "greenhouse",
+   "slug": "farnsworthgroup"
+  },
+  {
+   "name": "Nintendo",
+   "ats": "greenhouse",
+   "slug": "nintendo"
+  },
+  {
+   "name": "Xcimer Energy",
+   "ats": "lever",
+   "slug": "xcimer"
+  },
+  {
+   "name": "ITT",
+   "ats": "icims",
+   "hosts": [
+    "careerhub-itt-inc.icims.com"
+   ]
+  },
+  {
+   "name": "Springs Window Fashions",
+   "ats": "icims",
+   "hosts": [
+    "careers-springswindowfashions.icims.com"
+   ]
+  },
+  {
+   "name": "Atoms",
+   "ats": "greenhouse",
+   "slug": "atoms"
+  },
+  {
+   "name": "DLR Group",
+   "ats": "greenhouse",
+   "slug": "dlrgroup"
   }
  ],
  "keywords": [
