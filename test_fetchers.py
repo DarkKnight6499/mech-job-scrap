@@ -1,4 +1,5 @@
 """Offline shape tests for the 2026-10 fetchers: canned responses stand in for http(), so a parser regression fails here, not silently in production."""
+import datetime
 import json
 from unittest import mock
 
@@ -115,7 +116,9 @@ def _scout(tmp_path, monkeypatch, jobs, state=None, cap=None, queue=None, notify
 
 
 def _job(i):
-    return dict(id=str(i), title=f"Mechanical Analyst {i}", location="New York, NY", url=f"https://x/{i}", posted="2026-10-01")
+    # relative date: a fixed one ages past the 60-day prune window and breaks these tests on a schedule
+    posted = (datetime.date.today() - datetime.timedelta(days=3)).isoformat()
+    return dict(id=str(i), title=f"Mechanical Analyst {i}", location="New York, NY", url=f"https://x/{i}", posted=posted)
 
 
 def test_flood_guard_queues_silently_with_one_summary(tmp_path, monkeypatch):
