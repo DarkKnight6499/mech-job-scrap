@@ -8496,10 +8496,6 @@
    ],
    "n": 1
   },
-  "Walt Disney Company": {
-   "rows": [],
-   "n": 0
-  },
   "Varex Imaging": {
    "rows": [],
    "n": 0
@@ -12293,23 +12289,36 @@
    ],
    "n": 6
   },
-  "Nevro": {
-   "rows": [],
-   "n": 0
-  },
   "Autodesk": {
    "rows": [],
    "n": 0
   },
-  "Torch Technologies": {
+  "Momentive": {
+   "rows": [
+    [
+     "/job/US-NY-Niskayuna/Summer-2027-Intern---Coatings-Marketing_R9826",
+     "Summer 2027 Intern - Coatings Marketing",
+     "US NY Niskayuna",
+     "https://momentive.wd1.myworkdayjobs.com/MC/job/US-NY-Niskayuna/Summer-2027-Intern---Coatings-Marketing_R9826",
+     "title_exclude",
+     "marketing",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
+  "Yeti": {
    "rows": [],
    "n": 0
   },
-  "Lear": {
+  "Kaiser Aluminum": {
    "rows": [],
    "n": 0
   },
-  "Cemex USA": {
+  "QuidelOrtho": {
    "rows": [],
    "n": 0
   },
@@ -12356,10 +12365,10 @@
      }
     ],
     [
-     "7987020003",
+     "7984943003",
      "Manufacturing Engineering Intern Spring 2027",
-     "Middle River, MD",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
+     "Long Beach, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
      "title_exclude",
      "spring 2027",
      {
@@ -12368,10 +12377,10 @@
      }
     ],
     [
-     "7984943003",
+     "7987020003",
      "Manufacturing Engineering Intern Spring 2027",
-     "Long Beach, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+     "Middle River, MD",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
      "title_exclude",
      "spring 2027",
      {
@@ -15124,6 +15133,10 @@
    "rows": [],
    "n": 0
   },
+  "Lear": {
+   "rows": [],
+   "n": 0
+  },
   "Tenneco": {
    "rows": [
     [
@@ -15180,24 +15193,24 @@
      }
     ],
     [
-     "1428892333",
-     "Technical Sales Summer 2027 Internship (U.S.)",
-     "Houston, TX, US, 77086",
-     "https://jobs.lincolnelectric.com/job/Houston-Technical-Sales-Summer-2027-Internship-%28U_S_%29-TX-77086/1428892333/",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-12-15",
-      "first_seen": ""
-     }
-    ],
-    [
      "1428830533",
      "Electrical Engineering Summer 2027 Internship (Michigan City, IN)",
      "Michigan City, IN, US, 46360",
      "https://jobs.lincolnelectric.com/job/Michigan-City-Electrical-Engineering-Summer-2027-Internship-%28Michigan-City%2C-IN%29-IN-46360/1428830533/",
      "title_exclude_unless",
      "electrical",
+     {
+      "posted": "2026-12-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1428892333",
+     "Technical Sales Summer 2027 Internship (U.S.)",
+     "Houston, TX, US, 77086",
+     "https://jobs.lincolnelectric.com/job/Houston-Technical-Sales-Summer-2027-Internship-%28U_S_%29-TX-77086/1428892333/",
+     "title_exclude",
+     "sales",
      {
       "posted": "2026-12-15",
       "first_seen": ""
@@ -15768,24 +15781,24 @@
   "Skyworks": {
    "rows": [
     [
-     "1431930100",
-     "RMI Timing Software Engineering Summer Intern (May-Aug '27)",
-     "Austin, TX, US, 78702",
-     "https://careers.skyworksinc.com/job/Austin-RMI-Timing-Software-Engineering-Summer-Intern-%28May-Aug-'27%29-TX-78702/1431930100/",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-12-17",
-      "first_seen": ""
-     }
-    ],
-    [
      "1431943000",
      "RF Design Engineering Co-Op (Jan - June '27)",
      "Andover, MA, US, 01810",
      "https://careers.skyworksinc.com/job/Andover-RF-Design-Engineering-Co-Op-%28Jan-June-'27%29-MA-01810/1431943000/",
      "title_exclude_unless",
      "rf",
+     {
+      "posted": "2026-12-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1431930100",
+     "RMI Timing Software Engineering Summer Intern (May-Aug '27)",
+     "Austin, TX, US, 78702",
+     "https://careers.skyworksinc.com/job/Austin-RMI-Timing-Software-Engineering-Summer-Intern-%28May-Aug-'27%29-TX-78702/1431930100/",
+     "title_exclude_unless",
+     "software",
      {
       "posted": "2026-12-17",
       "first_seen": ""
@@ -16023,24 +16036,24 @@
      }
     ],
     [
-     "1467506233",
-     "Process Engineer Intern - Wastewater",
-     "Houston, TX, US",
-     "https://careers.bv.com/job/Houston-Process-Engineer-Intern-Wastewater-TX-77001/1467506233/",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-12-17",
-      "first_seen": ""
-     }
-    ],
-    [
      "1467495833",
      "Civil Engineer Intern - Dams",
      "Tampa, FL, US",
      "https://careers.bv.com/job/Tampa-Civil-Engineer-Intern-Dams-FL-33601/1467495833/",
      "title_exclude_unless",
      "civil",
+     {
+      "posted": "2026-12-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1467506233",
+     "Process Engineer Intern - Wastewater",
+     "Houston, TX, US",
+     "https://careers.bv.com/job/Houston-Process-Engineer-Intern-Wastewater-TX-77001/1467506233/",
+     "title_exclude_unless",
+     "wastewater",
      {
       "posted": "2026-12-17",
       "first_seen": ""
@@ -16057,57 +16070,9 @@
       "posted": "2026-12-14",
       "first_seen": ""
      }
-    ],
-    [
-     "1456613233",
-     "Structural Engineer Intern, Transmission Line (Bloomington)",
-     "Bloomington, MN, US",
-     "https://careers.bv.com/job/Bloomington-Structural-Engineer-Intern%2C-Transmission-Line-%28Bloomington%29-MN/1456613233/",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1465171233",
-     "Civil Engineer Intern - Water (Charleston)",
-     "Charleston, SC, US",
-     "https://careers.bv.com/job/Charleston-Civil-Engineer-Intern-Water-%28Charleston%29-SC-29401/1465171233/",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1455795033",
-     "Civil Engineer Intern - Water (Richmond)",
-     "Richmond, VA, US",
-     "https://careers.bv.com/job/Richmond-Civil-Engineer-Intern-Water-%28Richmond%29-VA-23173/1455795033/",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-12-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1436393433",
-     "Civil Engineer Intern - Water (Northwest Region)",
-     "Tualatin, OR, US",
-     "https://careers.bv.com/job/Tualatin-Civil-Engineer-Intern-Water-%28Northwest-Region%29-OR/1436393433/",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-12-07",
-      "first_seen": ""
-     }
     ]
    ],
-   "n": 8
+   "n": 4
   },
   "Terracon": {
    "rows": [
@@ -17013,23 +16978,6 @@
    ],
    "n": 1
   },
-  "Momentive": {
-   "rows": [
-    [
-     "/job/US-NY-Niskayuna/Summer-2027-Intern---Coatings-Marketing_R9826",
-     "Summer 2027 Intern - Coatings Marketing",
-     "US NY Niskayuna",
-     "https://momentive.wd1.myworkdayjobs.com/MC/job/US-NY-Niskayuna/Summer-2027-Intern---Coatings-Marketing_R9826",
-     "title_exclude",
-     "marketing",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
   "Wacker": {
    "rows": [],
    "n": 0
@@ -17117,8 +17065,21 @@
    "n": 1
   },
   "Under Armour": {
-   "rows": [],
-   "n": 0
+   "rows": [
+    [
+     "1434354900",
+     "2027 Summer Internship, AI Automation",
+     "Baltimore, MD, US, 21230",
+     "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-AI-Automation-MD-21230/1434354900/",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
   },
   "Samsung Semiconductor": {
    "rows": [
@@ -17226,10 +17187,6 @@
    "n": 0
   },
   "Peloton": {
-   "rows": [],
-   "n": 0
-  },
-  "Yeti": {
    "rows": [],
    "n": 0
   },
@@ -17404,18 +17361,6 @@
      }
     ],
     [
-     "1457438800",
-     "Engineering Automation and AI Intern",
-     "San Diego, CA, US, 92121",
-     "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
      "1457785100",
      "Winter Engineering Intern",
      "Collegeville, PA, US, 19426",
@@ -17434,6 +17379,18 @@
      "https://jobs.ametek.com/job/San-Diego-FPGA-Engineering-Intern-CA-92121/1457438700/",
      "title_exclude_unless",
      "fpga",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1457438800",
+     "Engineering Automation and AI Intern",
+     "San Diego, CA, US, 92121",
+     "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/",
+     "title_exclude_unless",
+     "ai",
      {
       "posted": "2026-12-10",
       "first_seen": ""
@@ -17618,6 +17575,10 @@
    "n": 0
   },
   "Pacific Biosciences": {
+   "rows": [],
+   "n": 0
+  },
+  "Nevro": {
    "rows": [],
    "n": 0
   },
@@ -18691,10 +18652,10 @@
   "Olsson": {
    "rows": [
     [
-     "5408678008",
+     "5408723008",
      "Civil Engineering Internship - Data Centers Site Design",
-     "Fort Worth, TX",
-     "https://job-boards.greenhouse.io/olsson/jobs/5408678008",
+     "Des Moines, IA",
+     "https://job-boards.greenhouse.io/olsson/jobs/5408723008",
      "title_exclude_unless",
      "site design",
      {
@@ -18715,10 +18676,10 @@
      }
     ],
     [
-     "5408723008",
+     "5408678008",
      "Civil Engineering Internship - Data Centers Site Design",
-     "Des Moines, IA",
-     "https://job-boards.greenhouse.io/olsson/jobs/5408723008",
+     "Fort Worth, TX",
+     "https://job-boards.greenhouse.io/olsson/jobs/5408678008",
      "title_exclude_unless",
      "site design",
      {
@@ -18763,10 +18724,10 @@
      }
     ],
     [
-     "5473398008",
+     "5473405008",
      "Student Internship - Construction Materials Testing",
-     "Lincoln, NE",
-     "https://job-boards.greenhouse.io/olsson/jobs/5473398008",
+     "La Vista, NE; Omaha, NE",
+     "https://job-boards.greenhouse.io/olsson/jobs/5473405008",
      "title_exclude",
      "construction materials",
      {
@@ -18775,10 +18736,10 @@
      }
     ],
     [
-     "5473405008",
+     "5473398008",
      "Student Internship - Construction Materials Testing",
-     "La Vista, NE; Omaha, NE",
-     "https://job-boards.greenhouse.io/olsson/jobs/5473405008",
+     "Lincoln, NE",
+     "https://job-boards.greenhouse.io/olsson/jobs/5473398008",
      "title_exclude",
      "construction materials",
      {
@@ -18875,6 +18836,10 @@
    "n": 0
   },
   "Norfolk Southern": {
+   "rows": [],
+   "n": 0
+  },
+  "Cemex USA": {
    "rows": [],
    "n": 0
   },
@@ -19436,18 +19401,6 @@
      }
     ],
     [
-     "446720740637",
-     "Wireless Systems Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740637",
-     "title_exclude_unless",
-     "wireless",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
      "446720740636",
      "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
      "San Diego, California, United States of America",
@@ -19472,6 +19425,18 @@
      }
     ],
     [
+     "446720741668",
+     "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720741668",
+     "title_exclude",
+     "cloud",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
      "446720740525",
      "Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
      "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | New York City, New York, United States of America | Raleigh, North Carolina, United States of America | Santa Clara, California, United States of America",
@@ -19480,6 +19445,30 @@
      "machine learning",
      {
       "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740540",
+     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740540",
+     "title_exclude",
+     "citizenship required",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740637",
+     "Wireless Systems Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740637",
+     "title_exclude_unless",
+     "wireless",
+     {
+      "posted": "2026-08-25",
       "first_seen": ""
      }
     ],
@@ -19518,48 +19507,12 @@
       "posted": "2026-08-25",
       "first_seen": ""
      }
-    ],
-    [
-     "446720741668",
-     "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720741668",
-     "title_exclude",
-     "cloud",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740540",
-     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740540",
-     "title_exclude",
-     "citizenship required",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
     ]
    ],
    "n": 10
   },
   "Trane": {
    "rows": [
-    [
-     "/job/Davidson-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15131-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Davidson, North Carolina",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Davidson-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15131-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ],
     [
      "/job/Atlanta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15276-1",
      "2027 Technical Sales Intern - Equipment",
@@ -20365,7 +20318,7 @@
      }
     ]
    ],
-   "n": 68
+   "n": 67
   },
   "Expand Energy": {
    "rows": [],
@@ -20384,6 +20337,10 @@
    "n": 0
   },
   "J.S. Held": {
+   "rows": [],
+   "n": 0
+  },
+  "Walt Disney Company": {
    "rows": [],
    "n": 0
   },
@@ -20538,10 +20495,6 @@
    "rows": [],
    "n": 0
   },
-  "Kaiser Aluminum": {
-   "rows": [],
-   "n": 0
-  },
   "Saint-Gobain": {
    "rows": [],
    "n": 0
@@ -20600,6 +20553,10 @@
    "n": 3
   },
   "Pyka": {
+   "rows": [],
+   "n": 0
+  },
+  "Torch Technologies": {
    "rows": [],
    "n": 0
   },
@@ -20740,18 +20697,6 @@
      }
     ],
     [
-     "8757448002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Waltham, Massachusetts, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8757448002?gh_jid=8757448002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-08-27",
-      "first_seen": ""
-     }
-    ],
-    [
      "8827599002",
      "Technical Intern, Structural Engineering Summer 2027",
      "Denver, Colorado, United States",
@@ -20764,18 +20709,6 @@
      }
     ],
     [
-     "8924066002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Oakland, California, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8924066002?gh_jid=8924066002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
      "8827635002",
      "Technical Intern, Structural Engineering Summer 2027",
      "Los Angeles, California, United States",
@@ -20784,6 +20717,30 @@
      "structural",
      {
       "posted": "2026-09-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8757448002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Waltham, Massachusetts, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8757448002?gh_jid=8757448002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-08-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8924066002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Oakland, California, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8924066002?gh_jid=8924066002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-29",
       "first_seen": ""
      }
     ],
@@ -21118,10 +21075,6 @@
    "n": 3
   },
   "RES": {
-   "rows": [],
-   "n": 0
-  },
-  "QuidelOrtho": {
    "rows": [],
    "n": 0
   },
