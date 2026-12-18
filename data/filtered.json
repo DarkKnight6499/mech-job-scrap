@@ -3615,23 +3615,6 @@
    ],
    "n": 2
   },
-  "Zebra": {
-   "rows": [
-    [
-     "/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655",
-     "2027 Summer Internship (US) - Gen AI, Product Management",
-     "2 Locations (Holtsville New York)",
-     "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-30",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
   "Cognex": {
    "rows": [],
    "n": 0
@@ -5817,10 +5800,6 @@
     ]
    ],
    "n": 11
-  },
-  "Duke Energy": {
-   "rows": [],
-   "n": 0
   },
   "Ameren": {
    "rows": [
@@ -8377,10 +8356,6 @@
    ],
    "n": 7
   },
-  "Plastipak": {
-   "rows": [],
-   "n": 0
-  },
   "Vermeer": {
    "rows": [
     [
@@ -8497,10 +8472,6 @@
    "n": 1
   },
   "Varex Imaging": {
-   "rows": [],
-   "n": 0
-  },
-  "Crown Holdings": {
    "rows": [],
    "n": 0
   },
@@ -12318,9 +12289,707 @@
    "rows": [],
    "n": 0
   },
-  "QuidelOrtho": {
+  "Vast": {
    "rows": [],
    "n": 0
+  },
+  "Formlabs": {
+   "rows": [
+    [
+     "8434896",
+     "Business Systems Engineer Intern (Summer 2027)",
+     "Somerville, MA",
+     "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
+     "title_exclude_unless",
+     "business",
+     {
+      "posted": "2026-12-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8148251",
+     "Electrical Engineering Intern (Summer 2027)",
+     "Somerville, MA",
+     "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8172394",
+     "Hardware R&D Engineering Intern (Summer 2027)",
+     "Somerville, MA",
+     "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
+     "title_exclude_unless",
+     "hardware",
+     {
+      "posted": "2026-09-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8186619",
+     "Hardware Reliability Intern (Summer 2027)",
+     "Somerville, MA",
+     "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
+     "title_exclude_unless",
+     "hardware",
+     {
+      "posted": "2026-09-08",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8212683",
+     "Hardware Systems Integration Intern (Summer 2027)",
+     "Somerville, MA",
+     "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
+     "title_exclude_unless",
+     "hardware",
+     {
+      "posted": "2026-10-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8161817",
+     "Manufacturing Engineering Intern (Winter/Spring 2027)",
+     "Somerville, MA",
+     "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
+     "title_exclude",
+     "winter",
+     {
+      "posted": "2026-09-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8212694",
+     "PhD Intern - Materials Science (Summer 2027)",
+     "Somerville, MA",
+     "https://careers.formlabs.com/job/8212694/apply/?gh_jid=8212694",
+     "description_exclude",
+     "phd-only title",
+     {
+      "posted": "2026-09-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8360209",
+     "Social Media Engineering Intern (Winter/Spring 2027)",
+     "Somerville, MA",
+     "https://careers.formlabs.com/job/8360209/apply/?gh_jid=8360209",
+     "title_exclude",
+     "winter",
+     {
+      "posted": "2026-11-10",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 8
+  },
+  "Hyliion": {
+   "rows": [],
+   "n": 0
+  },
+  "Eastman": {
+   "rows": [],
+   "n": 0
+  },
+  "Texas Instruments": {
+   "rows": [
+    [
+     "25015813",
+     "Facilities Civil, Structural, Architectural Internship",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25015813",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-09-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25015924",
+     "Analog Design Engineering Intern - ATD",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25015924",
+     "title_exclude_unless",
+     "analog",
+     {
+      "posted": "2026-10-07",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25016340",
+     "Systems Engineering Intern - MEMS",
+     "Santa Clara, CA, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016340",
+     "title_exclude",
+     "mems",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25016336",
+     "Systems Engineering Intern (Robotics and AI) at Kilby Labs",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336",
+     "title_exclude",
+     "kilby",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25016339",
+     "Synthetic Data for Edge AI System Engineer Intern",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016339",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25016331",
+     "Compute In-Memory System Engineer Intern",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016331",
+     "title_exclude_unless",
+     "compute in-memory",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25016332",
+     "Systems Engineering Intern - Edge AI",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25017540",
+     "Systems Marketing Engineering Intern (SEM)",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017540",
+     "title_exclude",
+     "marketing",
+     {
+      "posted": "2026-09-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25017474",
+     "2027 Manufacturing Technician Intern (Dallas/Richardson, TX)",
+     "Richardson, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017474",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25017543",
+     "Analog IC Design Engineering Intern - Bachelors",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017543",
+     "title_exclude_unless",
+     "analog",
+     {
+      "posted": "2026-09-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25017544",
+     "Analog IC Design Engineering Intern - MS/PhD",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017544",
+     "title_exclude_unless",
+     "analog",
+     {
+      "posted": "2026-09-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25017545",
+     "Design Verification Engineering Intern - Bachelors",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017545",
+     "title_exclude_unless",
+     "verification",
+     {
+      "posted": "2026-09-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25017546",
+     "Design Verification Engineering Intern - MS/PhD",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017546",
+     "title_exclude_unless",
+     "verification",
+     {
+      "posted": "2026-09-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25017547",
+     "Digital IC Design Engineering Intern - Bachelors",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017547",
+     "title_exclude_unless",
+     "digital ic",
+     {
+      "posted": "2026-09-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25017548",
+     "Digital IC Design Engineering Intern - MS/PhD",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017548",
+     "title_exclude_unless",
+     "digital ic",
+     {
+      "posted": "2026-09-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25017582",
+     "Product Marketing Engineering Intern",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017582",
+     "title_exclude",
+     "marketing",
+     {
+      "posted": "2026-09-08",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25017852",
+     "Portfolio Marketing Engineering Intern",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017852",
+     "title_exclude",
+     "marketing",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25017978",
+     "Information Technology Intern \u2013 Data Engineering",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017978",
+     "title_exclude",
+     "information technology",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25020319",
+     "Analog IC Design (AI/ML) Engineering Intern",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25020328",
+     "Machine Learning Research Engineering Intern - Kilby Labs",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328",
+     "title_exclude",
+     "machine learning",
+     {
+      "posted": "2026-12-01",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 20
+  },
+  "Qorvo": {
+   "rows": [
+    [
+     "1421457600",
+     "Software Engineer Intern",
+     "Richardson, TX, US, 75080",
+     "https://careers.qorvo.com/job/Richardson-Software-Engineer-Intern-TX-75080/1421457600/",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-12-14",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
+  "BWX Technologies": {
+   "rows": [
+    [
+     "1459167200",
+     "Environmental Health & Safety (EHS) Intern",
+     "Lynchburg, VA, US",
+     "https://careers.bwxt.com/job/Lynchburg-Environmental-Health-&-Safety-%28EHS%29-Intern-VA-24501/1459167200/",
+     "title_exclude_unless",
+     "environmental health",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1451051300",
+     "Intern, Electrical Engineer",
+     "Barberton, OH, US",
+     "https://careers.bwxt.com/job/Barberton-Intern%2C-Electrical-Engineer-OH/1451051300/",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1457778700",
+     "Structural Design Intern",
+     "Lynchburg, VA, US",
+     "https://careers.bwxt.com/job/Lynchburg-Structural-Design-Intern-VA-24501/1457778700/",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
+  "Entergy": {
+   "rows": [
+    [
+     "1439246500",
+     "Student, Intern, Production Technician, Summer 2027",
+     "Lake Charles, Louisiana, United States",
+     "https://jobs.entergy.com/job/Lake-Charles-Student%2C-Intern%2C-Production-Technician%2C-Summer-2027-Loui/1439246500/",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-12-09",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
+  "Nucor": {
+   "rows": [
+    [
+     "1454609800",
+     "NSMEM 2027 Electrical Summer Intern Program",
+     "Memphis, TN, US, 38109",
+     "https://jobs.nucor.com/job/Memphis-NSMEM-2027-Electrical-Summer-Intern-Program-TN-38109/1454609800/",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1453154300",
+     "Structural Engineer Intern",
+     "Rock Hill, SC, US, 29730",
+     "https://jobs.nucor.com/job/Rock-Hill-Structural-Engineer-Intern-SC-29730/1453154300/",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-11-23",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 2
+  },
+  "Reliable Robotics": {
+   "rows": [
+    [
+     "b5068379-a36c-4b10-ab38-1c0282f24a69",
+     "Electrical Systems Integration Intern (Summer 2027)",
+     "Mountain View, CA",
+     "https://jobs.ashbyhq.com/reliable-robotics/b5068379-a36c-4b10-ab38-1c0282f24a69",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "131987a0-ede9-4291-9cd2-1aaadabd2a54",
+     "FPGA Engineering Intern (Summer 2027)",
+     "Mountain View, CA",
+     "https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54",
+     "title_exclude_unless",
+     "fpga",
+     {
+      "posted": "2026-11-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "0af72d5a-87b7-49a1-b49e-424d28758c9e",
+     "Hardware Test Engineering Intern (Summer 2027)",
+     "Mountain View, CA",
+     "https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e",
+     "title_exclude_unless",
+     "hardware",
+     {
+      "posted": "2026-11-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "cbd31c94-5a83-4d1e-8252-de67a5e594ed",
+     "Flight Software Engineer Intern (Summer 2027)",
+     "Mountain View, CA",
+     "https://jobs.ashbyhq.com/reliable-robotics/cbd31c94-5a83-4d1e-8252-de67a5e594ed",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-13",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 4
+  },
+  "Komatsu America": {
+   "rows": [
+    [
+     "1456395800",
+     "Hardware Intern",
+     "Warrendale, PA, US, 15086",
+     "https://komatsu.jobs/job/Warrendale-Hardware-Intern-PA-15086/1456395800/",
+     "title_exclude_unless",
+     "hardware",
+     {
+      "posted": "2026-12-07",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
+  "Qualcomm": {
+   "rows": [
+    [
+     "446720737089",
+     "Embedded Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720737089",
+     "title_exclude_unless",
+     "embedded",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740636",
+     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740636",
+     "title_exclude_unless",
+     "cyber",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740640",
+     "Multimedia Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740640",
+     "title_exclude",
+     "multimedia",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720741668",
+     "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720741668",
+     "title_exclude",
+     "cloud",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740525",
+     "Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | New York City, New York, United States of America | Raleigh, North Carolina, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740525",
+     "title_exclude",
+     "machine learning",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740540",
+     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740540",
+     "title_exclude",
+     "citizenship required",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740637",
+     "Wireless Systems Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740637",
+     "title_exclude_unless",
+     "wireless",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740912",
+     "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740912",
+     "title_exclude_unless",
+     "rf",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740529",
+     "Software Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740529",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740649",
+     "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | Tempe, Arizona, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740649",
+     "title_exclude",
+     "digital design",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 10
+  },
+  "Walt Disney Company": {
+   "rows": [],
+   "n": 0
+  },
+  "Elveo": {
+   "rows": [],
+   "n": 0
+  },
+  "Saint-Gobain": {
+   "rows": [],
+   "n": 0
+  },
+  "Torch Technologies": {
+   "rows": [],
+   "n": 0
+  },
+  "AtriCure": {
+   "rows": [],
+   "n": 0
+  },
+  "RES": {
+   "rows": [],
+   "n": 0
+  },
+  "Lexington Medical": {
+   "rows": [],
+   "n": 0
+  },
+  "Carlisle": {
+   "rows": [
+    [
+     "3743990017193706",
+     "R&D Analytical Intern (Spring Semester)",
+     "Carlisle, Pennsylvania, us",
+     "https://jobs.smartrecruiters.com/Carlisle/3743990017193706",
+     "title_exclude",
+     "spring",
+     {
+      "posted": "2026-12-02",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
   },
   "Relativity Space": {
    "rows": [],
@@ -12745,10 +13414,6 @@
    ],
    "n": 10
   },
-  "Vast": {
-   "rows": [],
-   "n": 0
-  },
   "Lucid Motors": {
    "rows": [
     [
@@ -13144,107 +13809,6 @@
    "rows": [],
    "n": 0
   },
-  "Formlabs": {
-   "rows": [
-    [
-     "8434896",
-     "Business Systems Engineer Intern (Summer 2027)",
-     "Somerville, MA",
-     "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
-     "title_exclude_unless",
-     "business",
-     {
-      "posted": "2026-12-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8148251",
-     "Electrical Engineering Intern (Summer 2027)",
-     "Somerville, MA",
-     "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8172394",
-     "Hardware R&D Engineering Intern (Summer 2027)",
-     "Somerville, MA",
-     "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
-     "title_exclude_unless",
-     "hardware",
-     {
-      "posted": "2026-09-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8186619",
-     "Hardware Reliability Intern (Summer 2027)",
-     "Somerville, MA",
-     "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
-     "title_exclude_unless",
-     "hardware",
-     {
-      "posted": "2026-09-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8212683",
-     "Hardware Systems Integration Intern (Summer 2027)",
-     "Somerville, MA",
-     "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
-     "title_exclude_unless",
-     "hardware",
-     {
-      "posted": "2026-10-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8161817",
-     "Manufacturing Engineering Intern (Winter/Spring 2027)",
-     "Somerville, MA",
-     "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
-     "title_exclude",
-     "winter",
-     {
-      "posted": "2026-09-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8212694",
-     "PhD Intern - Materials Science (Summer 2027)",
-     "Somerville, MA",
-     "https://careers.formlabs.com/job/8212694/apply/?gh_jid=8212694",
-     "description_exclude",
-     "phd-only title",
-     {
-      "posted": "2026-09-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8360209",
-     "Social Media Engineering Intern (Winter/Spring 2027)",
-     "Somerville, MA",
-     "https://careers.formlabs.com/job/8360209/apply/?gh_jid=8360209",
-     "title_exclude",
-     "winter",
-     {
-      "posted": "2026-11-10",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 8
-  },
   "Anybotics": {
    "rows": [],
    "n": 0
@@ -13448,10 +14012,6 @@
    "n": 0
   },
   "1X": {
-   "rows": [],
-   "n": 0
-  },
-  "Hyliion": {
    "rows": [],
    "n": 0
   },
@@ -14222,12 +14782,16 @@
      "description_exclude",
      "undergrad-only title",
      {
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "first_seen": ""
      }
     ]
    ],
    "n": 1
+  },
+  "Crown Holdings": {
+   "rows": [],
+   "n": 0
   },
   "Graco": {
    "rows": [
@@ -14239,7 +14803,7 @@
      "title_exclude",
      "analytics intern",
      {
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "first_seen": ""
      }
     ],
@@ -14251,7 +14815,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-02",
+      "posted": "2026-12-01",
       "first_seen": ""
      }
     ],
@@ -14305,6 +14869,23 @@
     ]
    ],
    "n": 6
+  },
+  "Zebra": {
+   "rows": [
+    [
+     "/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103628",
+     "2027 Summer Internship (US) - Electrical Engineer",
+     "Holtsville, New York",
+     "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103628",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
   },
   "Fluence": {
    "rows": [],
@@ -15042,6 +15623,18 @@
      }
     ],
     [
+     "1330996400",
+     "STRUCTURAL/CIVIL ENGINEER SKILLBRIDGE INTERN(PLANT OPERATIONS",
+     "Newport News, Virginia, United States",
+     "https://careers.huntingtoningalls.com/job/Newport-News-STRUCTURALCIVIL-ENGINEER-SKILLBRIDGE-INTERN%28PLANT-OPERATIONS-Virg/1330996400/",
+     "title_exclude",
+     "skillbridge",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
      "1330996500",
      "ELECTRICAL ENGINEER SKILLBRIDGE INTERN(PLANT OPERATIONS",
      "Newport News, Virginia, United States",
@@ -15058,18 +15651,6 @@
      "ENGINEERING TECH SKILLBRIDGE INTERN",
      "Newport News, Virginia, United States",
      "https://careers.huntingtoningalls.com/job/Newport-News-ENGINEERING-TECH-SKILLBRIDGE-INTERN-Virg/1330995100/",
-     "title_exclude",
-     "skillbridge",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1330996400",
-     "STRUCTURAL/CIVIL ENGINEER SKILLBRIDGE INTERN(PLANT OPERATIONS",
-     "Newport News, Virginia, United States",
-     "https://careers.huntingtoningalls.com/job/Newport-News-STRUCTURALCIVIL-ENGINEER-SKILLBRIDGE-INTERN%28PLANT-OPERATIONS-Virg/1330996400/",
      "title_exclude",
      "skillbridge",
      {
@@ -15153,10 +15734,6 @@
     ]
    ],
    "n": 1
-  },
-  "Eastman": {
-   "rows": [],
-   "n": 0
   },
   "Arkema": {
    "rows": [],
@@ -15507,14 +16084,14 @@
   "Boston Scientific": {
    "rows": [
     [
-     "1431682200",
-     "Packaging Engineering Co-op - Fall 2027",
-     "St. Paul, MN, US",
-     "https://jobs.bostonscientific.com/job/St_-Paul-Packaging-Engineering-Co-op-Fall-2027-MN-55101/1431682200/",
-     "title_exclude",
-     "fall 2027",
+     "1433424600",
+     "Software Test Engineer Intern",
+     "Waltham, MA, US, 02138",
+     "https://jobs.bostonscientific.com/job/Waltham-Software-Test-Engineer-Intern-MA-02138/1433424600/",
+     "title_exclude_unless",
+     "software",
      {
-      "posted": "2026-12-17",
+      "posted": "2026-12-18",
       "first_seen": ""
      }
     ],
@@ -15529,266 +16106,57 @@
       "posted": "2026-12-17",
       "first_seen": ""
      }
-    ]
-   ],
-   "n": 2
-  },
-  "Texas Instruments": {
-   "rows": [
-    [
-     "25015813",
-     "Facilities Civil, Structural, Architectural Internship",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25015813",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-09-09",
-      "first_seen": ""
-     }
     ],
     [
-     "25015924",
-     "Analog Design Engineering Intern - ATD",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25015924",
-     "title_exclude_unless",
-     "analog",
-     {
-      "posted": "2026-10-07",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25016340",
-     "Systems Engineering Intern - MEMS",
-     "Santa Clara, CA, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016340",
+     "1431682200",
+     "Packaging Engineering Co-op - Fall 2027",
+     "St. Paul, MN, US",
+     "https://jobs.bostonscientific.com/job/St_-Paul-Packaging-Engineering-Co-op-Fall-2027-MN-55101/1431682200/",
      "title_exclude",
-     "mems",
+     "fall 2027",
      {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25016336",
-     "Systems Engineering Intern (Robotics and AI) at Kilby Labs",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336",
-     "title_exclude",
-     "kilby",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25016339",
-     "Synthetic Data for Edge AI System Engineer Intern",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016339",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25016331",
-     "Compute In-Memory System Engineer Intern",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016331",
-     "title_exclude_unless",
-     "compute in-memory",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25016332",
-     "Systems Engineering Intern - Edge AI",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25017540",
-     "Systems Marketing Engineering Intern (SEM)",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017540",
-     "title_exclude",
-     "marketing",
-     {
-      "posted": "2026-09-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25017474",
-     "2027 Manufacturing Technician Intern (Dallas/Richardson, TX)",
-     "Richardson, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017474",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25017543",
-     "Analog IC Design Engineering Intern - Bachelors",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017543",
-     "title_exclude_unless",
-     "analog",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25017544",
-     "Analog IC Design Engineering Intern - MS/PhD",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017544",
-     "title_exclude_unless",
-     "analog",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25017545",
-     "Design Verification Engineering Intern - Bachelors",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017545",
-     "title_exclude_unless",
-     "verification",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25017546",
-     "Design Verification Engineering Intern - MS/PhD",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017546",
-     "title_exclude_unless",
-     "verification",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25017547",
-     "Digital IC Design Engineering Intern - Bachelors",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017547",
-     "title_exclude_unless",
-     "digital ic",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25017548",
-     "Digital IC Design Engineering Intern - MS/PhD",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017548",
-     "title_exclude_unless",
-     "digital ic",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25017582",
-     "Product Marketing Engineering Intern",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017582",
-     "title_exclude",
-     "marketing",
-     {
-      "posted": "2026-09-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25017852",
-     "Portfolio Marketing Engineering Intern",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017852",
-     "title_exclude",
-     "marketing",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25017978",
-     "Information Technology Intern \u2013 Data Engineering",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017978",
-     "title_exclude",
-     "information technology",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25020319",
-     "Analog IC Design (AI/ML) Engineering Intern",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25020328",
-     "Machine Learning Research Engineering Intern - Kilby Labs",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328",
-     "title_exclude",
-     "machine learning",
-     {
-      "posted": "2026-12-01",
+      "posted": "2026-12-17",
       "first_seen": ""
      }
     ]
    ],
-   "n": 20
+   "n": 3
   },
   "Skyworks": {
    "rows": [
     [
-     "1431943000",
-     "RF Design Engineering Co-Op (Jan - June '27)",
-     "Andover, MA, US, 01810",
-     "https://careers.skyworksinc.com/job/Andover-RF-Design-Engineering-Co-Op-%28Jan-June-'27%29-MA-01810/1431943000/",
+     "1452252300",
+     "Semiconductor Packaging Summer Intern (May - Aug '27)",
+     "Irvine, CA, US, 92617",
+     "https://careers.skyworksinc.com/job/Irvine-Semiconductor-Packaging-Summer-Intern-%28May-Aug-'27%29-CA-92617/1452252300/",
      "title_exclude_unless",
-     "rf",
+     "semiconductor",
      {
-      "posted": "2026-12-17",
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1452146800",
+     "Product Engineering Winter/Spring Co-Op (Jan-June '27)",
+     "Irvine, CA, US, 92617",
+     "https://careers.skyworksinc.com/job/Irvine-Product-Engineering-WinterSpring-Co-Op-%28Jan-June-'27%29-CA-92617/1452146800/",
+     "title_exclude",
+     "winter",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1422655400",
+     "RF Validation Engineer - Winter/Spring Co-Op (Jan-June '27)",
+     "Andover, MA, US, 01810",
+     "https://careers.skyworksinc.com/job/Andover-RF-Validation-Engineer-WinterSpring-Co-Op-%28Jan-June-'27%29-MA-01810/1422655400/",
+     "title_exclude",
+     "winter",
+     {
+      "posted": "2026-12-18",
       "first_seen": ""
      }
     ],
@@ -15817,48 +16185,19 @@
      }
     ],
     [
-     "1420863100",
-     "Audio Systems Engineering Intern-Summer 2027",
-     "Hillsboro, OR, US, 97006",
-     "https://careers.skyworksinc.com/job/Hillsboro-Audio-Systems-Engineering-Intern-Summer-2027-OR-97006/1420863100/",
-     "title_exclude_unless",
-     "audio",
-     {
-      "posted": "2026-12-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1430083200",
-     "RF Test Engineering Co-Op (June '27 - December '27)",
-     "Woburn, MA, US, 01801",
-     "https://careers.skyworksinc.com/job/Woburn-RF-Test-Engineering-Co-Op-%28June-'27-December-'27%29-MA-01801/1430083200/",
+     "1431943000",
+     "RF Design Engineering Co-Op (Jan - June '27)",
+     "Andover, MA, US, 01810",
+     "https://careers.skyworksinc.com/job/Andover-RF-Design-Engineering-Co-Op-%28Jan-June-'27%29-MA-01810/1431943000/",
      "title_exclude_unless",
      "rf",
      {
-      "posted": "2026-12-11",
+      "posted": "2026-12-17",
       "first_seen": ""
      }
     ]
    ],
-   "n": 5
-  },
-  "Qorvo": {
-   "rows": [
-    [
-     "1421457600",
-     "Software Engineer Intern",
-     "Richardson, TX, US, 75080",
-     "https://careers.qorvo.com/job/Richardson-Software-Engineer-Intern-TX-75080/1421457600/",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-12-14",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
+   "n": 6
   },
   "onsemi": {
    "rows": [],
@@ -16898,6 +17237,42 @@
   "Westinghouse": {
    "rows": [
     [
+     "1422604000",
+     "Summer Intern -Electrical Engineering",
+     "Cranberry Township, PA, US, 16066",
+     "http://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Electrical-Engineering-PA-16066/1422604000/",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1422590700",
+     "Summer Intern - Civil / Structural Engineering",
+     "Cranberry Township, PA, US, 16066",
+     "http://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Civil-Structural-Engineering-PA-16066/1422590700/",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1422595200",
+     "Summer Intern -Computer Engineering / Software Engineering",
+     "Cranberry Township, PA, US, 16066",
+     "http://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Computer-Engineering-Software-Engineering-PA-16066/1422595200/",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
      "1451729000",
      "Summer Intern - Electrical Engineer",
      "Warrendale, PA, US",
@@ -16934,7 +17309,7 @@
      }
     ]
    ],
-   "n": 3
+   "n": 6
   },
   "Vestas": {
    "rows": [],
@@ -16993,47 +17368,6 @@
   "Kemira": {
    "rows": [],
    "n": 0
-  },
-  "BWX Technologies": {
-   "rows": [
-    [
-     "1459167200",
-     "Environmental Health & Safety (EHS) Intern",
-     "Lynchburg, VA, US",
-     "https://careers.bwxt.com/job/Lynchburg-Environmental-Health-&-Safety-%28EHS%29-Intern-VA-24501/1459167200/",
-     "title_exclude_unless",
-     "environmental health",
-     {
-      "posted": "2026-12-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1451051300",
-     "Intern, Electrical Engineer",
-     "Barberton, OH, US",
-     "https://careers.bwxt.com/job/Barberton-Intern%2C-Electrical-Engineer-OH/1451051300/",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1457778700",
-     "Structural Design Intern",
-     "Lynchburg, VA, US",
-     "https://careers.bwxt.com/job/Lynchburg-Structural-Design-Intern-VA-24501/1457778700/",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
   },
   "Centrus Energy": {
    "rows": [],
@@ -17202,6 +17536,10 @@
    "rows": [],
    "n": 0
   },
+  "Duke Energy": {
+   "rows": [],
+   "n": 0
+  },
   "Dominion Energy": {
    "rows": [
     [
@@ -17226,23 +17564,6 @@
   "Con Edison": {
    "rows": [],
    "n": 0
-  },
-  "Entergy": {
-   "rows": [
-    [
-     "1439246500",
-     "Student, Intern, Production Technician, Summer 2027",
-     "Lake Charles, Louisiana, United States",
-     "https://jobs.entergy.com/job/Lake-Charles-Student%2C-Intern%2C-Production-Technician%2C-Summer-2027-Loui/1439246500/",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-12-09",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
   },
   "Cheniere": {
    "rows": [],
@@ -17272,12 +17593,60 @@
   "Hubbell": {
    "rows": [
     [
+     "1452300100",
+     "EHS Co-Op (Spring 2027)",
+     "Leeds, AL, US, 35094",
+     "https://careers.hubbell.com/job/Leeds-EHS-Co-Op-%28Spring-2027%29-AL-35094/1452300100/",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
      "1431911200",
      "2027 Summer Intern: Finance - Reporting & Automation",
      "St. Louis, MO, US, 63146",
      "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Reporting-&-Automation-MO-63146/1431911200/",
      "title_exclude",
      "finance",
+     {
+      "posted": "2026-12-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1452300700",
+     "Engineering Co-Op (Spring 2028)",
+     "Leeds, AL, US, 35094",
+     "https://careers.hubbell.com/job/Leeds-Engineering-Co-Op-%28Spring-2028%29-AL-35094/1452300700/",
+     "title_exclude",
+     "spring 2028",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1452301200",
+     "Engineering Co-Op (Fall 2027)",
+     "Leeds, AL, US, 35094",
+     "https://careers.hubbell.com/job/Leeds-Engineering-Co-Op-%28Fall-2027%29-AL-35094/1452301200/",
+     "title_exclude",
+     "fall 2027",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1451751600",
+     "Engineering Co-Op: June 2027-January 2028",
+     "Centralia, MO, US, 65240",
+     "https://careers.hubbell.com/job/Centralia-Engineering-Co-Op-June-2027-January-2028-MO-65240/1451751600/",
+     "title_exclude",
+     "january",
      {
       "posted": "2026-12-17",
       "first_seen": ""
@@ -17292,18 +17661,6 @@
      "ai",
      {
       "posted": "2026-12-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1451751600",
-     "Engineering Co-Op: June 2027-January 2028",
-     "Centralia, MO, US, 65240",
-     "https://careers.hubbell.com/job/Centralia-Engineering-Co-Op-June-2027-January-2028-MO-65240/1451751600/",
-     "title_exclude",
-     "january",
-     {
-      "posted": "2026-12-17",
       "first_seen": ""
      }
     ],
@@ -17330,24 +17687,24 @@
       "posted": "2026-12-12",
       "first_seen": ""
      }
-    ],
-    [
-     "1371938900",
-     "Engineering Co-Op (Spring 2027)",
-     "Leeds, AL, US, 35094",
-     "https://careers.hubbell.com/job/Leeds-Engineering-Co-Op-%28Spring-2027%29-AL-35094/1371938900/",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-12-09",
-      "first_seen": ""
-     }
     ]
    ],
-   "n": 6
+   "n": 8
   },
   "AMETEK": {
    "rows": [
+    [
+     "1452079200",
+     "Manufacturing Engineer Spring Intern",
+     "Aurora, IL, US, 60504",
+     "https://jobs.ametek.com/job/Aurora-Manufacturing-Engineer-Spring-Intern-IL-60504/1452079200/",
+     "title_exclude",
+     "spring",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
     [
      "1420689600",
      "AI Automation Intern",
@@ -17357,18 +17714,6 @@
      "ai",
      {
       "posted": "2026-12-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1457785100",
-     "Winter Engineering Intern",
-     "Collegeville, PA, US, 19426",
-     "https://jobs.ametek.com/job/Collegeville-Winter-Engineering-Intern-PA-19426/1457785100/",
-     "title_exclude",
-     "winter",
-     {
-      "posted": "2026-12-10",
       "first_seen": ""
      }
     ],
@@ -17397,6 +17742,18 @@
      }
     ],
     [
+     "1457785100",
+     "Winter Engineering Intern",
+     "Collegeville, PA, US, 19426",
+     "https://jobs.ametek.com/job/Collegeville-Winter-Engineering-Intern-PA-19426/1457785100/",
+     "title_exclude",
+     "winter",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
      "1438454000",
      "Electrical Engineering Co-op - Summer 2027",
      "Kent, OH, US, 44240",
@@ -17405,18 +17762,6 @@
      "electrical",
      {
       "posted": "2026-12-05",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1443124600",
-     "Electrical Engineering Intern - Spring 2027",
-     "Kent, OH, US, 44240",
-     "https://jobs.ametek.com/job/Kent-Electrical-Engineering-Intern-Spring-2027-OH-44240/1443124600/",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-11-21",
       "first_seen": ""
      }
     ],
@@ -17431,38 +17776,21 @@
       "posted": "2026-11-21",
       "first_seen": ""
      }
-    ]
-   ],
-   "n": 7
-  },
-  "Nucor": {
-   "rows": [
-    [
-     "1454609800",
-     "NSMEM 2027 Electrical Summer Intern Program",
-     "Memphis, TN, US, 38109",
-     "https://jobs.nucor.com/job/Memphis-NSMEM-2027-Electrical-Summer-Intern-Program-TN-38109/1454609800/",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-30",
-      "first_seen": ""
-     }
     ],
     [
-     "1453154300",
-     "Structural Engineer Intern",
-     "Rock Hill, SC, US, 29730",
-     "https://jobs.nucor.com/job/Rock-Hill-Structural-Engineer-Intern-SC-29730/1453154300/",
-     "title_exclude_unless",
-     "structural",
+     "1443124600",
+     "Electrical Engineering Intern - Spring 2027",
+     "Kent, OH, US, 44240",
+     "https://jobs.ametek.com/job/Kent-Electrical-Engineering-Intern-Spring-2027-OH-44240/1443124600/",
+     "title_exclude",
+     "spring 2027",
      {
-      "posted": "2026-11-23",
+      "posted": "2026-11-21",
       "first_seen": ""
      }
     ]
    ],
-   "n": 2
+   "n": 8
   },
   "Fortune Brands": {
    "rows": [],
@@ -17516,59 +17844,6 @@
   "Zone 5 Technologies": {
    "rows": [],
    "n": 0
-  },
-  "Reliable Robotics": {
-   "rows": [
-    [
-     "b5068379-a36c-4b10-ab38-1c0282f24a69",
-     "Electrical Systems Integration Intern (Summer 2027)",
-     "Mountain View, CA",
-     "https://jobs.ashbyhq.com/reliable-robotics/b5068379-a36c-4b10-ab38-1c0282f24a69",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "131987a0-ede9-4291-9cd2-1aaadabd2a54",
-     "FPGA Engineering Intern (Summer 2027)",
-     "Mountain View, CA",
-     "https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54",
-     "title_exclude_unless",
-     "fpga",
-     {
-      "posted": "2026-11-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "0af72d5a-87b7-49a1-b49e-424d28758c9e",
-     "Hardware Test Engineering Intern (Summer 2027)",
-     "Mountain View, CA",
-     "https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e",
-     "title_exclude_unless",
-     "hardware",
-     {
-      "posted": "2026-11-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "cbd31c94-5a83-4d1e-8252-de67a5e594ed",
-     "Flight Software Engineer Intern (Summer 2027)",
-     "Mountain View, CA",
-     "https://jobs.ashbyhq.com/reliable-robotics/cbd31c94-5a83-4d1e-8252-de67a5e594ed",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-13",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 4
   },
   "Natera": {
    "rows": [],
@@ -18652,10 +18927,10 @@
   "Olsson": {
    "rows": [
     [
-     "5408723008",
+     "5408678008",
      "Civil Engineering Internship - Data Centers Site Design",
-     "Des Moines, IA",
-     "https://job-boards.greenhouse.io/olsson/jobs/5408723008",
+     "Fort Worth, TX",
+     "https://job-boards.greenhouse.io/olsson/jobs/5408678008",
      "title_exclude_unless",
      "site design",
      {
@@ -18676,10 +18951,10 @@
      }
     ],
     [
-     "5408678008",
+     "5408723008",
      "Civil Engineering Internship - Data Centers Site Design",
-     "Fort Worth, TX",
-     "https://job-boards.greenhouse.io/olsson/jobs/5408678008",
+     "Des Moines, IA",
+     "https://job-boards.greenhouse.io/olsson/jobs/5408723008",
      "title_exclude_unless",
      "site design",
      {
@@ -18842,23 +19117,6 @@
   "Cemex USA": {
    "rows": [],
    "n": 0
-  },
-  "Komatsu America": {
-   "rows": [
-    [
-     "1456395800",
-     "Hardware Intern",
-     "Warrendale, PA, US, 15086",
-     "https://komatsu.jobs/job/Warrendale-Hardware-Intern-PA-15086/1456395800/",
-     "title_exclude_unless",
-     "hardware",
-     {
-      "posted": "2026-12-07",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
   },
   "AECOM": {
    "rows": [
@@ -19386,131 +19644,6 @@
    ],
    "n": 14
   },
-  "Qualcomm": {
-   "rows": [
-    [
-     "446720737089",
-     "Embedded Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720737089",
-     "title_exclude_unless",
-     "embedded",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740636",
-     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740636",
-     "title_exclude_unless",
-     "cyber",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740640",
-     "Multimedia Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740640",
-     "title_exclude",
-     "multimedia",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720741668",
-     "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720741668",
-     "title_exclude",
-     "cloud",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740525",
-     "Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | New York City, New York, United States of America | Raleigh, North Carolina, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740525",
-     "title_exclude",
-     "machine learning",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740540",
-     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740540",
-     "title_exclude",
-     "citizenship required",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740637",
-     "Wireless Systems Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740637",
-     "title_exclude_unless",
-     "wireless",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740912",
-     "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740912",
-     "title_exclude_unless",
-     "rf",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740529",
-     "Software Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740529",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740649",
-     "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | Tempe, Arizona, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740649",
-     "title_exclude",
-     "digital design",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 10
-  },
   "Trane": {
    "rows": [
     [
@@ -19521,7 +19654,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-10",
+      "posted": "2026-12-09",
       "first_seen": ""
      }
     ],
@@ -19533,7 +19666,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-10",
+      "posted": "2026-12-09",
       "first_seen": ""
      }
     ],
@@ -19545,7 +19678,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-09",
+      "posted": "2026-12-08",
       "first_seen": ""
      }
     ],
@@ -19557,7 +19690,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-09",
+      "posted": "2026-12-08",
       "first_seen": ""
      }
     ],
@@ -19569,7 +19702,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-08",
+      "posted": "2026-12-07",
       "first_seen": ""
      }
     ],
@@ -19581,7 +19714,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-08",
+      "posted": "2026-12-07",
       "first_seen": ""
      }
     ],
@@ -19593,7 +19726,7 @@
      "title_exclude_unless",
      "construction",
      {
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "first_seen": ""
      }
     ],
@@ -19605,7 +19738,7 @@
      "title_exclude_unless",
      "construction",
      {
-      "posted": "2026-12-03",
+      "posted": "2026-12-02",
       "first_seen": ""
      }
     ],
@@ -19617,7 +19750,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-02",
+      "posted": "2026-12-01",
       "first_seen": ""
      }
     ],
@@ -19629,7 +19762,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-25",
+      "posted": "2026-11-24",
       "first_seen": ""
      }
     ],
@@ -19641,7 +19774,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-24",
+      "posted": "2026-11-23",
       "first_seen": ""
      }
     ],
@@ -19653,7 +19786,7 @@
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -19665,7 +19798,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -19677,7 +19810,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -19689,7 +19822,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-11-19",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
@@ -20340,10 +20473,6 @@
    "rows": [],
    "n": 0
   },
-  "Walt Disney Company": {
-   "rows": [],
-   "n": 0
-  },
   "Hadrian": {
    "rows": [
     [
@@ -20479,10 +20608,6 @@
    "rows": [],
    "n": 0
   },
-  "Elveo": {
-   "rows": [],
-   "n": 0
-  },
   "ENSCO": {
    "rows": [],
    "n": 0
@@ -20492,10 +20617,6 @@
    "n": 0
   },
   "Stratolaunch": {
-   "rows": [],
-   "n": 0
-  },
-  "Saint-Gobain": {
    "rows": [],
    "n": 0
   },
@@ -20553,10 +20674,6 @@
    "n": 3
   },
   "Pyka": {
-   "rows": [],
-   "n": 0
-  },
-  "Torch Technologies": {
    "rows": [],
    "n": 0
   },
@@ -20633,6 +20750,10 @@
     ]
    ],
    "n": 2
+  },
+  "Plastipak": {
+   "rows": [],
+   "n": 0
   },
   "Simpson Gumpertz & Heger": {
    "rows": [
@@ -21029,10 +21150,6 @@
    "rows": [],
    "n": 0
   },
-  "AtriCure": {
-   "rows": [],
-   "n": 0
-  },
   "ASM": {
    "rows": [
     [
@@ -21074,11 +21191,7 @@
    ],
    "n": 3
   },
-  "RES": {
-   "rows": [],
-   "n": 0
-  },
-  "Lexington Medical": {
+  "QuidelOrtho": {
    "rows": [],
    "n": 0
   },
@@ -21163,23 +21276,6 @@
     ]
    ],
    "n": 4
-  },
-  "Carlisle": {
-   "rows": [
-    [
-     "3743990017193706",
-     "R&D Analytical Intern (Spring Semester)",
-     "Carlisle, Pennsylvania, us",
-     "https://jobs.smartrecruiters.com/Carlisle/3743990017193706",
-     "title_exclude",
-     "spring",
-     {
-      "posted": "2026-12-02",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
   },
   "Farnsworth Group": {
    "rows": [
@@ -21516,6 +21612,18 @@
      }
     ],
     [
+     "5441771008",
+     "Electrical Engineering Intern | Summer 2027 ",
+     "Orlando, Florida, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441771008",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
      "5441041008",
      "Electrical Engineering Intern | Summer 2027 ",
      "Portland, Oregon, United States; Seattle, Washington, United States",
@@ -21540,12 +21648,12 @@
      }
     ],
     [
-     "5441771008",
-     "Electrical Engineering Intern | Summer 2027 ",
-     "Orlando, Florida, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441771008",
+     "5441869008",
+     "Structural Engineering Intern | Summer 2027 ",
+     "Charlotte, North Carolina, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441869008",
      "title_exclude_unless",
-     "electrical",
+     "structural",
      {
       "posted": "2026-10-01",
       "first_seen": ""
@@ -21564,18 +21672,6 @@
      }
     ],
     [
-     "5441805008",
-     "Structural Engineering Intern | Summer 2027 ",
-     "Dallas, Texas, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ],
-    [
      "5441213008",
      "Structural Engineering Intern | Summer 2027 ",
      "Minneapolis, Minnesota, United States",
@@ -21588,10 +21684,10 @@
      }
     ],
     [
-     "5441869008",
+     "5441805008",
      "Structural Engineering Intern | Summer 2027 ",
-     "Charlotte, North Carolina, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441869008",
+     "Dallas, Texas, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008",
      "title_exclude_unless",
      "structural",
      {
