@@ -6065,23 +6065,6 @@
    "rows": [],
    "n": 0
   },
-  "Carpenter Technology": {
-   "rows": [
-    [
-     "/job/Reading-PA/Maintenance-Intern---Electrical_26884",
-     "Maintenance Intern - Electrical",
-     "Reading, PA",
-     "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Maintenance-Intern---Electrical_26884",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
   "Materion": {
    "rows": [],
    "n": 0
@@ -7884,10 +7867,6 @@
    ],
    "n": 12
   },
-  "Talen Energy": {
-   "rows": [],
-   "n": 0
-  },
   "Vistra": {
    "rows": [],
    "n": 0
@@ -8109,10 +8088,6 @@
    "n": 2
   },
   "Goodyear": {
-   "rows": [],
-   "n": 0
-  },
-  "Gentex": {
    "rows": [],
    "n": 0
   },
@@ -12184,24 +12159,203 @@
    "rows": [],
    "n": 0
   },
+  "Graco": {
+   "rows": [
+    [
+     "/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
+     "Environment, Health and Safety (EHS) Data Analytics Intern",
+     "Dayton, Minnesota, USA (French Lake)",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
+     "title_exclude",
+     "analytics intern",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
+     "Engineering Technician Intern",
+     "Dayton, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-12-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
+     "Electrical Engineering Intern",
+     "Dexter, Michigan, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
+     "Manufacturing Engineering Co-op (January - August 2027)",
+     "Dayton, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
+     "title_exclude",
+     "january",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
+     "Manufacturing Engineering Co-op (January - August 2027)",
+     "Rogers, Minnesota, USA (David Koch Center)",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
+     "title_exclude",
+     "january",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
+     "Manufacturing Engineering Co-Op (January - August 2027)",
+     "Anoka, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
+     "title_exclude",
+     "january",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 6
+  },
+  "GE Appliances": {
+   "rows": [
+    [
+     "/job/USA-Louisville-KY/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26589",
+     "Engineering/Manufacturing Co-op_Fall 2027",
+     "USA, Louisville, KY",
+     "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26589",
+     "title_exclude",
+     "fall 2027",
+     {
+      "posted": "2026-12-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/USA-LaFayette-GA/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26590",
+     "Engineering/Manufacturing Co-op_Fall 2027",
+     "USA, LaFayette, GA",
+     "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-LaFayette-GA/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26590",
+     "title_exclude",
+     "fall 2027",
+     {
+      "posted": "2026-12-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/USA-Decatur-AL/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26591",
+     "Engineering/Manufacturing Co-op_Fall 2027",
+     "USA, Decatur, AL",
+     "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Decatur-AL/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26591",
+     "title_exclude",
+     "fall 2027",
+     {
+      "posted": "2026-12-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/USA-Decatur-AL/Engineering-Manufacturing-Co-op-Spring-2027_REQ-24839",
+     "Engineering/Manufacturing Co-op_Spring 2027",
+     "USA, Decatur, AL",
+     "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Decatur-AL/Engineering-Manufacturing-Co-op-Spring-2027_REQ-24839",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 4
+  },
+  "Firefly Aerospace": {
+   "rows": [
+    [
+     "/job/Briggs-TX/Internship---Propulsion-Engineering---Spring-2027_JR100179",
+     "Internship - Propulsion Engineering - Spring 2027",
+     "2 Locations (Briggs TX)",
+     "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Propulsion-Engineering---Spring-2027_JR100179",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-12-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493",
+     "Internship - Electrical Engineering - Summer 2027",
+     "Cedar Park, TX",
+     "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-07",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
+     "Internship - Software Engineering - Summer 2027",
+     "Cedar Park, TX",
+     "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-12-07",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
+  "Autodesk": {
+   "rows": [],
+   "n": 0
+  },
+  "Walt Disney Company": {
+   "rows": [],
+   "n": 0
+  },
+  "Kaiser Aluminum": {
+   "rows": [],
+   "n": 0
+  },
+  "QuidelOrtho": {
+   "rows": [],
+   "n": 0
+  },
+  "Sulzer": {
+   "rows": [],
+   "n": 0
+  },
   "Relativity Space": {
    "rows": [],
    "n": 0
   },
   "Rocket Lab": {
    "rows": [
-    [
-     "7990683003",
-     "Electrical Engineering Intern Summer 2027",
-     "Long Beach, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-10",
-      "first_seen": ""
-     }
-    ],
     [
      "7998598003",
      "Electrical Engineering Intern Summer 2027",
@@ -12211,6 +12365,18 @@
      "electrical",
      {
       "posted": "2026-09-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "7990683003",
+     "Electrical Engineering Intern Summer 2027",
+     "Long Beach, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-10",
       "first_seen": ""
      }
     ],
@@ -12751,18 +12917,6 @@
   "Waymo": {
    "rows": [
     [
-     "8465430",
-     "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-     "Mountain View, California, United States",
-     "https://careers.withwaymo.com/jobs?gh_jid=8465430",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-12-09",
-      "first_seen": ""
-     }
-    ],
-    [
      "8464008",
      "2027 Summer Intern, BS/MS, Machine Learning Engineer",
      "Mountain View, California",
@@ -12919,7 +13073,7 @@
      }
     ]
    ],
-   "n": 14
+   "n": 13
   },
   "Nuro": {
    "rows": [],
@@ -13091,21 +13245,9 @@
       "posted": "2026-09-17",
       "first_seen": ""
      }
-    ],
-    [
-     "8360209",
-     "Social Media Engineering Intern (Winter/Spring 2027)",
-     "Somerville, MA",
-     "https://careers.formlabs.com/job/8360209/apply/?gh_jid=8360209",
-     "title_exclude",
-     "winter",
-     {
-      "posted": "2026-11-10",
-      "first_seen": ""
-     }
     ]
    ],
-   "n": 8
+   "n": 7
   },
   "Anybotics": {
    "rows": [],
@@ -14091,136 +14233,6 @@
    ],
    "n": 1
   },
-  "Graco": {
-   "rows": [
-    [
-     "/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
-     "Environment, Health and Safety (EHS) Data Analytics Intern",
-     "Dayton, Minnesota, USA (French Lake)",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
-     "title_exclude",
-     "analytics intern",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
-     "Engineering Technician Intern",
-     "Dayton, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-12-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
-     "Electrical Engineering Intern",
-     "Dexter, Michigan, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
-     "Manufacturing Engineering Co-op (January - August 2027)",
-     "Dayton, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
-     "title_exclude",
-     "january",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
-     "Manufacturing Engineering Co-op (January - August 2027)",
-     "Rogers, Minnesota, USA (David Koch Center)",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
-     "title_exclude",
-     "january",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
-     "Manufacturing Engineering Co-Op (January - August 2027)",
-     "Anoka, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
-     "title_exclude",
-     "january",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 6
-  },
-  "GE Appliances": {
-   "rows": [
-    [
-     "/job/USA-Louisville-KY/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26589",
-     "Engineering/Manufacturing Co-op_Fall 2027",
-     "USA, Louisville, KY",
-     "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26589",
-     "title_exclude",
-     "fall 2027",
-     {
-      "posted": "2026-12-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/USA-LaFayette-GA/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26590",
-     "Engineering/Manufacturing Co-op_Fall 2027",
-     "USA, LaFayette, GA",
-     "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-LaFayette-GA/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26590",
-     "title_exclude",
-     "fall 2027",
-     {
-      "posted": "2026-12-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/USA-Decatur-AL/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26591",
-     "Engineering/Manufacturing Co-op_Fall 2027",
-     "USA, Decatur, AL",
-     "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Decatur-AL/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26591",
-     "title_exclude",
-     "fall 2027",
-     {
-      "posted": "2026-12-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/USA-Decatur-AL/Engineering-Manufacturing-Co-op-Spring-2027_REQ-24839",
-     "Engineering/Manufacturing Co-op_Spring 2027",
-     "USA, Decatur, AL",
-     "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Decatur-AL/Engineering-Manufacturing-Co-op-Spring-2027_REQ-24839",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 4
-  },
   "Fluence": {
    "rows": [],
    "n": 0
@@ -14834,47 +14846,6 @@
   "Skyways": {
    "rows": [],
    "n": 0
-  },
-  "Firefly Aerospace": {
-   "rows": [
-    [
-     "/job/Briggs-TX/Internship---Propulsion-Engineering---Spring-2027_JR100179",
-     "Internship - Propulsion Engineering - Spring 2027",
-     "2 Locations (Briggs TX)",
-     "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Propulsion-Engineering---Spring-2027_JR100179",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-12-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493",
-     "Internship - Electrical Engineering - Summer 2027",
-     "Cedar Park, TX",
-     "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-07",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
-     "Internship - Software Engineering - Summer 2027",
-     "Cedar Park, TX",
-     "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-12-07",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
   },
   "Zipline": {
    "rows": [
@@ -17148,21 +17119,8 @@
    "n": 0
   },
   "Entergy": {
-   "rows": [
-    [
-     "1439246500",
-     "Student, Intern, Production Technician, Summer 2027",
-     "Lake Charles, Louisiana, United States",
-     "https://jobs.entergy.com/job/Lake-Charles-Student%2C-Intern%2C-Production-Technician%2C-Summer-2027-Loui/1439246500/",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-12-09",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
+   "rows": [],
+   "n": 0
   },
   "Cheniere": {
    "rows": [],
@@ -17419,6 +17377,23 @@
     ]
    ],
    "n": 2
+  },
+  "Carpenter Technology": {
+   "rows": [
+    [
+     "/job/Reading-PA/Maintenance-Intern---Electrical_26884",
+     "Maintenance Intern - Electrical",
+     "Reading, PA",
+     "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Maintenance-Intern---Electrical_26884",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
   },
   "Fortune Brands": {
    "rows": [],
@@ -18594,8 +18569,21 @@
    "n": 0
   },
   "JE Dunn": {
-   "rows": [],
-   "n": 0
+   "rows": [
+    [
+     "1460077200",
+     "Electrical Engineer Intern",
+     "Tempe, AZ, US, 85281",
+     "https://jobs.jedunn.com/job/Tempe-Electrical-Engineer-Intern-AZ-85281/1460077200/",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
   },
   "Tutor Perini": {
    "rows": [],
@@ -18604,14 +18592,14 @@
   "Olsson": {
    "rows": [
     [
-     "5408688008",
+     "5408678008",
      "Civil Engineering Internship - Data Centers Site Design",
-     "Omaha, NE",
-     "https://job-boards.greenhouse.io/olsson/jobs/5408688008",
+     "Fort Worth, TX",
+     "https://job-boards.greenhouse.io/olsson/jobs/5408678008",
      "title_exclude_unless",
      "site design",
      {
-      "posted": "2026-09-02",
+      "posted": "2026-08-31",
       "first_seen": ""
      }
     ],
@@ -18628,14 +18616,14 @@
      }
     ],
     [
-     "5408678008",
+     "5408688008",
      "Civil Engineering Internship - Data Centers Site Design",
-     "Fort Worth, TX",
-     "https://job-boards.greenhouse.io/olsson/jobs/5408678008",
+     "Omaha, NE",
+     "https://job-boards.greenhouse.io/olsson/jobs/5408688008",
      "title_exclude_unless",
      "site design",
      {
-      "posted": "2026-08-31",
+      "posted": "2026-09-02",
       "first_seen": ""
      }
     ],
@@ -18792,10 +18780,6 @@
    "n": 0
   },
   "Cemex USA": {
-   "rows": [],
-   "n": 0
-  },
-  "Autodesk": {
    "rows": [],
    "n": 0
   },
@@ -19345,30 +19329,6 @@
   "Qualcomm": {
    "rows": [
     [
-     "446720740529",
-     "Software Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740529",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740649",
-     "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | Tempe, Arizona, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740649",
-     "title_exclude",
-     "digital design",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
      "446720740636",
      "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
      "San Diego, California, United States of America",
@@ -19437,6 +19397,30 @@
      "machine learning",
      {
       "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740529",
+     "Software Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740529",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740649",
+     "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | Tempe, Arizona, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740649",
+     "title_exclude",
+     "digital design",
+     {
+      "posted": "2026-08-25",
       "first_seen": ""
      }
     ],
@@ -20264,6 +20248,10 @@
    ],
    "n": 66
   },
+  "Talen Energy": {
+   "rows": [],
+   "n": 0
+  },
   "Expand Energy": {
    "rows": [],
    "n": 0
@@ -20281,10 +20269,6 @@
    "n": 0
   },
   "J.S. Held": {
-   "rows": [],
-   "n": 0
-  },
-  "Walt Disney Company": {
    "rows": [],
    "n": 0
   },
@@ -20451,10 +20435,6 @@
    "rows": [],
    "n": 0
   },
-  "Kaiser Aluminum": {
-   "rows": [],
-   "n": 0
-  },
   "Saint-Gobain": {
    "rows": [],
    "n": 0
@@ -20517,6 +20497,10 @@
    "n": 0
   },
   "Enovix": {
+   "rows": [],
+   "n": 0
+  },
+  "Gentex": {
    "rows": [],
    "n": 0
   },
@@ -20653,18 +20637,6 @@
      }
     ],
     [
-     "8757448002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Waltham, Massachusetts, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8757448002?gh_jid=8757448002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-08-27",
-      "first_seen": ""
-     }
-    ],
-    [
      "8827599002",
      "Technical Intern, Structural Engineering Summer 2027",
      "Denver, Colorado, United States",
@@ -20677,18 +20649,6 @@
      }
     ],
     [
-     "8924066002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Oakland, California, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8924066002?gh_jid=8924066002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
      "8827635002",
      "Technical Intern, Structural Engineering Summer 2027",
      "Los Angeles, California, United States",
@@ -20697,6 +20657,30 @@
      "structural",
      {
       "posted": "2026-09-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8757448002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Waltham, Massachusetts, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8757448002?gh_jid=8757448002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-08-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8924066002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Oakland, California, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8924066002?gh_jid=8924066002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-29",
       "first_seen": ""
      }
     ],
@@ -21046,14 +21030,6 @@
    "rows": [],
    "n": 0
   },
-  "QuidelOrtho": {
-   "rows": [],
-   "n": 0
-  },
-  "Sulzer": {
-   "rows": [],
-   "n": 0
-  },
   "Lexington Medical": {
    "rows": [],
    "n": 0
@@ -21232,18 +21208,6 @@
      }
     ],
     [
-     "4504369009",
-     "Energy and Utilities Engineering Co-Op (Jan - Aug 2027)",
-     "St. Louis, MO",
-     "https://www.f-w.com/job-search/?gh_jid=4504369009",
-     "internship_season",
-     "months",
-     {
-      "posted": "2026-11-13",
-      "first_seen": ""
-     }
-    ],
-    [
      "4418564009",
      " Transportation Engineering Intern - Summer 2027",
      "Nashville, TN",
@@ -21280,7 +21244,7 @@
      }
     ]
    ],
-   "n": 10
+   "n": 9
   },
   "Nintendo": {
    "rows": [
@@ -21480,18 +21444,6 @@
      }
     ],
     [
-     "5486589008",
-     "Electrical Engineering Intern | Summer 2027 ",
-     "Chicago, Illinois, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5486589008",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-18",
-      "first_seen": ""
-     }
-    ],
-    [
      "5441194008",
      "Electrical Engineering Intern | Summer 2027 ",
      "Minneapolis, Minnesota, United States",
@@ -21500,6 +21452,18 @@
      "electrical",
      {
       "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5486589008",
+     "Electrical Engineering Intern | Summer 2027 ",
+     "Chicago, Illinois, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5486589008",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ],
