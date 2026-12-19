@@ -8016,10 +8016,6 @@
    ],
    "n": 2
   },
-  "Donaldson": {
-   "rows": [],
-   "n": 0
-  },
   "Ingevity": {
    "rows": [
     [
@@ -11851,10 +11847,6 @@
    "rows": [],
    "n": 0
   },
-  "Duke Energy": {
-   "rows": [],
-   "n": 0
-  },
   "Plastipak": {
    "rows": [],
    "n": 0
@@ -11911,10 +11903,6 @@
     ]
    ],
    "n": 4
-  },
-  "Walt Disney Company": {
-   "rows": [],
-   "n": 0
   },
   "Carpenter Technology": {
    "rows": [
@@ -11983,6 +11971,193 @@
    ],
    "n": 1
   },
+  "Interface": {
+   "rows": [],
+   "n": 0
+  },
+  "Dow": {
+   "rows": [],
+   "n": 0
+  },
+  "Daimler Truck North America": {
+   "rows": [],
+   "n": 0
+  },
+  "Tokyo Electron US": {
+   "rows": [],
+   "n": 0
+  },
+  "Firefly Aerospace": {
+   "rows": [
+    [
+     "/job/Briggs-TX/Internship---Propulsion-Engineering---Spring-2027_JR100179",
+     "Internship - Propulsion Engineering - Spring 2027",
+     "2 Locations (Briggs TX)",
+     "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Propulsion-Engineering---Spring-2027_JR100179",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-12-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493",
+     "Internship - Electrical Engineering - Summer 2027",
+     "Cedar Park, TX",
+     "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-07",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
+     "Internship - Software Engineering - Summer 2027",
+     "Cedar Park, TX",
+     "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-12-07",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
+  "Clark Construction": {
+   "rows": [
+    [
+     "/job/Philadelphia-PA/Summer-Associate---Water-Wastewater--Summer-2027-_R5025590",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Philadelphia, PA\u00a0",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Philadelphia-PA/Summer-Associate---Water-Wastewater--Summer-2027-_R5025590",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-12-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Atlanta-GA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024348-1",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Atlanta, GA",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Atlanta-GA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024348-1",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-11-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Louisa-VA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024347-1",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Louisa, VA",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Louisa-VA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024347-1",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-11-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Myrtle-Beach-SC/Summer-Associate--Summer-2027-_R5025417",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Myrtle Beach, SC",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Myrtle-Beach-SC/Summer-Associate--Summer-2027-_R5025417",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-11-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Charleston-SC/Summer-Associate---Water-Wastewater--Summer-2027-_R5025813",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Charleston, SC",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Charleston-SC/Summer-Associate---Water-Wastewater--Summer-2027-_R5025813",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-11-24",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 5
+  },
+  "Eversource": {
+   "rows": [
+    [
+     "/job/Westwood-MA/XMLNAME-2027-Summer--Transmission-System-Planning-Interns_R-032377",
+     "2027 Summer: Transmission System Planning Interns",
+     "3 Locations (Westwood MA)",
+     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Summer--Transmission-System-Planning-Interns_R-032377",
+     "title_exclude_unless",
+     "transmission system",
+     {
+      "posted": "2026-12-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/East-Springfield-MA/XMLNAME-2027-Summer--Distribution-Engineering-Intern--Springfield--MA-Hybrid-Schedule-_R-032401",
+     "2027 Summer: Distribution Engineering Intern (Springfield, MA-Hybrid Schedule)",
+     "East Springfield, MA",
+     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/East-Springfield-MA/XMLNAME-2027-Summer--Distribution-Engineering-Intern--Springfield--MA-Hybrid-Schedule-_R-032401",
+     "title_exclude_unless",
+     "distribution engineering",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Waltham-MA/XMLNAME-2027-Summer--Distribution-Engineering-Intern--Waltham--MA-Hybrid-Schedule-_R-032412",
+     "2027 Summer: Distribution Engineering Intern (Waltham, MA-Hybrid Schedule)",
+     "Waltham, MA",
+     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Waltham-MA/XMLNAME-2027-Summer--Distribution-Engineering-Intern--Waltham--MA-Hybrid-Schedule-_R-032412",
+     "title_exclude_unless",
+     "distribution engineering",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Manchester-NH/XMLNAME-2027-Telecommunications-Engineering-Intern_R-031906",
+     "2027 Telecommunications Engineering Intern",
+     "Manchester, NH",
+     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Telecommunications-Engineering-Intern_R-031906",
+     "title_exclude_unless",
+     "telecommunications",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 4
+  },
+  "Kaiser Aluminum": {
+   "rows": [],
+   "n": 0
+  },
+  "Torch Technologies": {
+   "rows": [],
+   "n": 0
+  },
+  "Sulzer": {
+   "rows": [],
+   "n": 0
+  },
   "Relativity Space": {
    "rows": [],
    "n": 0
@@ -12026,10 +12201,10 @@
      }
     ],
     [
-     "7984943003",
+     "7987020003",
      "Manufacturing Engineering Intern Spring 2027",
-     "Long Beach, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+     "Middle River, MD",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
      "title_exclude",
      "spring 2027",
      {
@@ -12038,10 +12213,10 @@
      }
     ],
     [
-     "7987020003",
+     "7984943003",
      "Manufacturing Engineering Intern Spring 2027",
-     "Middle River, MD",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
+     "Long Beach, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
      "title_exclude",
      "spring 2027",
      {
@@ -12064,2386 +12239,19 @@
    ],
    "n": 6
   },
-  "Archer Aviation": {
-   "rows": [],
-   "n": 0
-  },
-  "Epirus": {
-   "rows": [],
-   "n": 0
-  },
-  "Vast": {
-   "rows": [],
-   "n": 0
-  },
-  "Locus Robotics": {
-   "rows": [],
-   "n": 0
-  },
-  "Helion": {
-   "rows": [],
-   "n": 0
-  },
-  "PsiQuantum": {
-   "rows": [],
-   "n": 0
-  },
-  "Path Robotics": {
-   "rows": [
-    [
-     "8911569002",
-     "Manufacturing Design Engineering Internship - Spring 2027",
-     "Columbus, Ohio ",
-     "https://boards.greenhouse.io/pathrobotics/jobs/8911569002?gh_jid=8911569002",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-10-23",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
-  "Brimstone": {
-   "rows": [],
-   "n": 0
-  },
-  "Fictiv": {
-   "rows": [],
-   "n": 0
-  },
-  "Kairos Power": {
-   "rows": [
-    [
-     "6123620004",
-     "Civil Engineering Internship - Summer 2027",
-     "Alameda, CA, Albuquerque, NM or Oak Ridge TN ",
-     "https://job-boards.greenhouse.io/kairospower/jobs/6123620004",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-07-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "6123657004",
-     "Electrical Engineering Internship - Summer 2027",
-     "Alameda, CA, Albuquerque, NM or Oak Ridge, TN ",
-     "https://job-boards.greenhouse.io/kairospower/jobs/6123657004",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-07-23",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 2
-  },
-  "Valar Atomics": {
-   "rows": [],
-   "n": 0
-  },
-  "Malta": {
-   "rows": [],
-   "n": 0
-  },
-  "Toyota Motor North America": {
-   "rows": [],
-   "n": 0
-  },
-  "Chaos Industries": {
-   "rows": [],
-   "n": 0
-  },
-  "Hyundai": {
-   "rows": [
-    [
-     "1457631600",
-     "Vehicle Safety Strategy Engineering Intern (Internship - Summer 2027)",
-     "Superior Charter Township, MI, US, 48198",
-     "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Vehicle-Safety-Strategy-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1457631600/",
-     "title_exclude_unless",
-     "strategy",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1457669200",
-     "Powertrain System Test Planning and Database Management Intern (Internship - Summer 2027)",
-     "Superior Charter Township, MI, US, 48198",
-     "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Powertrain-System-Test-Planning-and-Database-Management-Intern-%28Internship-Summer-2027%29-MI-48198/1457669200/",
-     "title_exclude_unless",
-     "database",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1457637500",
-     "Network/Electrical Validation Engineering Intern (Internship - Summer 2027)",
-     "Superior Charter Township, MI, US, 48198",
-     "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1457637500/",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
-  },
-  "Harley-Davidson": {
-   "rows": [],
-   "n": 0
-  },
-  "Skyworks": {
-   "rows": [
-    [
-     "1422974400",
-     "RF Validation Engineer Co-op (Summer/Fall 2027)",
-     "Cedar Rapids, IA, US, 52411",
-     "https://careers.skyworksinc.com/job/Cedar-Rapids-RF-Validation-Engineer-Co-op-%28SummerFall-2027%29-IA-52411/1422974400/",
-     "title_exclude_unless",
-     "rf",
-     {
-      "posted": "2026-12-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1423190000",
-     "Data Engineering Summer Intern (May-Aug '27)",
-     "Irvine, CA, US, 92617",
-     "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-Summer-Intern-%28May-Aug-'27%29-CA-92617/1423190000/",
-     "title_exclude",
-     "data engineering",
-     {
-      "posted": "2026-12-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1422655400",
-     "RF Validation Engineer - Winter/Spring Co-Op (Jan-June '27)",
-     "Andover, MA, US, 01810",
-     "https://careers.skyworksinc.com/job/Andover-RF-Validation-Engineer-WinterSpring-Co-Op-%28Jan-June-'27%29-MA-01810/1422655400/",
-     "title_exclude",
-     "winter",
-     {
-      "posted": "2026-12-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1452146800",
-     "Product Engineering Winter/Spring Co-Op (Jan-June '27)",
-     "Irvine, CA, US, 92617",
-     "https://careers.skyworksinc.com/job/Irvine-Product-Engineering-WinterSpring-Co-Op-%28Jan-June-'27%29-CA-92617/1452146800/",
-     "title_exclude",
-     "winter",
-     {
-      "posted": "2026-12-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1452252300",
-     "Semiconductor Packaging Summer Intern (May - Aug '27)",
-     "Irvine, CA, US, 92617",
-     "https://careers.skyworksinc.com/job/Irvine-Semiconductor-Packaging-Summer-Intern-%28May-Aug-'27%29-CA-92617/1452252300/",
-     "title_exclude_unless",
-     "semiconductor",
-     {
-      "posted": "2026-12-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1431943000",
-     "RF Design Engineering Co-Op (Jan - June '27)",
-     "Andover, MA, US, 01810",
-     "https://careers.skyworksinc.com/job/Andover-RF-Design-Engineering-Co-Op-%28Jan-June-'27%29-MA-01810/1431943000/",
-     "title_exclude_unless",
-     "rf",
-     {
-      "posted": "2026-12-17",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 6
-  },
-  "onsemi": {
-   "rows": [],
-   "n": 0
-  },
-  "Vestas": {
-   "rows": [],
-   "n": 0
-  },
-  "Interface": {
-   "rows": [],
-   "n": 0
-  },
-  "ExxonMobil": {
-   "rows": [],
-   "n": 0
-  },
-  "Dominion Energy": {
-   "rows": [],
-   "n": 0
-  },
-  "NextEra Energy": {
-   "rows": [],
-   "n": 0
-  },
-  "Stantec": {
-   "rows": [
-    [
-     "1009316",
-     "Civil Engineering Intern (Summer 2027)",
-     "Sturgeon Bay, WI, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009316",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-12-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009205",
-     "Structural Engineering Intern - Mining (Summer 2027)",
-     "Bakersfield, CA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009205",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009203",
-     "Structural Engineering Internship (Summer 2027)",
-     "Cincinnati, OH, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009203",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009204",
-     "Structural Engineering Intern - Mining (Summer 2027)",
-     "Chandler, AZ, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009204",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007361",
-     "Roadway Design Intern - Infrastructure (Summer 2027)",
-     "Raleigh, NC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007361",
-     "title_exclude_unless",
-     "roadway",
-     {
-      "posted": "2026-08-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007472",
-     "Geology/Geological Engineering - Hydro & Dams Intern(Summer 2027)",
-     "Denver, CO, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007472",
-     "title_exclude_unless",
-     "geology",
-     {
-      "posted": "2026-09-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007497",
-     "Roadway Design Co-op Student - Infrastructure (Fall 2026/Spring 2027)",
-     "Raleigh, NC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007497",
-     "title_exclude",
-     "fall 2026",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007528",
-     "Transportation Roadway Intern (Summer 2027)",
-     "Minneapolis, MN, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007528",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007628",
-     "Transportation Roadway Intern (Summer 2027)",
-     "Fargo, ND, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007628",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007774",
-     "Transportation Engineering Intern - Infrastructure (Summer 2027)",
-     "Houston, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007774",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007776",
-     "Transportation Engineering Intern - Infrastructure (Summer 2027)",
-     "Plano, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007776",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007777",
-     "Transportation Engineering Intern - Infrastructure (Summer 2027)",
-     "Austin, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007777",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007840",
-     "Electrical Engineering Intern/Co-op - Buildings (Summer 2027)",
-     "Rochester, NY, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007840",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007807",
-     "Civil Engineer Intern (EIT)",
-     "Naples, FL, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007807",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007798",
-     "Civil Engineering Intern \u2013 Water (Summer 2027)",
-     "Salt Lake City, UT, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007798",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007815",
-     "Transportation Engineering Co-op/Intern (Summer 2027)",
-     "New York, NY, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007815",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007852",
-     "Electrical Engineering Intern - Water (Summer 2027)",
-     "Phoenix, AZ, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007852",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007861",
-     "Civil Engineering Internship - Community Development (Summer 2027)",
-     "Mequon, WI, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007861",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007908",
-     "Transportation Co-op/Intern - Fuel System (Summer 2027)",
-     "Portland, ME, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007908",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007942",
-     "Civil Engineering Intern - Water (Summer 2027)",
-     "Nashville, TN, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007942",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007943",
-     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
-     "Nashville, TN, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007943",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-09-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007964",
-     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
-     "Lexington, KY, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007964",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008016",
-     "Civil Engineering Intern - Water (Summer 2027)",
-     "Charleston, SC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008016",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008018",
-     "Mining Engineering Intern - Energy & Resources (Summer 2027)",
-     "Phoenix, AZ, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008018",
-     "title_exclude_unless",
-     "mining",
-     {
-      "posted": "2026-10-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008019",
-     "Mining Engineering Intern - Energy & Resources (Summer 2027)",
-     "Denver, CO, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008019",
-     "title_exclude_unless",
-     "mining",
-     {
-      "posted": "2026-10-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008052",
-     "Data Science Intern - Infrastructure (Summer 2027)",
-     "Orlando, FL, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008052",
-     "title_exclude_unless",
-     "data science",
-     {
-      "posted": "2026-09-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008055",
-     "Project Coordinator Intern - Infrastructure (Summer 2027)",
-     "Burlington, MA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008055",
-     "title_exclude",
-     "project coordinator",
-     {
-      "posted": "2026-09-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008076",
-     "Geological/Environmental Engineering Intern - Energy & Resources (Summer 2027)",
-     "Denver, CO, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008076",
-     "title_exclude_unless",
-     "geological",
-     {
-      "posted": "2026-10-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008114",
-     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
-     "Atlanta, GA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008114",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008115",
-     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
-     "Saint Louis, MO, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008115",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008120",
-     "Civil Engineering Intern - Water (Summer 2027)",
-     "Charlotte, NC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008120",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008131",
-     "Structural Engineering Intern/Co-op \u2013 Transportation (Summer 2027)",
-     "New York, NY, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008131",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008210",
-     "Civil/Transportation Engineering Intern - Infrastructure (Summer 2027)",
-     "Charleston, SC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008210",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-10-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008240",
-     "Bridge Design Intern - Infrastructure (Summer 2027)",
-     "Columbia, SC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008240",
-     "title_exclude_unless",
-     "bridge",
-     {
-      "posted": "2026-10-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008287",
-     "Structural Engineering Intern - Buildings (Summer 2027)",
-     "Los Angeles, CA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008287",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008288",
-     "Structural Engineering Intern - Buildings (Summer 2027)",
-     "Sacramento, CA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008288",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008296",
-     "Structural Engineering Intern - Buildings (Summer 2027)",
-     "San Diego, CA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008296",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008302",
-     "Civil Engineering Intern - Water (Summer 2027)",
-     "Orlando, FL, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008302",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008346",
-     "Civil Engineering Intern - Community Development (Summer 2027)",
-     "Pasadena, CA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008346",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008372",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Austin, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008372",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-10-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008412",
-     "Structural Engineering Intern - Buildings (Summer 2027)",
-     "Dallas, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008412",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008416",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Plano, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008416",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-10-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008417",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Dallas, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008417",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-10-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008421",
-     "Structural Engineering Intern - Buildings (Summer 2027)",
-     "Houston, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008421",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008423",
-     "Structural Engineering Intern - Buildings (Summer 2027)",
-     "Raleigh, NC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008423",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008446",
-     "Civil Engineering Intern - Infrastructure (Summer 2027)",
-     "Fort Myers, FL, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008446",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008448",
-     "Civil Engineering Intern - Infrastructure (Summer 2027)",
-     "Naples, FL, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008448",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008539",
-     "Civil Engineering Intern - Water (Summer 2027)",
-     "Coral Gables, FL, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008539",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008550",
-     "Coastal Engineering Intern - Water (Summer 2027)",
-     "Austin, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008550",
-     "title_exclude_unless",
-     "coastal",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008644",
-     "Water Resources Intern/Co-op \u2013 Environmental Services (Summer 2027)",
-     "Richmond, VA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008644",
-     "title_exclude_unless",
-     "water resources",
-     {
-      "posted": "2026-10-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008828",
-     "Civil/Environmental Engineering Co-op/Intern \u2013 Water (Summer 2027)",
-     "Fairfax, VA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008828",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-11-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008928",
-     "Civil/Environmental Engineering Co-op/Intern \u2013 Water (Summer 2027)",
-     "Richmond, VA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008928",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-11-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008990",
-     "Civil Engineering Intern - Water (Summer 2027)",
-     "Phoenix, AZ, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008990",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-11-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008995",
-     "Civil Engineering Intern - Infrastructure (Summer 2027)",
-     "Charleston, SC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008995",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009012",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Lynnwood, WA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009012",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009013",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Lynnwood, WA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009013",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009024",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Seattle, WA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009024",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009068",
-     "Civil Engineering Intern - Community Development (Summer 2027)",
-     "Honolulu, HI, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009068",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-12-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009156",
-     "Civil Engineering Intern/Co-op - Transportation (Summer 2027)",
-     "Mechanicsburg, PA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009156",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-12-02",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 59
-  },
-  "Olsson": {
-   "rows": [
-    [
-     "5408678008",
-     "Civil Engineering Internship - Data Centers Site Design",
-     "Fort Worth, TX",
-     "https://job-boards.greenhouse.io/olsson/jobs/5408678008",
-     "title_exclude_unless",
-     "site design",
-     {
-      "posted": "2026-08-31",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5408688008",
-     "Civil Engineering Internship - Data Centers Site Design",
-     "Omaha, NE",
-     "https://job-boards.greenhouse.io/olsson/jobs/5408688008",
-     "title_exclude_unless",
-     "site design",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5408723008",
-     "Civil Engineering Internship - Data Centers Site Design",
-     "Des Moines, IA",
-     "https://job-boards.greenhouse.io/olsson/jobs/5408723008",
-     "title_exclude_unless",
-     "site design",
-     {
-      "posted": "2026-08-31",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5511437008",
-     "Civil Engineering Internship - Rail Traffic",
-     "Irvine, CA",
-     "https://job-boards.greenhouse.io/olsson/jobs/5511437008",
-     "title_exclude_unless",
-     "traffic",
-     {
-      "posted": "2026-12-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5464364008",
-     "Civil Engineering Internship- Site Design",
-     "Norfolk, NE",
-     "https://job-boards.greenhouse.io/olsson/jobs/5464364008",
-     "title_exclude_unless",
-     "site design",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5395994008",
-     "Electrical Engineering Internship - Data Center Facilities ",
-     "North Kansas City, MO",
-     "https://job-boards.greenhouse.io/olsson/jobs/5395994008",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-08-31",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5473405008",
-     "Student Internship - Construction Materials Testing",
-     "La Vista, NE; Omaha, NE",
-     "https://job-boards.greenhouse.io/olsson/jobs/5473405008",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-11-04",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5473398008",
-     "Student Internship - Construction Materials Testing",
-     "Lincoln, NE",
-     "https://job-boards.greenhouse.io/olsson/jobs/5473398008",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-11-04",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5504228008",
-     "Student Internship - Geotechnical",
-     "Fayetteville, AR",
-     "https://job-boards.greenhouse.io/olsson/jobs/5504228008",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-12-15",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 9
-  },
-  "Union Pacific": {
-   "rows": [],
-   "n": 0
-  },
-  "Norfolk Southern": {
-   "rows": [],
-   "n": 0
-  },
-  "Autodesk": {
-   "rows": [],
-   "n": 0
-  },
-  "Vertiv": {
-   "rows": [
-    [
-     "20293044",
-     "Electrical Engineering Intern (Spring/Winter 2027)",
-     "United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293044",
-     "title_exclude",
-     "spring",
-     {
-      "posted": "2026-12-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20278720",
-     "Technical Sales Engineering Intern - IT Channel (Summer 2027)",
-     "Columbus, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278720",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-08-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20278957",
-     "Firmware Engineer Intern (Graduate Level) (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278957",
-     "title_exclude",
-     "firmware engineer",
-     {
-      "posted": "2026-08-26",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20278958",
-     "Product Management Intern - MBA (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278958",
-     "title_exclude",
-     "product management intern - mba",
-     {
-      "posted": "2026-08-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20278959",
-     "Product Management Intern - MBA (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278959",
-     "title_exclude",
-     "product management intern - mba",
-     {
-      "posted": "2026-08-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279047",
-     "Product Management Intern - Product Marketing (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279047",
-     "title_exclude",
-     "marketing",
-     {
-      "posted": "2026-08-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279030",
-     "Technical Sales Engineering Intern - IT Channel (Summer 2027)",
-     "Westerville, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279030",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-08-31",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279239",
-     "IT Systems Product Management Intern (Summer 2027)",
-     "Westerville, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279239",
-     "title_exclude_unless",
-     "it systems",
-     {
-      "posted": "2026-08-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279203",
-     "Procurement Intern - Infrastructure Solutions (Summer 2027)",
-     "Greenville, SC, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279203",
-     "title_exclude",
-     "procurement",
-     {
-      "posted": "2026-10-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279303",
-     "Engineering Intern - AC Power (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279303",
-     "title_exclude_unless",
-     "ac power",
-     {
-      "posted": "2026-08-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279305",
-     "Software Engineering Test Intern (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279305",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-09-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279952",
-     "DC Power Product Management MBA Intern (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279952",
-     "title_exclude",
-     "product management mba",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20281025",
-     "Electrical Engineering Intern \u2013 Product Architecture (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20281025",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-10-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20284817",
-     "Software Engineering Intern (Graduate) (Summer 2027)",
-     "Huntsville, AL, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284817",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-11",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 14
-  },
-  "Qualcomm": {
-   "rows": [
-    [
-     "446720737089",
-     "Embedded Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720737089",
-     "title_exclude_unless",
-     "embedded",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740649",
-     "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | Tempe, Arizona, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740649",
-     "title_exclude",
-     "digital design",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740529",
-     "Software Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740529",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740637",
-     "Wireless Systems Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740637",
-     "title_exclude_unless",
-     "wireless",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740912",
-     "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740912",
-     "title_exclude_unless",
-     "rf",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740525",
-     "Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | New York City, New York, United States of America | Raleigh, North Carolina, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740525",
-     "title_exclude",
-     "machine learning",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740540",
-     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740540",
-     "title_exclude",
-     "citizenship required",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740636",
-     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740636",
-     "title_exclude_unless",
-     "cyber",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740640",
-     "Multimedia Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740640",
-     "title_exclude",
-     "multimedia",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720741668",
-     "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720741668",
-     "title_exclude",
-     "cloud",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 10
-  },
-  "Trane": {
-   "rows": [
-    [
-     "/job/Atlanta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15276-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Atlanta, Georgia",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Atlanta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15276-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-12-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Mobile-Alabama/Controls-Technician-Intern_JR-19850-1",
-     "Controls Technician Intern",
-     "Mobile, Alabama",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Mobile-Alabama/Controls-Technician-Intern_JR-19850-1",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-12-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Pensacola-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15305-1",
-     "2027 Technical Sales Intern - Services",
-     "Pensacola, Florida",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Pensacola-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15305-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-12-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Willowbrook-Illinois/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15340-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Willowbrook, Illinois",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Willowbrook-Illinois/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15340-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-12-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Carrollton-Texas/Controls-Technician-INTERN_JR-21168-2",
-     "Controls Technician INTERN",
-     "Carrollton, Texas",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Carrollton-Texas/Controls-Technician-INTERN_JR-21168-2",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-12-07",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Shreveport-Louisiana/Controls-Technician-INTERN_JR-21166-1",
-     "Controls Technician INTERN",
-     "Shreveport, Louisiana",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Shreveport-Louisiana/Controls-Technician-INTERN_JR-21166-1",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-12-07",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Oklahoma-City-Oklahoma/XMLNAME-2027-Construction-Project-Management-Intern_JR-15192-1",
-     "2027 Construction Project Management Intern",
-     "Oklahoma City, Oklahoma",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Oklahoma-City-Oklahoma/XMLNAME-2027-Construction-Project-Management-Intern_JR-15192-1",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Construction-Project-Management-Intern_JR-20968",
-     "2027 Construction Project Management Intern",
-     "Mechanicsburg, Pennsylvania",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Construction-Project-Management-Intern_JR-20968",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-12-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/La-Crosse-Wisconsin/Electronics-Technician-Intern_JR-18168",
-     "Electronics Technician Intern",
-     "La Crosse, Wisconsin",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/La-Crosse-Wisconsin/Electronics-Technician-Intern_JR-18168",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-12-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/North-Charleston-South-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15260-1",
-     "2027 Technical Sales Intern - Equipment",
-     "North Charleston, South Carolina",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/North-Charleston-South-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15260-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-11-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/San-Diego-California/XMLNAME-2027-Technical-Sales-Intern---Services_JR-20531",
-     "2027 Technical Sales Intern - Services",
-     "San Diego, California",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/San-Diego-California/XMLNAME-2027-Technical-Sales-Intern---Services_JR-20531",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-11-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Minneapolis-Minnesota/Electrical-Engineering-Intern_JR-20044",
-     "Electrical Engineering Intern",
-     "Minneapolis, Minnesota",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Minneapolis-Minnesota/Electrical-Engineering-Intern_JR-20044",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Pine-Brook-New-Jersey/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15104-1",
-     "2027 Technical Sales Intern - Services",
-     "Pine Brook, New Jersey",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Pine-Brook-New-Jersey/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15104-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Grand-Rapids-Michigan/Controls-Technician-Intern_JR-20263-1",
-     "Controls Technician Intern",
-     "Grand Rapids, Michigan",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Grand-Rapids-Michigan/Controls-Technician-Intern_JR-20263-1",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Atlanta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15278-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Atlanta, Georgia",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Atlanta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15278-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/West-Columbia-SC--111-Lott-Ct/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15261-1",
-     "2027 Technical Sales Intern - Controls",
-     "West Columbia SC  111 Lott Ct",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/West-Columbia-SC--111-Lott-Ct/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15261-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Towson-Maryland/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-18406",
-     "2027 Technical Sales Intern - Equipment",
-     "Towson, Maryland",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Towson-Maryland/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-18406",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Ashland-Virginia/XMLNAME-2027-Construction-Project-Management-Intern-1_JR-17836",
-     "2027 Construction Project Management Intern-1",
-     "Ashland, Virginia",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Ashland-Virginia/XMLNAME-2027-Construction-Project-Management-Intern-1_JR-17836",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Charlotte-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15279-1",
-     "2027 Technical Sales Intern - Services",
-     "Charlotte, North Carolina",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Charlotte-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15279-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15271-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Birmingham, Alabama",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15271-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/East-Syracuse-NY--6211-Molloy/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15115-1",
-     "2027 Technical Sales Intern - Equipment",
-     "East Syracuse NY  6211 Molloy",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/East-Syracuse-NY--6211-Molloy/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15115-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Willowbrook-Illinois/XMLNAME-2027-Construction-Project-Management-Intern_JR-17505-1",
-     "2027 Construction Project Management Intern",
-     "Willowbrook, Illinois",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Willowbrook-Illinois/XMLNAME-2027-Construction-Project-Management-Intern_JR-17505-1",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/King-Of-Prussia-Pennsylvania/Intern-Controls-Technician--King-of-Prussia--PA_JR-16956-1",
-     "Intern-Controls Technician -King of Prussia, PA",
-     "King Of Prussia, Pennsylvania",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/King-Of-Prussia-Pennsylvania/Intern-Controls-Technician--King-of-Prussia--PA_JR-16956-1",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Wichita-Kansas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-16429-1",
-     "2027 Technical Sales Intern - Services",
-     "Wichita, Kansas",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Wichita-Kansas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-16429-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Knoxville-Tennessee/XMLNAME-2027-Construction-Project-Management-Intern_JR-9972-1",
-     "2027 Construction Project Management Intern",
-     "Knoxville, Tennessee",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Knoxville-Tennessee/XMLNAME-2027-Construction-Project-Management-Intern_JR-9972-1",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Atlanta-Georgia/XMLNAME-2027-Construction-Project-Management-Intern_JR-9969-1",
-     "2027 Construction Project Management Intern",
-     "Atlanta, Georgia",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Atlanta-Georgia/XMLNAME-2027-Construction-Project-Management-Intern_JR-9969-1",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Carrollton-Texas/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-13317",
-     "2027 Technical Sales Intern - Equipment",
-     "Carrollton, Texas",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Carrollton-Texas/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-13317",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Denver-Colorado/XMLNAME-2027-Construction-Project-Management-Intern_JR-15213",
-     "2027 Construction Project Management Intern",
-     "Denver, Colorado",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Denver-Colorado/XMLNAME-2027-Construction-Project-Management-Intern_JR-15213",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Grand-Junction-Colorado/XMLNAME-2027-Construction-Project-Management-Intern_JR-15219-1",
-     "2027 Construction Project Management Intern",
-     "Grand Junction, Colorado",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Grand-Junction-Colorado/XMLNAME-2027-Construction-Project-Management-Intern_JR-15219-1",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Atlanta-Georgia/XMLNAME-2027-Construction-Project-Management-Intern_JR-15286-1",
-     "2027 Construction Project Management Intern",
-     "Atlanta, Georgia",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Atlanta-Georgia/XMLNAME-2027-Construction-Project-Management-Intern_JR-15286-1",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Nashville-Tennessee/XMLNAME-2027-Construction-Project-Management-Intern_JR-15287-1",
-     "2027 Construction Project Management Intern",
-     "Nashville, Tennessee",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Nashville-Tennessee/XMLNAME-2027-Construction-Project-Management-Intern_JR-15287-1",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Nashville-Tennessee/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15280-1",
-     "2027 Technical Sales Intern - Controls",
-     "Nashville, Tennessee",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Nashville-Tennessee/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15280-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Willowbrook-Illinois/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15335-1",
-     "2027 Technical Sales Intern - Controls",
-     "Willowbrook, Illinois",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Willowbrook-Illinois/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15335-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Fenton-Missouri/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15181-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Fenton, Missouri",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Fenton-Missouri/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15181-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Bellevue-Washington/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15212-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Bellevue, Washington",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Bellevue-Washington/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15212-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Albuquerque-New-Mexico/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15236-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Albuquerque, New Mexico",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Albuquerque-New-Mexico/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15236-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Charlotte-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15264-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Charlotte, North Carolina",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Charlotte-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15264-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Nashville-Tennessee/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15265-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Nashville, Tennessee",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Nashville-Tennessee/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15265-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Greenville-South-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15270-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Greenville, South Carolina",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Greenville-South-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15270-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15272-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Birmingham, Alabama",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15272-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Metairie-Louisiana/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15314-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Metairie, Louisiana",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Metairie-Louisiana/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15314-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Sioux-Falls-South-Dakota/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15333-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Sioux Falls, South Dakota",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Sioux-Falls-South-Dakota/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15333-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Broken-Arrow-Oklahoma/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15177-1",
-     "2027 Technical Sales Intern - Services",
-     "Broken Arrow, Oklahoma",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Broken-Arrow-Oklahoma/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15177-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Portland-Oregon/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15206-1",
-     "2027 Technical Sales Intern - Services",
-     "Portland, Oregon",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Portland-Oregon/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15206-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Bellevue-Washington/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15209-2",
-     "2027 Technical Sales Intern - Services",
-     "Bellevue, Washington",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Bellevue-Washington/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15209-2",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Fort-Worth-Texas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15309-2",
-     "2027 Technical Sales Intern - Services",
-     "Fort Worth, Texas",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Fort-Worth-Texas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15309-2",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Carrollton-Texas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15311-1",
-     "2027 Technical Sales Intern - Services",
-     "Carrollton, Texas",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Carrollton-Texas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15311-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Miramar-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15051-1",
-     "2027 Construction Project Management Intern",
-     "Miramar, Florida",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Miramar-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15051-1",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Maitland-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15052-1",
-     "2027 Construction Project Management Intern",
-     "Maitland, Florida",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Maitland-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15052-1",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Jacksonville-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15053-1",
-     "2027 Construction Project Management Intern",
-     "Jacksonville, Florida",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Jacksonville-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15053-1",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Livonia-Michigan/XMLNAME-2027-Construction-Project-Management-Intern_JR-15069-1",
-     "2027 Construction Project Management Intern",
-     "Livonia, Michigan",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Livonia-Michigan/XMLNAME-2027-Construction-Project-Management-Intern_JR-15069-1",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Cincinnati-Ohio/XMLNAME-2027-Construction-Project-Management-Intern_JR-15086-1",
-     "2027 Construction Project Management Intern",
-     "Cincinnati, Ohio",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Cincinnati-Ohio/XMLNAME-2027-Construction-Project-Management-Intern_JR-15086-1",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Miramar-Florida/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15047-1",
-     "2027 Technical Sales Intern - Controls",
-     "Miramar, Florida",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Miramar-Florida/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15047-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15154-1",
-     "2027 Technical Sales Intern - Controls",
-     "Mechanicsburg, Pennsylvania",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15154-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Miramar-Florida/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15043-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Miramar, Florida",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Miramar-Florida/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15043-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Grand-Rapids-Michigan/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15074-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Grand Rapids, Michigan",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Grand-Rapids-Michigan/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15074-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Ashland-Virginia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15136-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Ashland, Virginia",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Ashland-Virginia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15136-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15151-1",
-     "2027 Technical Sales Intern - Equipment",
-     "King Of Prussia, Pennsylvania",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15151-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Chesapeake-Virginia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15152",
-     "2027 Technical Sales Intern - Equipment",
-     "Chesapeake, Virginia",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Chesapeake-Virginia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15152",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15155-1",
-     "2027 Technical Sales Intern - Equipment",
-     "Mechanicsburg, Pennsylvania",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15155-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Jacksonville-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15046-1",
-     "2027 Technical Sales Intern - Services",
-     "Jacksonville, Florida",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Jacksonville-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15046-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/West-Palm-Beach-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15050",
-     "2027 Technical Sales Intern - Services",
-     "West Palm Beach, Florida",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/West-Palm-Beach-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15050",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Cincinnati-Ohio/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15055-1",
-     "2027 Technical Sales Intern - Services",
-     "Cincinnati, Ohio",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Cincinnati-Ohio/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15055-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Ashland-Virginia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15135-1",
-     "2027 Technical Sales Intern - Services",
-     "Ashland, Virginia",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Ashland-Virginia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15135-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15157",
-     "2027 Technical Sales Intern - Services",
-     "King Of Prussia, Pennsylvania",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15157",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Chesapeake-Virginia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15158-1",
-     "2027 Technical Sales Intern - Services",
-     "Chesapeake, Virginia",
-     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Chesapeake-Virginia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15158-1",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 66
-  },
-  "Venture Global": {
-   "rows": [],
-   "n": 0
-  },
-  "Salt River Project": {
-   "rows": [],
-   "n": 0
-  },
-  "J.S. Held": {
-   "rows": [],
-   "n": 0
-  },
-  "Stratolaunch": {
-   "rows": [],
-   "n": 0
-  },
-  "Wing": {
-   "rows": [],
-   "n": 0
-  },
-  "Plexus": {
-   "rows": [],
-   "n": 0
-  },
-  "AAON": {
-   "rows": [],
-   "n": 0
-  },
-  "Simpson Gumpertz & Heger": {
-   "rows": [
-    [
-     "8879385002",
-     "Technical Co-op, Advanced Structural Analysis Spring 2027",
-     "Waltham, Massachusetts, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8879385002?gh_jid=8879385002",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-10-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8757524002",
-     "Technical Co-Op, Civil Engineering Winter/Spring 2027",
-     "Waltham, Massachusetts, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8757524002?gh_jid=8757524002",
-     "title_exclude",
-     "winter",
-     {
-      "posted": "2026-08-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8803206002",
-     "Technical Intern, Civil Engineering Summer 2027",
-     "Waltham, Massachusetts, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8803206002?gh_jid=8803206002",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8803590002",
-     "Technical Intern, Geotechnical Summer 2027",
-     "Waltham, Massachusetts, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8803590002?gh_jid=8803590002",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-09-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8816500002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Houston, Texas, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8816500002?gh_jid=8816500002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-09-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8827599002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Denver, Colorado, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8827599002?gh_jid=8827599002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-09-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8827635002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Los Angeles, California, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8827635002?gh_jid=8827635002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-09-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8757448002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Waltham, Massachusetts, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8757448002?gh_jid=8757448002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-08-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8924066002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Oakland, California, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8924066002?gh_jid=8924066002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8827748002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Chicago, Illinois, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8827748002?gh_jid=8827748002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-09-21",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 10
-  },
-  "AtriCure": {
-   "rows": [],
-   "n": 0
-  },
-  "QuidelOrtho": {
-   "rows": [],
-   "n": 0
-  },
-  "Xcimer Energy": {
-   "rows": [
-    [
-     "fee9965c-8040-4614-8fd1-10bddfe3b911",
-     "Summer 2027 Internship - Computational and Software Engineering",
-     "Denver, CO",
-     "https://jobs.lever.co/xcimer/fee9965c-8040-4614-8fd1-10bddfe3b911",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-09-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "87bceb04-faeb-4365-9fed-d8f5cd3fb8ac",
-     "Summer 2027 Internship - Electrical Engineering",
-     "Denver, CO",
-     "https://jobs.lever.co/xcimer/87bceb04-faeb-4365-9fed-d8f5cd3fb8ac",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "89ffbeda-ebea-4539-9676-c6441751b95a",
-     "Summer 2027 Internship - Optical Engineering",
-     "Denver, CO",
-     "https://jobs.lever.co/xcimer/89ffbeda-ebea-4539-9676-c6441751b95a",
-     "title_exclude_unless",
-     "optical",
-     {
-      "posted": "2026-09-11",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
-  },
   "SpaceX": {
    "rows": [],
    "n": 0
   },
   "Astra": {
+   "rows": [],
+   "n": 0
+  },
+  "Archer Aviation": {
+   "rows": [],
+   "n": 0
+  },
+  "Epirus": {
    "rows": [],
    "n": 0
   },
@@ -14772,6 +12580,10 @@
     ]
    ],
    "n": 10
+  },
+  "Vast": {
+   "rows": [],
+   "n": 0
   },
   "Lucid Motors": {
    "rows": [
@@ -15145,6 +12957,10 @@
    "n": 5
   },
   "Apptronik": {
+   "rows": [],
+   "n": 0
+  },
+  "Locus Robotics": {
    "rows": [],
    "n": 0
   },
@@ -15616,6 +13432,14 @@
    "rows": [],
    "n": 0
   },
+  "Helion": {
+   "rows": [],
+   "n": 0
+  },
+  "PsiQuantum": {
+   "rows": [],
+   "n": 0
+  },
   "IonQ": {
    "rows": [],
    "n": 0
@@ -15730,6 +13554,23 @@
    "rows": [],
    "n": 0
   },
+  "Path Robotics": {
+   "rows": [
+    [
+     "8911569002",
+     "Manufacturing Design Engineering Internship - Spring 2027",
+     "Columbus, Ohio ",
+     "https://boards.greenhouse.io/pathrobotics/jobs/8911569002?gh_jid=8911569002",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-10-23",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
   "Energy Recovery": {
    "rows": [],
    "n": 0
@@ -15774,11 +13615,19 @@
    "rows": [],
    "n": 0
   },
+  "Brimstone": {
+   "rows": [],
+   "n": 0
+  },
   "Twelve": {
    "rows": [],
    "n": 0
   },
   "Xometry": {
+   "rows": [],
+   "n": 0
+  },
+  "Fictiv": {
    "rows": [],
    "n": 0
   },
@@ -15806,6 +13655,39 @@
    "rows": [],
    "n": 0
   },
+  "Kairos Power": {
+   "rows": [
+    [
+     "6123620004",
+     "Civil Engineering Internship - Summer 2027",
+     "Alameda, CA, Albuquerque, NM or Oak Ridge TN ",
+     "https://job-boards.greenhouse.io/kairospower/jobs/6123620004",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-07-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "6123657004",
+     "Electrical Engineering Internship - Summer 2027",
+     "Alameda, CA, Albuquerque, NM or Oak Ridge, TN ",
+     "https://job-boards.greenhouse.io/kairospower/jobs/6123657004",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-07-23",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 2
+  },
+  "Valar Atomics": {
+   "rows": [],
+   "n": 0
+  },
   "Pacific Fusion": {
    "rows": [
     [
@@ -15823,15 +13705,15 @@
    ],
    "n": 1
   },
+  "Malta": {
+   "rows": [],
+   "n": 0
+  },
   "Radiant": {
    "rows": [],
    "n": 0
   },
   "Lydian": {
-   "rows": [],
-   "n": 0
-  },
-  "Dow": {
    "rows": [],
    "n": 0
   },
@@ -16130,7 +14012,7 @@
    ],
    "n": 9
   },
-  "Daimler Truck North America": {
+  "Toyota Motor North America": {
    "rows": [],
    "n": 0
   },
@@ -16158,6 +14040,10 @@
     ]
    ],
    "n": 1
+  },
+  "Donaldson": {
+   "rows": [],
+   "n": 0
   },
   "Graco": {
    "rows": [
@@ -16280,10 +14166,6 @@
     ]
    ],
    "n": 3
-  },
-  "Tokyo Electron US": {
-   "rows": [],
-   "n": 0
   },
   "Wolfspeed": {
    "rows": [],
@@ -16625,6 +14507,10 @@
    ],
    "n": 3
   },
+  "Chaos Industries": {
+   "rows": [],
+   "n": 0
+  },
   "HawkEye 360": {
    "rows": [],
    "n": 0
@@ -16850,47 +14736,6 @@
    "rows": [],
    "n": 0
   },
-  "Firefly Aerospace": {
-   "rows": [
-    [
-     "/job/Briggs-TX/Internship---Propulsion-Engineering---Spring-2027_JR100179",
-     "Internship - Propulsion Engineering - Spring 2027",
-     "2 Locations (Briggs TX)",
-     "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Propulsion-Engineering---Spring-2027_JR100179",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-12-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493",
-     "Internship - Electrical Engineering - Summer 2027",
-     "Cedar Park, TX",
-     "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-07",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
-     "Internship - Software Engineering - Summer 2027",
-     "Cedar Park, TX",
-     "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-12-07",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
-  },
   "Zipline": {
    "rows": [
     [
@@ -17055,7 +14900,52 @@
    "rows": [],
    "n": 0
   },
+  "Hyundai": {
+   "rows": [
+    [
+     "1457631600",
+     "Vehicle Safety Strategy Engineering Intern (Internship - Summer 2027)",
+     "Superior Charter Township, MI, US, 48198",
+     "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Vehicle-Safety-Strategy-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1457631600/",
+     "title_exclude_unless",
+     "strategy",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1457669200",
+     "Powertrain System Test Planning and Database Management Intern (Internship - Summer 2027)",
+     "Superior Charter Township, MI, US, 48198",
+     "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Powertrain-System-Test-Planning-and-Database-Management-Intern-%28Internship-Summer-2027%29-MI-48198/1457669200/",
+     "title_exclude_unless",
+     "database",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1457637500",
+     "Network/Electrical Validation Engineering Intern (Internship - Summer 2027)",
+     "Superior Charter Township, MI, US, 48198",
+     "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1457637500/",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
   "Volvo Group North America": {
+   "rows": [],
+   "n": 0
+  },
+  "Harley-Davidson": {
    "rows": [],
    "n": 0
   },
@@ -17608,6 +15498,83 @@
    ],
    "n": 11
   },
+  "Skyworks": {
+   "rows": [
+    [
+     "1422974400",
+     "RF Validation Engineer Co-op (Summer/Fall 2027)",
+     "Cedar Rapids, IA, US, 52411",
+     "https://careers.skyworksinc.com/job/Cedar-Rapids-RF-Validation-Engineer-Co-op-%28SummerFall-2027%29-IA-52411/1422974400/",
+     "title_exclude_unless",
+     "rf",
+     {
+      "posted": "2026-12-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1423190000",
+     "Data Engineering Summer Intern (May-Aug '27)",
+     "Irvine, CA, US, 92617",
+     "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-Summer-Intern-%28May-Aug-'27%29-CA-92617/1423190000/",
+     "title_exclude",
+     "data engineering",
+     {
+      "posted": "2026-12-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1422655400",
+     "RF Validation Engineer - Winter/Spring Co-Op (Jan-June '27)",
+     "Andover, MA, US, 01810",
+     "https://careers.skyworksinc.com/job/Andover-RF-Validation-Engineer-WinterSpring-Co-Op-%28Jan-June-'27%29-MA-01810/1422655400/",
+     "title_exclude",
+     "winter",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1452146800",
+     "Product Engineering Winter/Spring Co-Op (Jan-June '27)",
+     "Irvine, CA, US, 92617",
+     "https://careers.skyworksinc.com/job/Irvine-Product-Engineering-WinterSpring-Co-Op-%28Jan-June-'27%29-CA-92617/1452146800/",
+     "title_exclude",
+     "winter",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1452252300",
+     "Semiconductor Packaging Summer Intern (May - Aug '27)",
+     "Irvine, CA, US, 92617",
+     "https://careers.skyworksinc.com/job/Irvine-Semiconductor-Packaging-Summer-Intern-%28May-Aug-'27%29-CA-92617/1452252300/",
+     "title_exclude_unless",
+     "semiconductor",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1431943000",
+     "RF Design Engineering Co-Op (Jan - June '27)",
+     "Andover, MA, US, 01810",
+     "https://careers.skyworksinc.com/job/Andover-RF-Design-Engineering-Co-Op-%28Jan-June-'27%29-MA-01810/1431943000/",
+     "title_exclude_unless",
+     "rf",
+     {
+      "posted": "2026-12-17",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 6
+  },
   "Qorvo": {
    "rows": [
     [
@@ -17624,6 +15591,10 @@
     ]
    ],
    "n": 1
+  },
+  "onsemi": {
+   "rows": [],
+   "n": 0
   },
   "Oak Ridge": {
    "rows": [],
@@ -18697,6 +16668,10 @@
    ],
    "n": 5
   },
+  "Vestas": {
+   "rows": [],
+   "n": 0
+  },
   "Berkshire Grey": {
    "rows": [
     [
@@ -18967,6 +16942,22 @@
    "rows": [],
    "n": 0
   },
+  "ExxonMobil": {
+   "rows": [],
+   "n": 0
+  },
+  "Duke Energy": {
+   "rows": [],
+   "n": 0
+  },
+  "Dominion Energy": {
+   "rows": [],
+   "n": 0
+  },
+  "NextEra Energy": {
+   "rows": [],
+   "n": 0
+  },
   "Con Edison": {
    "rows": [],
    "n": 0
@@ -19027,24 +17018,24 @@
      }
     ],
     [
-     "1452300700",
-     "Engineering Co-Op (Spring 2028)",
-     "Leeds, AL, US, 35094",
-     "https://careers.hubbell.com/job/Leeds-Engineering-Co-Op-%28Spring-2028%29-AL-35094/1452300700/",
-     "title_exclude",
-     "spring 2028",
-     {
-      "posted": "2026-12-18",
-      "first_seen": ""
-     }
-    ],
-    [
      "1452301200",
      "Engineering Co-Op (Fall 2027)",
      "Leeds, AL, US, 35094",
      "https://careers.hubbell.com/job/Leeds-Engineering-Co-Op-%28Fall-2027%29-AL-35094/1452301200/",
      "title_exclude",
      "fall 2027",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1452300700",
+     "Engineering Co-Op (Spring 2028)",
+     "Leeds, AL, US, 35094",
+     "https://careers.hubbell.com/job/Leeds-Engineering-Co-Op-%28Spring-2028%29-AL-35094/1452300700/",
+     "title_exclude",
+     "spring 2028",
      {
       "posted": "2026-12-18",
       "first_seen": ""
@@ -19348,6 +17339,719 @@
   "Dentsply Sirona": {
    "rows": [],
    "n": 0
+  },
+  "Stantec": {
+   "rows": [
+    [
+     "1009316",
+     "Civil Engineering Intern (Summer 2027)",
+     "Sturgeon Bay, WI, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009316",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009205",
+     "Structural Engineering Intern - Mining (Summer 2027)",
+     "Bakersfield, CA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009205",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009203",
+     "Structural Engineering Internship (Summer 2027)",
+     "Cincinnati, OH, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009203",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-08",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009204",
+     "Structural Engineering Intern - Mining (Summer 2027)",
+     "Chandler, AZ, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009204",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007361",
+     "Roadway Design Intern - Infrastructure (Summer 2027)",
+     "Raleigh, NC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007361",
+     "title_exclude_unless",
+     "roadway",
+     {
+      "posted": "2026-08-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007472",
+     "Geology/Geological Engineering - Hydro & Dams Intern(Summer 2027)",
+     "Denver, CO, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007472",
+     "title_exclude_unless",
+     "geology",
+     {
+      "posted": "2026-09-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007497",
+     "Roadway Design Co-op Student - Infrastructure (Fall 2026/Spring 2027)",
+     "Raleigh, NC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007497",
+     "title_exclude",
+     "fall 2026",
+     {
+      "posted": "2026-09-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007528",
+     "Transportation Roadway Intern (Summer 2027)",
+     "Minneapolis, MN, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007528",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-08",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007628",
+     "Transportation Roadway Intern (Summer 2027)",
+     "Fargo, ND, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007628",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007774",
+     "Transportation Engineering Intern - Infrastructure (Summer 2027)",
+     "Houston, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007774",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007776",
+     "Transportation Engineering Intern - Infrastructure (Summer 2027)",
+     "Plano, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007776",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007777",
+     "Transportation Engineering Intern - Infrastructure (Summer 2027)",
+     "Austin, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007777",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007840",
+     "Electrical Engineering Intern/Co-op - Buildings (Summer 2027)",
+     "Rochester, NY, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007840",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007807",
+     "Civil Engineer Intern (EIT)",
+     "Naples, FL, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007807",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007798",
+     "Civil Engineering Intern \u2013 Water (Summer 2027)",
+     "Salt Lake City, UT, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007798",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007815",
+     "Transportation Engineering Co-op/Intern (Summer 2027)",
+     "New York, NY, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007815",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007852",
+     "Electrical Engineering Intern - Water (Summer 2027)",
+     "Phoenix, AZ, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007852",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007861",
+     "Civil Engineering Internship - Community Development (Summer 2027)",
+     "Mequon, WI, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007861",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007908",
+     "Transportation Co-op/Intern - Fuel System (Summer 2027)",
+     "Portland, ME, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007908",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-22",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007942",
+     "Civil Engineering Intern - Water (Summer 2027)",
+     "Nashville, TN, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007942",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-22",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007943",
+     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
+     "Nashville, TN, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007943",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-09-22",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007964",
+     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
+     "Lexington, KY, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007964",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008016",
+     "Civil Engineering Intern - Water (Summer 2027)",
+     "Charleston, SC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008016",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008018",
+     "Mining Engineering Intern - Energy & Resources (Summer 2027)",
+     "Phoenix, AZ, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008018",
+     "title_exclude_unless",
+     "mining",
+     {
+      "posted": "2026-10-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008019",
+     "Mining Engineering Intern - Energy & Resources (Summer 2027)",
+     "Denver, CO, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008019",
+     "title_exclude_unless",
+     "mining",
+     {
+      "posted": "2026-10-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008052",
+     "Data Science Intern - Infrastructure (Summer 2027)",
+     "Orlando, FL, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008052",
+     "title_exclude_unless",
+     "data science",
+     {
+      "posted": "2026-09-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008055",
+     "Project Coordinator Intern - Infrastructure (Summer 2027)",
+     "Burlington, MA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008055",
+     "title_exclude",
+     "project coordinator",
+     {
+      "posted": "2026-09-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008076",
+     "Geological/Environmental Engineering Intern - Energy & Resources (Summer 2027)",
+     "Denver, CO, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008076",
+     "title_exclude_unless",
+     "geological",
+     {
+      "posted": "2026-10-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008114",
+     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
+     "Atlanta, GA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008114",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008115",
+     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
+     "Saint Louis, MO, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008115",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008120",
+     "Civil Engineering Intern - Water (Summer 2027)",
+     "Charlotte, NC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008120",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008131",
+     "Structural Engineering Intern/Co-op \u2013 Transportation (Summer 2027)",
+     "New York, NY, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008131",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008210",
+     "Civil/Transportation Engineering Intern - Infrastructure (Summer 2027)",
+     "Charleston, SC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008210",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-10-08",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008240",
+     "Bridge Design Intern - Infrastructure (Summer 2027)",
+     "Columbia, SC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008240",
+     "title_exclude_unless",
+     "bridge",
+     {
+      "posted": "2026-10-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008287",
+     "Structural Engineering Intern - Buildings (Summer 2027)",
+     "Los Angeles, CA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008287",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008288",
+     "Structural Engineering Intern - Buildings (Summer 2027)",
+     "Sacramento, CA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008288",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008296",
+     "Structural Engineering Intern - Buildings (Summer 2027)",
+     "San Diego, CA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008296",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008302",
+     "Civil Engineering Intern - Water (Summer 2027)",
+     "Orlando, FL, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008302",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008346",
+     "Civil Engineering Intern - Community Development (Summer 2027)",
+     "Pasadena, CA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008346",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008372",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Austin, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008372",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-10-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008412",
+     "Structural Engineering Intern - Buildings (Summer 2027)",
+     "Dallas, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008412",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008416",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Plano, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008416",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-10-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008417",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Dallas, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008417",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-10-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008421",
+     "Structural Engineering Intern - Buildings (Summer 2027)",
+     "Houston, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008421",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008423",
+     "Structural Engineering Intern - Buildings (Summer 2027)",
+     "Raleigh, NC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008423",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008446",
+     "Civil Engineering Intern - Infrastructure (Summer 2027)",
+     "Fort Myers, FL, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008446",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008448",
+     "Civil Engineering Intern - Infrastructure (Summer 2027)",
+     "Naples, FL, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008448",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008539",
+     "Civil Engineering Intern - Water (Summer 2027)",
+     "Coral Gables, FL, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008539",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008550",
+     "Coastal Engineering Intern - Water (Summer 2027)",
+     "Austin, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008550",
+     "title_exclude_unless",
+     "coastal",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008644",
+     "Water Resources Intern/Co-op \u2013 Environmental Services (Summer 2027)",
+     "Richmond, VA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008644",
+     "title_exclude_unless",
+     "water resources",
+     {
+      "posted": "2026-10-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008828",
+     "Civil/Environmental Engineering Co-op/Intern \u2013 Water (Summer 2027)",
+     "Fairfax, VA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008828",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-11-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008928",
+     "Civil/Environmental Engineering Co-op/Intern \u2013 Water (Summer 2027)",
+     "Richmond, VA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008928",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-11-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008990",
+     "Civil Engineering Intern - Water (Summer 2027)",
+     "Phoenix, AZ, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008990",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-11-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008995",
+     "Civil Engineering Intern - Infrastructure (Summer 2027)",
+     "Charleston, SC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008995",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009012",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Lynnwood, WA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009012",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009013",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Lynnwood, WA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009013",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009024",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Seattle, WA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009024",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009068",
+     "Civil Engineering Intern - Community Development (Summer 2027)",
+     "Honolulu, HI, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009068",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009156",
+     "Civil Engineering Intern/Co-op - Transportation (Summer 2027)",
+     "Mechanicsburg, PA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009156",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-12-02",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 59
   },
   "Michael Baker International": {
    "rows": [
@@ -19670,71 +18374,6 @@
    "rows": [],
    "n": 0
   },
-  "Clark Construction": {
-   "rows": [
-    [
-     "/job/Philadelphia-PA/Summer-Associate---Water-Wastewater--Summer-2027-_R5025590",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Philadelphia, PA\u00a0",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Philadelphia-PA/Summer-Associate---Water-Wastewater--Summer-2027-_R5025590",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-12-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Atlanta-GA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024348-1",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Atlanta, GA",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Atlanta-GA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024348-1",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-11-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Louisa-VA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024347-1",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Louisa, VA",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Louisa-VA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024347-1",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-11-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Myrtle-Beach-SC/Summer-Associate--Summer-2027-_R5025417",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Myrtle Beach, SC",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Myrtle-Beach-SC/Summer-Associate--Summer-2027-_R5025417",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-11-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Charleston-SC/Summer-Associate---Water-Wastewater--Summer-2027-_R5025813",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Charleston, SC",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Charleston-SC/Summer-Associate---Water-Wastewater--Summer-2027-_R5025813",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-11-24",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 5
-  },
   "Hensel Phelps": {
    "rows": [
     [
@@ -19776,6 +18415,119 @@
   "Tutor Perini": {
    "rows": [],
    "n": 0
+  },
+  "Olsson": {
+   "rows": [
+    [
+     "5408688008",
+     "Civil Engineering Internship - Data Centers Site Design",
+     "Omaha, NE",
+     "https://job-boards.greenhouse.io/olsson/jobs/5408688008",
+     "title_exclude_unless",
+     "site design",
+     {
+      "posted": "2026-09-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5408723008",
+     "Civil Engineering Internship - Data Centers Site Design",
+     "Des Moines, IA",
+     "https://job-boards.greenhouse.io/olsson/jobs/5408723008",
+     "title_exclude_unless",
+     "site design",
+     {
+      "posted": "2026-08-31",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5408678008",
+     "Civil Engineering Internship - Data Centers Site Design",
+     "Fort Worth, TX",
+     "https://job-boards.greenhouse.io/olsson/jobs/5408678008",
+     "title_exclude_unless",
+     "site design",
+     {
+      "posted": "2026-08-31",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5511437008",
+     "Civil Engineering Internship - Rail Traffic",
+     "Irvine, CA",
+     "https://job-boards.greenhouse.io/olsson/jobs/5511437008",
+     "title_exclude_unless",
+     "traffic",
+     {
+      "posted": "2026-12-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5464364008",
+     "Civil Engineering Internship- Site Design",
+     "Norfolk, NE",
+     "https://job-boards.greenhouse.io/olsson/jobs/5464364008",
+     "title_exclude_unless",
+     "site design",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5395994008",
+     "Electrical Engineering Internship - Data Center Facilities ",
+     "North Kansas City, MO",
+     "https://job-boards.greenhouse.io/olsson/jobs/5395994008",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-08-31",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5473405008",
+     "Student Internship - Construction Materials Testing",
+     "La Vista, NE; Omaha, NE",
+     "https://job-boards.greenhouse.io/olsson/jobs/5473405008",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-11-04",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5473398008",
+     "Student Internship - Construction Materials Testing",
+     "Lincoln, NE",
+     "https://job-boards.greenhouse.io/olsson/jobs/5473398008",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-11-04",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5504228008",
+     "Student Internship - Geotechnical",
+     "Fayetteville, AR",
+     "https://job-boards.greenhouse.io/olsson/jobs/5504228008",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-12-15",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 9
   },
   "Brown and Caldwell": {
    "rows": [
@@ -19842,11 +18594,23 @@
    ],
    "n": 5
   },
+  "Union Pacific": {
+   "rows": [],
+   "n": 0
+  },
   "CSX": {
    "rows": [],
    "n": 0
   },
+  "Norfolk Southern": {
+   "rows": [],
+   "n": 0
+  },
   "Cemex USA": {
+   "rows": [],
+   "n": 0
+  },
+  "Autodesk": {
    "rows": [],
    "n": 0
   },
@@ -20220,64 +18984,1122 @@
    ],
    "n": 29
   },
-  "Eversource": {
+  "Vertiv": {
    "rows": [
     [
-     "/job/Westwood-MA/XMLNAME-2027-Summer--Transmission-System-Planning-Interns_R-032377",
-     "2027 Summer: Transmission System Planning Interns",
-     "3 Locations (Westwood MA)",
-     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Summer--Transmission-System-Planning-Interns_R-032377",
+     "20293044",
+     "Electrical Engineering Intern (Spring/Winter 2027)",
+     "United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293044",
+     "title_exclude",
+     "spring",
+     {
+      "posted": "2026-12-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20278720",
+     "Technical Sales Engineering Intern - IT Channel (Summer 2027)",
+     "Columbus, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278720",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "2026-08-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20278957",
+     "Firmware Engineer Intern (Graduate Level) (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278957",
+     "title_exclude",
+     "firmware engineer",
+     {
+      "posted": "2026-08-26",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20278958",
+     "Product Management Intern - MBA (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278958",
+     "title_exclude",
+     "product management intern - mba",
+     {
+      "posted": "2026-08-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20278959",
+     "Product Management Intern - MBA (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278959",
+     "title_exclude",
+     "product management intern - mba",
+     {
+      "posted": "2026-08-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20279047",
+     "Product Management Intern - Product Marketing (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279047",
+     "title_exclude",
+     "marketing",
+     {
+      "posted": "2026-08-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20279030",
+     "Technical Sales Engineering Intern - IT Channel (Summer 2027)",
+     "Westerville, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279030",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "2026-08-31",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20279239",
+     "IT Systems Product Management Intern (Summer 2027)",
+     "Westerville, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279239",
      "title_exclude_unless",
-     "transmission system",
+     "it systems",
+     {
+      "posted": "2026-08-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20279203",
+     "Procurement Intern - Infrastructure Solutions (Summer 2027)",
+     "Greenville, SC, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279203",
+     "title_exclude",
+     "procurement",
+     {
+      "posted": "2026-10-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20279303",
+     "Engineering Intern - AC Power (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279303",
+     "title_exclude_unless",
+     "ac power",
+     {
+      "posted": "2026-08-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20279305",
+     "Software Engineering Test Intern (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279305",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-09-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20279952",
+     "DC Power Product Management MBA Intern (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279952",
+     "title_exclude",
+     "product management mba",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20281025",
+     "Electrical Engineering Intern \u2013 Product Architecture (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20281025",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-10-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20284817",
+     "Software Engineering Intern (Graduate) (Summer 2027)",
+     "Huntsville, AL, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284817",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-11",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 14
+  },
+  "Qualcomm": {
+   "rows": [
+    [
+     "446720737089",
+     "Embedded Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720737089",
+     "title_exclude_unless",
+     "embedded",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740637",
+     "Wireless Systems Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740637",
+     "title_exclude_unless",
+     "wireless",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740912",
+     "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740912",
+     "title_exclude_unless",
+     "rf",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740636",
+     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740636",
+     "title_exclude_unless",
+     "cyber",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740640",
+     "Multimedia Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740640",
+     "title_exclude",
+     "multimedia",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720741668",
+     "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720741668",
+     "title_exclude",
+     "cloud",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740529",
+     "Software Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740529",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740649",
+     "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | Tempe, Arizona, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740649",
+     "title_exclude",
+     "digital design",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740525",
+     "Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | New York City, New York, United States of America | Raleigh, North Carolina, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740525",
+     "title_exclude",
+     "machine learning",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740540",
+     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740540",
+     "title_exclude",
+     "citizenship required",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 10
+  },
+  "Trane": {
+   "rows": [
+    [
+     "/job/Atlanta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15276-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Atlanta, Georgia",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Atlanta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15276-1",
+     "title_exclude",
+     "sales",
      {
       "posted": "2026-12-09",
       "first_seen": ""
      }
     ],
     [
-     "/job/East-Springfield-MA/XMLNAME-2027-Summer--Distribution-Engineering-Intern--Springfield--MA-Hybrid-Schedule-_R-032401",
-     "2027 Summer: Distribution Engineering Intern (Springfield, MA-Hybrid Schedule)",
-     "East Springfield, MA",
-     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/East-Springfield-MA/XMLNAME-2027-Summer--Distribution-Engineering-Intern--Springfield--MA-Hybrid-Schedule-_R-032401",
+     "/job/Mobile-Alabama/Controls-Technician-Intern_JR-19850-1",
+     "Controls Technician Intern",
+     "Mobile, Alabama",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Mobile-Alabama/Controls-Technician-Intern_JR-19850-1",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-12-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Pensacola-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15305-1",
+     "2027 Technical Sales Intern - Services",
+     "Pensacola, Florida",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Pensacola-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15305-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "2026-12-08",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Willowbrook-Illinois/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15340-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Willowbrook, Illinois",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Willowbrook-Illinois/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15340-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "2026-12-08",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Carrollton-Texas/Controls-Technician-INTERN_JR-21168-2",
+     "Controls Technician INTERN",
+     "Carrollton, Texas",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Carrollton-Texas/Controls-Technician-INTERN_JR-21168-2",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-12-07",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Shreveport-Louisiana/Controls-Technician-INTERN_JR-21166-1",
+     "Controls Technician INTERN",
+     "Shreveport, Louisiana",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Shreveport-Louisiana/Controls-Technician-INTERN_JR-21166-1",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-12-07",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Oklahoma-City-Oklahoma/XMLNAME-2027-Construction-Project-Management-Intern_JR-15192-1",
+     "2027 Construction Project Management Intern",
+     "Oklahoma City, Oklahoma",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Oklahoma-City-Oklahoma/XMLNAME-2027-Construction-Project-Management-Intern_JR-15192-1",
      "title_exclude_unless",
-     "distribution engineering",
+     "construction",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Construction-Project-Management-Intern_JR-20968",
+     "2027 Construction Project Management Intern",
+     "Mechanicsburg, Pennsylvania",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Construction-Project-Management-Intern_JR-20968",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-12-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/La-Crosse-Wisconsin/Electronics-Technician-Intern_JR-18168",
+     "Electronics Technician Intern",
+     "La Crosse, Wisconsin",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/La-Crosse-Wisconsin/Electronics-Technician-Intern_JR-18168",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-12-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/North-Charleston-South-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15260-1",
+     "2027 Technical Sales Intern - Equipment",
+     "North Charleston, South Carolina",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/North-Charleston-South-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15260-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "2026-11-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/San-Diego-California/XMLNAME-2027-Technical-Sales-Intern---Services_JR-20531",
+     "2027 Technical Sales Intern - Services",
+     "San Diego, California",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/San-Diego-California/XMLNAME-2027-Technical-Sales-Intern---Services_JR-20531",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "2026-11-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Minneapolis-Minnesota/Electrical-Engineering-Intern_JR-20044",
+     "Electrical Engineering Intern",
+     "Minneapolis, Minnesota",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Minneapolis-Minnesota/Electrical-Engineering-Intern_JR-20044",
+     "title_exclude_unless",
+     "electrical",
      {
       "posted": "",
       "first_seen": ""
      }
     ],
     [
-     "/job/Waltham-MA/XMLNAME-2027-Summer--Distribution-Engineering-Intern--Waltham--MA-Hybrid-Schedule-_R-032412",
-     "2027 Summer: Distribution Engineering Intern (Waltham, MA-Hybrid Schedule)",
-     "Waltham, MA",
-     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Waltham-MA/XMLNAME-2027-Summer--Distribution-Engineering-Intern--Waltham--MA-Hybrid-Schedule-_R-032412",
-     "title_exclude_unless",
-     "distribution engineering",
+     "/job/Pine-Brook-New-Jersey/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15104-1",
+     "2027 Technical Sales Intern - Services",
+     "Pine Brook, New Jersey",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Pine-Brook-New-Jersey/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15104-1",
+     "title_exclude",
+     "sales",
      {
       "posted": "",
       "first_seen": ""
      }
     ],
     [
-     "/job/Manchester-NH/XMLNAME-2027-Telecommunications-Engineering-Intern_R-031906",
-     "2027 Telecommunications Engineering Intern",
-     "Manchester, NH",
-     "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Telecommunications-Engineering-Intern_R-031906",
+     "/job/Grand-Rapids-Michigan/Controls-Technician-Intern_JR-20263-1",
+     "Controls Technician Intern",
+     "Grand Rapids, Michigan",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Grand-Rapids-Michigan/Controls-Technician-Intern_JR-20263-1",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Atlanta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15278-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Atlanta, Georgia",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Atlanta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15278-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/West-Columbia-SC--111-Lott-Ct/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15261-1",
+     "2027 Technical Sales Intern - Controls",
+     "West Columbia SC  111 Lott Ct",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/West-Columbia-SC--111-Lott-Ct/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15261-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Towson-Maryland/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-18406",
+     "2027 Technical Sales Intern - Equipment",
+     "Towson, Maryland",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Towson-Maryland/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-18406",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Ashland-Virginia/XMLNAME-2027-Construction-Project-Management-Intern-1_JR-17836",
+     "2027 Construction Project Management Intern-1",
+     "Ashland, Virginia",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Ashland-Virginia/XMLNAME-2027-Construction-Project-Management-Intern-1_JR-17836",
      "title_exclude_unless",
-     "telecommunications",
+     "construction",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Charlotte-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15279-1",
+     "2027 Technical Sales Intern - Services",
+     "Charlotte, North Carolina",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Charlotte-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15279-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15271-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Birmingham, Alabama",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15271-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/East-Syracuse-NY--6211-Molloy/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15115-1",
+     "2027 Technical Sales Intern - Equipment",
+     "East Syracuse NY  6211 Molloy",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/East-Syracuse-NY--6211-Molloy/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15115-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Willowbrook-Illinois/XMLNAME-2027-Construction-Project-Management-Intern_JR-17505-1",
+     "2027 Construction Project Management Intern",
+     "Willowbrook, Illinois",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Willowbrook-Illinois/XMLNAME-2027-Construction-Project-Management-Intern_JR-17505-1",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/King-Of-Prussia-Pennsylvania/Intern-Controls-Technician--King-of-Prussia--PA_JR-16956-1",
+     "Intern-Controls Technician -King of Prussia, PA",
+     "King Of Prussia, Pennsylvania",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/King-Of-Prussia-Pennsylvania/Intern-Controls-Technician--King-of-Prussia--PA_JR-16956-1",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Wichita-Kansas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-16429-1",
+     "2027 Technical Sales Intern - Services",
+     "Wichita, Kansas",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Wichita-Kansas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-16429-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Knoxville-Tennessee/XMLNAME-2027-Construction-Project-Management-Intern_JR-9972-1",
+     "2027 Construction Project Management Intern",
+     "Knoxville, Tennessee",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Knoxville-Tennessee/XMLNAME-2027-Construction-Project-Management-Intern_JR-9972-1",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Atlanta-Georgia/XMLNAME-2027-Construction-Project-Management-Intern_JR-9969-1",
+     "2027 Construction Project Management Intern",
+     "Atlanta, Georgia",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Atlanta-Georgia/XMLNAME-2027-Construction-Project-Management-Intern_JR-9969-1",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Carrollton-Texas/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-13317",
+     "2027 Technical Sales Intern - Equipment",
+     "Carrollton, Texas",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Carrollton-Texas/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-13317",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Denver-Colorado/XMLNAME-2027-Construction-Project-Management-Intern_JR-15213",
+     "2027 Construction Project Management Intern",
+     "Denver, Colorado",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Denver-Colorado/XMLNAME-2027-Construction-Project-Management-Intern_JR-15213",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Grand-Junction-Colorado/XMLNAME-2027-Construction-Project-Management-Intern_JR-15219-1",
+     "2027 Construction Project Management Intern",
+     "Grand Junction, Colorado",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Grand-Junction-Colorado/XMLNAME-2027-Construction-Project-Management-Intern_JR-15219-1",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Atlanta-Georgia/XMLNAME-2027-Construction-Project-Management-Intern_JR-15286-1",
+     "2027 Construction Project Management Intern",
+     "Atlanta, Georgia",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Atlanta-Georgia/XMLNAME-2027-Construction-Project-Management-Intern_JR-15286-1",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Nashville-Tennessee/XMLNAME-2027-Construction-Project-Management-Intern_JR-15287-1",
+     "2027 Construction Project Management Intern",
+     "Nashville, Tennessee",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Nashville-Tennessee/XMLNAME-2027-Construction-Project-Management-Intern_JR-15287-1",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Nashville-Tennessee/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15280-1",
+     "2027 Technical Sales Intern - Controls",
+     "Nashville, Tennessee",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Nashville-Tennessee/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15280-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Willowbrook-Illinois/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15335-1",
+     "2027 Technical Sales Intern - Controls",
+     "Willowbrook, Illinois",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Willowbrook-Illinois/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15335-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Fenton-Missouri/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15181-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Fenton, Missouri",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Fenton-Missouri/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15181-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Bellevue-Washington/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15212-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Bellevue, Washington",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Bellevue-Washington/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15212-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Albuquerque-New-Mexico/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15236-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Albuquerque, New Mexico",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Albuquerque-New-Mexico/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15236-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Charlotte-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15264-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Charlotte, North Carolina",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Charlotte-North-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15264-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Nashville-Tennessee/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15265-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Nashville, Tennessee",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Nashville-Tennessee/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15265-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Greenville-South-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15270-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Greenville, South Carolina",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Greenville-South-Carolina/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15270-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15272-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Birmingham, Alabama",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Birmingham-Alabama/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15272-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Metairie-Louisiana/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15314-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Metairie, Louisiana",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Metairie-Louisiana/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15314-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Sioux-Falls-South-Dakota/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15333-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Sioux Falls, South Dakota",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Sioux-Falls-South-Dakota/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15333-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Broken-Arrow-Oklahoma/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15177-1",
+     "2027 Technical Sales Intern - Services",
+     "Broken Arrow, Oklahoma",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Broken-Arrow-Oklahoma/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15177-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Portland-Oregon/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15206-1",
+     "2027 Technical Sales Intern - Services",
+     "Portland, Oregon",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Portland-Oregon/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15206-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Bellevue-Washington/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15209-2",
+     "2027 Technical Sales Intern - Services",
+     "Bellevue, Washington",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Bellevue-Washington/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15209-2",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Fort-Worth-Texas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15309-2",
+     "2027 Technical Sales Intern - Services",
+     "Fort Worth, Texas",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Fort-Worth-Texas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15309-2",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Carrollton-Texas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15311-1",
+     "2027 Technical Sales Intern - Services",
+     "Carrollton, Texas",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Carrollton-Texas/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15311-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Miramar-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15051-1",
+     "2027 Construction Project Management Intern",
+     "Miramar, Florida",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Miramar-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15051-1",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Maitland-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15052-1",
+     "2027 Construction Project Management Intern",
+     "Maitland, Florida",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Maitland-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15052-1",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Jacksonville-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15053-1",
+     "2027 Construction Project Management Intern",
+     "Jacksonville, Florida",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Jacksonville-Florida/XMLNAME-2027-Construction-Project-Management-Intern_JR-15053-1",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Livonia-Michigan/XMLNAME-2027-Construction-Project-Management-Intern_JR-15069-1",
+     "2027 Construction Project Management Intern",
+     "Livonia, Michigan",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Livonia-Michigan/XMLNAME-2027-Construction-Project-Management-Intern_JR-15069-1",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Cincinnati-Ohio/XMLNAME-2027-Construction-Project-Management-Intern_JR-15086-1",
+     "2027 Construction Project Management Intern",
+     "Cincinnati, Ohio",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Cincinnati-Ohio/XMLNAME-2027-Construction-Project-Management-Intern_JR-15086-1",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Miramar-Florida/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15047-1",
+     "2027 Technical Sales Intern - Controls",
+     "Miramar, Florida",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Miramar-Florida/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15047-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15154-1",
+     "2027 Technical Sales Intern - Controls",
+     "Mechanicsburg, Pennsylvania",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Controls_JR-15154-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Miramar-Florida/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15043-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Miramar, Florida",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Miramar-Florida/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15043-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Grand-Rapids-Michigan/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15074-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Grand Rapids, Michigan",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Grand-Rapids-Michigan/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15074-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Ashland-Virginia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15136-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Ashland, Virginia",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Ashland-Virginia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15136-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15151-1",
+     "2027 Technical Sales Intern - Equipment",
+     "King Of Prussia, Pennsylvania",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15151-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Chesapeake-Virginia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15152",
+     "2027 Technical Sales Intern - Equipment",
+     "Chesapeake, Virginia",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Chesapeake-Virginia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15152",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15155-1",
+     "2027 Technical Sales Intern - Equipment",
+     "Mechanicsburg, Pennsylvania",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Mechanicsburg-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15155-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Jacksonville-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15046-1",
+     "2027 Technical Sales Intern - Services",
+     "Jacksonville, Florida",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Jacksonville-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15046-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/West-Palm-Beach-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15050",
+     "2027 Technical Sales Intern - Services",
+     "West Palm Beach, Florida",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/West-Palm-Beach-Florida/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15050",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Cincinnati-Ohio/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15055-1",
+     "2027 Technical Sales Intern - Services",
+     "Cincinnati, Ohio",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Cincinnati-Ohio/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15055-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Ashland-Virginia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15135-1",
+     "2027 Technical Sales Intern - Services",
+     "Ashland, Virginia",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Ashland-Virginia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15135-1",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15157",
+     "2027 Technical Sales Intern - Services",
+     "King Of Prussia, Pennsylvania",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/King-Of-Prussia-Pennsylvania/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15157",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Chesapeake-Virginia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15158-1",
+     "2027 Technical Sales Intern - Services",
+     "Chesapeake, Virginia",
+     "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Chesapeake-Virginia/XMLNAME-2027-Technical-Sales-Intern---Services_JR-15158-1",
+     "title_exclude",
+     "sales",
      {
       "posted": "",
       "first_seen": ""
      }
     ]
    ],
-   "n": 4
+   "n": 66
   },
   "Expand Energy": {
    "rows": [],
    "n": 0
   },
+  "Venture Global": {
+   "rows": [],
+   "n": 0
+  },
   "Nexamp": {
+   "rows": [],
+   "n": 0
+  },
+  "Salt River Project": {
+   "rows": [],
+   "n": 0
+  },
+  "J.S. Held": {
+   "rows": [],
+   "n": 0
+  },
+  "Walt Disney Company": {
    "rows": [],
    "n": 0
   },
@@ -20440,7 +20262,7 @@
    "rows": [],
    "n": 0
   },
-  "Kaiser Aluminum": {
+  "Stratolaunch": {
    "rows": [],
    "n": 0
   },
@@ -20449,6 +20271,14 @@
    "n": 0
   },
   "Lunar Outpost": {
+   "rows": [],
+   "n": 0
+  },
+  "Wing": {
+   "rows": [],
+   "n": 0
+  },
+  "Plexus": {
    "rows": [],
    "n": 0
   },
@@ -20497,10 +20327,6 @@
    "rows": [],
    "n": 0
   },
-  "Torch Technologies": {
-   "rows": [],
-   "n": 0
-  },
   "Enovix": {
    "rows": [],
    "n": 0
@@ -20542,6 +20368,10 @@
    "rows": [],
    "n": 0
   },
+  "AAON": {
+   "rows": [],
+   "n": 0
+  },
   "Wabtec": {
    "rows": [
     [
@@ -20570,6 +20400,131 @@
     ]
    ],
    "n": 2
+  },
+  "Simpson Gumpertz & Heger": {
+   "rows": [
+    [
+     "8879385002",
+     "Technical Co-op, Advanced Structural Analysis Spring 2027",
+     "Waltham, Massachusetts, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8879385002?gh_jid=8879385002",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-10-08",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8757524002",
+     "Technical Co-Op, Civil Engineering Winter/Spring 2027",
+     "Waltham, Massachusetts, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8757524002?gh_jid=8757524002",
+     "title_exclude",
+     "winter",
+     {
+      "posted": "2026-08-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8803206002",
+     "Technical Intern, Civil Engineering Summer 2027",
+     "Waltham, Massachusetts, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8803206002?gh_jid=8803206002",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8803590002",
+     "Technical Intern, Geotechnical Summer 2027",
+     "Waltham, Massachusetts, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8803590002?gh_jid=8803590002",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-09-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8816500002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Houston, Texas, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8816500002?gh_jid=8816500002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-09-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8827599002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Denver, Colorado, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8827599002?gh_jid=8827599002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-09-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8827635002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Los Angeles, California, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8827635002?gh_jid=8827635002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-09-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8757448002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Waltham, Massachusetts, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8757448002?gh_jid=8757448002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-08-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8924066002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Oakland, California, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8924066002?gh_jid=8924066002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8827748002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Chicago, Illinois, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8827748002?gh_jid=8827748002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-09-21",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 10
   },
   "Stanley Consultants": {
    "rows": [
@@ -20853,6 +20808,10 @@
    "rows": [],
    "n": 0
   },
+  "AtriCure": {
+   "rows": [],
+   "n": 0
+  },
   "ASM": {
    "rows": [
     [
@@ -20898,7 +20857,7 @@
    "rows": [],
    "n": 0
   },
-  "Sulzer": {
+  "QuidelOrtho": {
    "rows": [],
    "n": 0
   },
@@ -21056,18 +21015,6 @@
      }
     ],
     [
-     "4415045009",
-     "Electrical Engineering Intern - Summer 2027",
-     "St. Louis, MO",
-     "https://www.f-w.com/job-search/?gh_jid=4415045009",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
      "4415038009",
      "Electrical Engineering Intern - Summer 2027",
      "Colorado Springs, CO",
@@ -21080,12 +21027,12 @@
      }
     ],
     [
-     "4418554009",
-     " Transportation Engineering Intern - Summer 2027",
-     "Peoria, IL",
-     "https://www.f-w.com/job-search/?gh_jid=4418554009",
+     "4415045009",
+     "Electrical Engineering Intern - Summer 2027",
+     "St. Louis, MO",
+     "https://www.f-w.com/job-search/?gh_jid=4415045009",
      "title_exclude_unless",
-     "transportation",
+     "electrical",
      {
       "posted": "2026-09-24",
       "first_seen": ""
@@ -21096,6 +21043,18 @@
      " Transportation Engineering Intern - Summer 2027",
      "Nashville, TN",
      "https://www.f-w.com/job-search/?gh_jid=4418564009",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4418554009",
+     " Transportation Engineering Intern - Summer 2027",
+     "Peoria, IL",
+     "https://www.f-w.com/job-search/?gh_jid=4418554009",
      "title_exclude_unless",
      "transportation",
      {
@@ -21219,6 +21178,47 @@
    ],
    "n": 8
   },
+  "Xcimer Energy": {
+   "rows": [
+    [
+     "fee9965c-8040-4614-8fd1-10bddfe3b911",
+     "Summer 2027 Internship - Computational and Software Engineering",
+     "Denver, CO",
+     "https://jobs.lever.co/xcimer/fee9965c-8040-4614-8fd1-10bddfe3b911",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-09-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "87bceb04-faeb-4365-9fed-d8f5cd3fb8ac",
+     "Summer 2027 Internship - Electrical Engineering",
+     "Denver, CO",
+     "https://jobs.lever.co/xcimer/87bceb04-faeb-4365-9fed-d8f5cd3fb8ac",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "89ffbeda-ebea-4539-9676-c6441751b95a",
+     "Summer 2027 Internship - Optical Engineering",
+     "Denver, CO",
+     "https://jobs.lever.co/xcimer/89ffbeda-ebea-4539-9676-c6441751b95a",
+     "title_exclude_unless",
+     "optical",
+     {
+      "posted": "2026-09-11",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
   "Atoms": {
    "rows": [
     [
@@ -21263,10 +21263,10 @@
      }
     ],
     [
-     "5441880008",
+     "5441771008",
      "Electrical Engineering Intern | Summer 2027 ",
-     "Cleveland, Ohio, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441880008",
+     "Orlando, Florida, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441771008",
      "title_exclude_unless",
      "electrical",
      {
@@ -21275,10 +21275,10 @@
      }
     ],
     [
-     "5441194008",
+     "5441880008",
      "Electrical Engineering Intern | Summer 2027 ",
-     "Minneapolis, Minnesota, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
+     "Cleveland, Ohio, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441880008",
      "title_exclude_unless",
      "electrical",
      {
@@ -21299,12 +21299,24 @@
      }
     ],
     [
-     "5441771008",
+     "5441194008",
      "Electrical Engineering Intern | Summer 2027 ",
-     "Orlando, Florida, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441771008",
+     "Minneapolis, Minnesota, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
      "title_exclude_unless",
      "electrical",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5441805008",
+     "Structural Engineering Intern | Summer 2027 ",
+     "Dallas, Texas, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008",
+     "title_exclude_unless",
+     "structural",
      {
       "posted": "2026-10-01",
       "first_seen": ""
@@ -21327,18 +21339,6 @@
      "Structural Engineering Intern | Summer 2027 ",
      "Minneapolis, Minnesota, United States",
      "https://job-boards.greenhouse.io/dlrgroup/jobs/5441213008",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5441805008",
-     "Structural Engineering Intern | Summer 2027 ",
-     "Dallas, Texas, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008",
      "title_exclude_unless",
      "structural",
      {
