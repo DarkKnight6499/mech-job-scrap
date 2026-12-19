@@ -264,10 +264,10 @@
   "changed": "2026-12-16"
  },
  "Path Robotics": {
-  "n": 77,
-  "sig": "3d5a3b659725",
+  "n": 78,
+  "sig": "b87379a31b02",
   "checked": "2026-12-19",
-  "changed": "2026-12-18"
+  "changed": "2026-12-19"
  },
  "Energy Recovery": {
   "n": 4,
@@ -432,10 +432,10 @@
   "changed": "2026-12-14"
  },
  "RTX": {
-  "n": 369,
-  "sig": "1a8a180a9da8",
-  "checked": "2026-12-18",
-  "changed": "2026-12-18"
+  "n": 435,
+  "sig": "919982acdac1",
+  "checked": "2026-12-19",
+  "changed": "2026-12-19"
  },
  "Northrop Grumman": {
   "n": 407,
@@ -798,8 +798,8 @@
   "changed": "2026-12-18"
  },
  "Zebra": {
-  "n": 265,
-  "sig": "eb7ff317c51c",
+  "n": 256,
+  "sig": "152604bc5da1",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
@@ -840,14 +840,14 @@
   "changed": "2026-12-16"
  },
  "Edwards Lifesciences": {
-  "n": 280,
-  "sig": "a92978c4056f",
-  "checked": "2026-12-17",
-  "changed": "2026-12-17"
+  "n": 183,
+  "sig": "d168b5128f0c",
+  "checked": "2026-12-19",
+  "changed": "2026-12-19"
  },
  "Intuitive Surgical": {
-  "n": 830,
-  "sig": "404ce08af4e3",
+  "n": 832,
+  "sig": "6f697ca7aa61",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
@@ -918,10 +918,10 @@
   "changed": "2026-11-30"
  },
  "Argonne": {
-  "n": 91,
-  "sig": "542133ada51e",
-  "checked": "2026-11-30",
-  "changed": "2026-11-30"
+  "n": 92,
+  "sig": "5c804a81bdc6",
+  "checked": "2026-12-19",
+  "changed": "2026-12-19"
  },
  "Aerospace Corporation": {
   "n": 296,
@@ -1020,8 +1020,8 @@
   "changed": "2026-12-16"
  },
  "Anduril": {
-  "n": 2643,
-  "sig": "a88e5f91f80b",
+  "n": 2644,
+  "sig": "439be07449f5",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
@@ -1159,7 +1159,7 @@
  },
  "Leonardo DRS": {
   "n": 42,
-  "sig": "66a9949c9638",
+  "sig": "c4eee599f235",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
@@ -1177,7 +1177,7 @@
  },
  "Ford": {
   "n": 835,
-  "sig": "d87cce8e57cc",
+  "sig": "903cd9998db8",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
@@ -1213,7 +1213,7 @@
  },
  "Tenneco": {
   "n": 25,
-  "sig": "6ca90751430d",
+  "sig": "22addb052f42",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
@@ -1350,8 +1350,8 @@
   "changed": "2026-12-13"
  },
  "Fluor": {
-  "n": 808,
-  "sig": "9fd8c063f0ba",
+  "n": 809,
+  "sig": "acc7b4d8c3d6",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
@@ -1369,7 +1369,7 @@
  },
  "Terracon": {
   "n": 1207,
-  "sig": "9d607fdbbd44",
+  "sig": "89c58ab88e14",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
@@ -1596,10 +1596,10 @@
   "changed": "2026-12-19"
  },
  "HP Inc": {
-  "n": 892,
-  "sig": "6c686c485ec2",
-  "checked": "2026-11-30",
-  "changed": "2026-11-30"
+  "n": 103,
+  "sig": "54e98eebdc8c",
+  "checked": "2026-12-19",
+  "changed": "2026-12-19"
  },
  "Garmin": {
   "n": 410,
@@ -1615,7 +1615,7 @@
  },
  "Under Armour": {
   "n": 55,
-  "sig": "b8e70831ec79",
+  "sig": "a9fa65595249",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
@@ -1764,10 +1764,10 @@
   "changed": "2026-12-17"
  },
  "Badger Meter": {
-  "n": 70,
-  "sig": "1092577c9b44",
-  "checked": "2026-11-30",
-  "changed": "2026-11-30"
+  "n": 50,
+  "sig": "d8c57c42b0ba",
+  "checked": "2026-12-19",
+  "changed": "2026-12-19"
  },
  "Lindsay": {
   "n": 8,
@@ -1956,16 +1956,16 @@
   "changed": "2026-11-30"
  },
  "Medline Industries": {
-  "n": 286,
-  "sig": "5297c3c8998a",
+  "n": 271,
+  "sig": "f9a60e733c5a",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
  "Henry Schein": {
-  "n": 258,
-  "sig": "a5abdf12bd92",
-  "checked": "2026-11-30",
-  "changed": "2026-11-30"
+  "n": 96,
+  "sig": "51edeedf0ea2",
+  "checked": "2026-12-19",
+  "changed": "2026-12-19"
  },
  "Fresenius Medical Care North America": {
   "n": 236,
@@ -2076,10 +2076,10 @@
   "changed": "2026-12-17"
  },
  "iRhythm": {
-  "n": 36,
-  "sig": "19eeb1adde61",
-  "checked": "2026-12-13",
-  "changed": "2026-12-13"
+  "n": 41,
+  "sig": "501d7342cb50",
+  "checked": "2026-12-19",
+  "changed": "2026-12-19"
  },
  "Nevro": {
   "n": 11,
@@ -2118,10 +2118,10 @@
   "changed": "2026-11-30"
  },
  "Fujifilm Diosynth": {
-  "n": 33,
-  "sig": "0ea4e0822cb9",
-  "checked": "2026-11-30",
-  "changed": "2026-11-30"
+  "n": 27,
+  "sig": "ffedf15186c0",
+  "checked": "2026-12-19",
+  "changed": "2026-12-19"
  },
  "Stantec": {
   "n": 1607,
@@ -2203,9 +2203,9 @@
  },
  "Tutor Perini": {
   "n": 231,
-  "sig": "b5f498aac8c9",
+  "sig": "d7c3e2327363",
   "checked": "2026-12-19",
-  "changed": "2026-12-18"
+  "changed": "2026-12-19"
  },
  "Dewberry": {
   "n": 400,
@@ -2286,8 +2286,8 @@
   "changed": "2026-12-19"
  },
  "AECOM": {
-  "n": 5984,
-  "sig": "661f4d6bb226",
+  "n": 5979,
+  "sig": "3417cb6e024b",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
@@ -2310,8 +2310,8 @@
   "changed": "2026-12-17"
  },
  "Qualcomm": {
-  "n": 2149,
-  "sig": "78a747b9192b",
+  "n": 2194,
+  "sig": "8cff1c9126b8",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
@@ -2340,10 +2340,10 @@
   "changed": "2026-12-19"
  },
  "Clarios": {
-  "n": 270,
-  "sig": "ae331b74d2f1",
-  "checked": "2026-11-30",
-  "changed": "2026-11-30"
+  "n": 93,
+  "sig": "62dbc21b6341",
+  "checked": "2026-12-19",
+  "changed": "2026-12-19"
  },
  "Thermo Fisher Scientific": {
   "n": 185,
@@ -2352,8 +2352,8 @@
   "changed": "2026-12-19"
  },
  "Trane": {
-  "n": 1225,
-  "sig": "a12253493275",
+  "n": 1227,
+  "sig": "7b19345d3094",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
@@ -2736,8 +2736,8 @@
   "changed": "2026-12-19"
  },
  "Wabtec": {
-  "n": 675,
-  "sig": "595ec02497d6",
+  "n": 673,
+  "sig": "1f8745fa9d19",
   "checked": "2026-12-19",
   "changed": "2026-12-19"
  },
@@ -2820,10 +2820,10 @@
   "changed": "2026-12-19"
  },
  "Accuray": {
-  "n": 31,
-  "sig": "d236c8682d94",
-  "checked": "2026-11-30",
-  "changed": "2026-11-30"
+  "n": 32,
+  "sig": "8be11487ef51",
+  "checked": "2026-12-19",
+  "changed": "2026-12-19"
  },
  "Walter P Moore": {
   "n": 251,
@@ -2886,10 +2886,10 @@
   "changed": "2026-12-17"
  },
  "Sartorius": {
-  "n": 232,
-  "sig": "6a5e3e9425d7",
-  "checked": "2026-11-30",
-  "changed": "2026-11-30"
+  "n": 170,
+  "sig": "d159e511576d",
+  "checked": "2026-12-19",
+  "changed": "2026-12-19"
  },
  "Lexington Medical": {
   "n": 18,

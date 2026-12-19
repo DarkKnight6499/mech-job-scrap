@@ -7955,10 +7955,6 @@
    ],
    "n": 2
   },
-  "Accuray": {
-   "rows": [],
-   "n": 0
-  },
   "Haemonetics": {
    "rows": [],
    "n": 0
@@ -11933,23 +11929,6 @@
    "rows": [],
    "n": 0
   },
-  "Zebra": {
-   "rows": [
-    [
-     "/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103628",
-     "2027 Summer Internship (US) - Electrical Engineer",
-     "Holtsville, New York",
-     "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103628",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-17",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
   "Nevro": {
    "rows": [],
    "n": 0
@@ -12146,17 +12125,477 @@
    ],
    "n": 4
   },
-  "Kaiser Aluminum": {
-   "rows": [],
-   "n": 0
-  },
-  "Torch Technologies": {
-   "rows": [],
-   "n": 0
-  },
   "Sulzer": {
    "rows": [],
    "n": 0
+  },
+  "Zoox": {
+   "rows": [
+    [
+     "0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
+     "AI Engineering Intern, Operational Safety [Summer 2027]",
+     "Foster City, CA",
+     "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-07",
+      "first_seen": ""
+     }
+    ],
+    [
+     "54be0f19-9a45-466d-89bc-bc72dd3f9d68",
+     "Contract Student Worker  \u2013 Firmware Engineer (FW Core System Services)",
+     "Foster City, CA",
+     "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68",
+     "title_exclude",
+     "contract student worker",
+     {
+      "posted": "2026-11-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "116fa648-0397-47b5-a7ab-08d7f96594b3",
+     "Contract Student Worker - Software Engineer (20/hrs week)",
+     "Foster City, CA",
+     "https://jobs.lever.co/zoox/116fa648-0397-47b5-a7ab-08d7f96594b3",
+     "title_exclude",
+     "contract student worker",
+     {
+      "posted": "2026-11-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "839d987e-2236-4efe-8753-ee208b8d4e29",
+     "Contract Student Worker - Software Engineer (40hrs/wk)",
+     "Foster City, CA",
+     "https://jobs.lever.co/zoox/839d987e-2236-4efe-8753-ee208b8d4e29",
+     "title_exclude",
+     "contract student worker",
+     {
+      "posted": "2026-11-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "895ed1fe-9547-40d1-aec5-ffed2a2f82e3",
+     "Contract Student Worker- Software Engineer Mobile Developer Experience",
+     "Foster City, CA",
+     "https://jobs.lever.co/zoox/895ed1fe-9547-40d1-aec5-ffed2a2f82e3",
+     "title_exclude",
+     "contract student worker",
+     {
+      "posted": "2026-11-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "0accbf9e-9b09-4733-b495-fb6dce13ba62",
+     "Hardware Engineer Intern, Vehicle Development [Summer 2027]",
+     "Foster City, CA",
+     "https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62",
+     "title_exclude_unless",
+     "hardware",
+     {
+      "posted": "2026-11-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "0c32245b-f51d-40d2-8e57-a0be1b744c5b",
+     "Hardware Engineer Intern, Vehicle Systems [Summer 2027]",
+     "Foster City, CA",
+     "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
+     "title_exclude_unless",
+     "hardware",
+     {
+      "posted": "2026-11-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "7b20b929-d9a4-4995-a472-16cd4925a877",
+     "PhD Software Engineer Intern, Autonomy Software [Summer 2027]",
+     "Foster City, CA",
+     "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-10-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "88f6cb68-1534-44af-80db-10e43c203520",
+     "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
+     "Foster City, CA",
+     "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-10-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8b32157b-ab44-4078-85ea-1d8d7b747a20",
+     "Software Engineer Intern, Software Systems [Summer 2027]",
+     "Foster City, CA",
+     "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-10-30",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 10
+  },
+  "Momentus": {
+   "rows": [],
+   "n": 0
+  },
+  "Vulcan Elements": {
+   "rows": [],
+   "n": 0
+  },
+  "Solid Power": {
+   "rows": [],
+   "n": 0
+  },
+  "Rondo Energy": {
+   "rows": [],
+   "n": 0
+  },
+  "Donaldson": {
+   "rows": [],
+   "n": 0
+  },
+  "Graco": {
+   "rows": [
+    [
+     "/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
+     "Environment, Health and Safety (EHS) Data Analytics Intern",
+     "Dayton, Minnesota, USA (French Lake)",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
+     "title_exclude",
+     "analytics intern",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
+     "Engineering Technician Intern",
+     "Dayton, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-12-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
+     "Electrical Engineering Intern",
+     "Dexter, Michigan, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
+     "Manufacturing Engineering Co-op (January - August 2027)",
+     "Dayton, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
+     "title_exclude",
+     "january",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
+     "Manufacturing Engineering Co-op (January - August 2027)",
+     "Rogers, Minnesota, USA (David Koch Center)",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
+     "title_exclude",
+     "january",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
+     "Manufacturing Engineering Co-Op (January - August 2027)",
+     "Anoka, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
+     "title_exclude",
+     "january",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 6
+  },
+  "Fluence": {
+   "rows": [],
+   "n": 0
+  },
+  "HawkEye 360": {
+   "rows": [],
+   "n": 0
+  },
+  "Zipline": {
+   "rows": [
+    [
+     "8020865003",
+     "Firmware Engineer Intern (Summer 2027) ",
+     "South San Francisco, California, USA",
+     "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003",
+     "title_exclude",
+     "firmware engineer",
+     {
+      "posted": "2026-10-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "7999929003",
+     "Flight Test Engineer Intern (Spring 2027)",
+     "South San Francisco, California, USA",
+     "https://www.zipline.com/open-roles/7999929003?gh_jid=7999929003",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-09-21",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 2
+  },
+  "AGCO": {
+   "rows": [],
+   "n": 0
+  },
+  "Boston Scientific": {
+   "rows": [
+    [
+     "1433424600",
+     "Software Test Engineer Intern",
+     "Waltham, MA, US, 02138",
+     "https://jobs.bostonscientific.com/job/Waltham-Software-Test-Engineer-Intern-MA-02138/1433424600/",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1451609900",
+     "R&D Research Data Science Intern",
+     "St. Paul, MN, US",
+     "https://jobs.bostonscientific.com/job/St_-Paul-R&D-Research-Data-Science-Intern-MN-55101/1451609900/",
+     "title_exclude_unless",
+     "data science",
+     {
+      "posted": "2026-12-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1431682200",
+     "Packaging Engineering Co-op - Fall 2027",
+     "St. Paul, MN, US",
+     "https://jobs.bostonscientific.com/job/St_-Paul-Packaging-Engineering-Co-op-Fall-2027-MN-55101/1431682200/",
+     "title_exclude",
+     "fall 2027",
+     {
+      "posted": "2026-12-17",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
+  "Lubrizol": {
+   "rows": [
+    [
+     "1431424500",
+     "Mechanical Test Engineering Co-Op Fall 2027",
+     "Wickliffe, OH, US, 44092-2298",
+     "https://jobs.lubrizol.com/job/Wickliffe-Mechanical-Test-Engineering-Co-Op-Fall-2027-OH-44092-2298/1431424500/",
+     "title_exclude",
+     "fall 2027",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
+  "SK hynix America": {
+   "rows": [],
+   "n": 0
+  },
+  "Duke Energy": {
+   "rows": [],
+   "n": 0
+  },
+  "Con Edison": {
+   "rows": [],
+   "n": 0
+  },
+  "Fortune Brands": {
+   "rows": [],
+   "n": 0
+  },
+  "Hensel Phelps": {
+   "rows": [
+    [
+     "1430284000",
+     "Estimating Intern",
+     "US",
+     "https://careers.henselphelps.com/job/Estimating-Intern/1430284000/",
+     "title_exclude_unless",
+     "estimating",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
+  "Holder Construction": {
+   "rows": [],
+   "n": 0
+  },
+  "Autodesk": {
+   "rows": [],
+   "n": 0
+  },
+  "Nexamp": {
+   "rows": [],
+   "n": 0
+  },
+  "Walt Disney Company": {
+   "rows": [],
+   "n": 0
+  },
+  "ENSCO": {
+   "rows": [],
+   "n": 0
+  },
+  "Lunar Outpost": {
+   "rows": [],
+   "n": 0
+  },
+  "Merit Medical": {
+   "rows": [],
+   "n": 0
+  },
+  "QuidelOrtho": {
+   "rows": [],
+   "n": 0
+  },
+  "Rendezvous Robotics": {
+   "rows": [
+    [
+     "4332465009",
+     "GNC Intern (Spring 2027)",
+     "Golden, CO",
+     "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4332465009",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-07-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4329123009",
+     "Mechanical Engineering Intern (Spring 2027)",
+     "Golden, CO",
+     "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4329123009",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-07-22",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 2
+  },
+  "\ufeffGeneral Matter": {
+   "rows": [
+    [
+     "5377122008",
+     "Summer 2027 Internship - Civil Engineering",
+     "Los Angeles, CA",
+     "https://job-boards.greenhouse.io/generalmatter/jobs/5377122008",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5376639008",
+     "Summer 2027 Internship - Electrical Engineering (Buildings) ",
+     "Los Angeles, CA",
+     "https://job-boards.greenhouse.io/generalmatter/jobs/5376639008",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-08-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5376633008",
+     "Summer 2027 Internship - Environmental, Health & Safety (EHS)",
+     "Los Angeles, CA",
+     "https://job-boards.greenhouse.io/generalmatter/jobs/5376633008",
+     "title_exclude_unless",
+     "health & safety",
+     {
+      "posted": "2026-08-26",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5448019008",
+     "Summer 2027 Internship - Information Security Engineer",
+     "Los Angeles, CA",
+     "https://job-boards.greenhouse.io/generalmatter/jobs/5448019008",
+     "title_exclude_unless",
+     "information security",
+     {
+      "posted": "2026-10-15",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 4
   },
   "Relativity Space": {
    "rows": [],
@@ -12201,10 +12640,10 @@
      }
     ],
     [
-     "7987020003",
+     "7984943003",
      "Manufacturing Engineering Intern Spring 2027",
-     "Middle River, MD",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
+     "Long Beach, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
      "title_exclude",
      "spring 2027",
      {
@@ -12213,10 +12652,10 @@
      }
     ],
     [
-     "7984943003",
+     "7987020003",
      "Manufacturing Engineering Intern Spring 2027",
-     "Long Beach, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+     "Middle River, MD",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
      "title_exclude",
      "spring 2027",
      {
@@ -13126,131 +13565,6 @@
    "rows": [],
    "n": 0
   },
-  "Zoox": {
-   "rows": [
-    [
-     "0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
-     "AI Engineering Intern, Operational Safety [Summer 2027]",
-     "Foster City, CA",
-     "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-07",
-      "first_seen": ""
-     }
-    ],
-    [
-     "54be0f19-9a45-466d-89bc-bc72dd3f9d68",
-     "Contract Student Worker  \u2013 Firmware Engineer (FW Core System Services)",
-     "Foster City, CA",
-     "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68",
-     "title_exclude",
-     "contract student worker",
-     {
-      "posted": "2026-11-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "116fa648-0397-47b5-a7ab-08d7f96594b3",
-     "Contract Student Worker - Software Engineer (20/hrs week)",
-     "Foster City, CA",
-     "https://jobs.lever.co/zoox/116fa648-0397-47b5-a7ab-08d7f96594b3",
-     "title_exclude",
-     "contract student worker",
-     {
-      "posted": "2026-11-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "839d987e-2236-4efe-8753-ee208b8d4e29",
-     "Contract Student Worker - Software Engineer (40hrs/wk)",
-     "Foster City, CA",
-     "https://jobs.lever.co/zoox/839d987e-2236-4efe-8753-ee208b8d4e29",
-     "title_exclude",
-     "contract student worker",
-     {
-      "posted": "2026-11-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "895ed1fe-9547-40d1-aec5-ffed2a2f82e3",
-     "Contract Student Worker- Software Engineer Mobile Developer Experience",
-     "Foster City, CA",
-     "https://jobs.lever.co/zoox/895ed1fe-9547-40d1-aec5-ffed2a2f82e3",
-     "title_exclude",
-     "contract student worker",
-     {
-      "posted": "2026-11-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "0accbf9e-9b09-4733-b495-fb6dce13ba62",
-     "Hardware Engineer Intern, Vehicle Development [Summer 2027]",
-     "Foster City, CA",
-     "https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62",
-     "title_exclude_unless",
-     "hardware",
-     {
-      "posted": "2026-11-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "0c32245b-f51d-40d2-8e57-a0be1b744c5b",
-     "Hardware Engineer Intern, Vehicle Systems [Summer 2027]",
-     "Foster City, CA",
-     "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
-     "title_exclude_unless",
-     "hardware",
-     {
-      "posted": "2026-11-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "7b20b929-d9a4-4995-a472-16cd4925a877",
-     "PhD Software Engineer Intern, Autonomy Software [Summer 2027]",
-     "Foster City, CA",
-     "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-10-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "88f6cb68-1534-44af-80db-10e43c203520",
-     "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
-     "Foster City, CA",
-     "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-10-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8b32157b-ab44-4078-85ea-1d8d7b747a20",
-     "Software Engineer Intern, Software Systems [Summer 2027]",
-     "Foster City, CA",
-     "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-10-30",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 10
-  },
   "Sila Nano": {
    "rows": [],
    "n": 0
@@ -13460,10 +13774,6 @@
    "rows": [],
    "n": 0
   },
-  "Momentus": {
-   "rows": [],
-   "n": 0
-  },
   "Astranis": {
    "rows": [
     [
@@ -13516,10 +13826,6 @@
     ]
    ],
    "n": 4
-  },
-  "Vulcan Elements": {
-   "rows": [],
-   "n": 0
   },
   "Re:Build": {
    "rows": [
@@ -13611,10 +13917,6 @@
    "rows": [],
    "n": 0
   },
-  "Solid Power": {
-   "rows": [],
-   "n": 0
-  },
   "Brimstone": {
    "rows": [],
    "n": 0
@@ -13644,10 +13946,6 @@
    "n": 0
   },
   "Fathom": {
-   "rows": [],
-   "n": 0
-  },
-  "Rondo Energy": {
    "rows": [],
    "n": 0
   },
@@ -14041,90 +14339,22 @@
    ],
    "n": 1
   },
-  "Donaldson": {
-   "rows": [],
-   "n": 0
-  },
-  "Graco": {
+  "Zebra": {
    "rows": [
     [
-     "/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
-     "Environment, Health and Safety (EHS) Data Analytics Intern",
-     "Dayton, Minnesota, USA (French Lake)",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
-     "title_exclude",
-     "analytics intern",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
-     "Engineering Technician Intern",
-     "Dayton, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-12-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
-     "Electrical Engineering Intern",
-     "Dexter, Michigan, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
+     "/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103628",
+     "2027 Summer Internship (US) - Electrical Engineer",
+     "Holtsville, New York",
+     "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103628",
      "title_exclude_unless",
      "electrical",
      {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
-     "Manufacturing Engineering Co-op (January - August 2027)",
-     "Dayton, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
-     "title_exclude",
-     "january",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
-     "Manufacturing Engineering Co-op (January - August 2027)",
-     "Rogers, Minnesota, USA (David Koch Center)",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
-     "title_exclude",
-     "january",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
-     "Manufacturing Engineering Co-Op (January - August 2027)",
-     "Anoka, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
-     "title_exclude",
-     "january",
-     {
-      "posted": "",
+      "posted": "2026-12-16",
       "first_seen": ""
      }
     ]
    ],
-   "n": 6
-  },
-  "Fluence": {
-   "rows": [],
-   "n": 0
+   "n": 1
   },
   "Intuitive Surgical": {
    "rows": [
@@ -14511,10 +14741,6 @@
    "rows": [],
    "n": 0
   },
-  "HawkEye 360": {
-   "rows": [],
-   "n": 0
-  },
   "Anduril": {
    "rows": [
     [
@@ -14736,35 +14962,6 @@
    "rows": [],
    "n": 0
   },
-  "Zipline": {
-   "rows": [
-    [
-     "8020865003",
-     "Firmware Engineer Intern (Summer 2027) ",
-     "South San Francisco, California, USA",
-     "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003",
-     "title_exclude",
-     "firmware engineer",
-     {
-      "posted": "2026-10-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "7999929003",
-     "Flight Test Engineer Intern (Spring 2027)",
-     "South San Francisco, California, USA",
-     "https://www.zipline.com/open-roles/7999929003?gh_jid=7999929003",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-09-21",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 2
-  },
   "Electric Hydrogen": {
    "rows": [],
    "n": 0
@@ -14979,10 +15176,6 @@
    "n": 0
   },
   "Ball Corp": {
-   "rows": [],
-   "n": 0
-  },
-  "AGCO": {
    "rows": [],
    "n": 0
   },
@@ -15319,47 +15512,6 @@
     ]
    ],
    "n": 23
-  },
-  "Boston Scientific": {
-   "rows": [
-    [
-     "1433424600",
-     "Software Test Engineer Intern",
-     "Waltham, MA, US, 02138",
-     "https://jobs.bostonscientific.com/job/Waltham-Software-Test-Engineer-Intern-MA-02138/1433424600/",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-12-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1451609900",
-     "R&D Research Data Science Intern",
-     "St. Paul, MN, US",
-     "https://jobs.bostonscientific.com/job/St_-Paul-R&D-Research-Data-Science-Intern-MN-55101/1451609900/",
-     "title_exclude_unless",
-     "data science",
-     {
-      "posted": "2026-12-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1431682200",
-     "Packaging Engineering Co-op - Fall 2027",
-     "St. Paul, MN, US",
-     "https://jobs.bostonscientific.com/job/St_-Paul-Packaging-Engineering-Co-op-Fall-2027-MN-55101/1431682200/",
-     "title_exclude",
-     "fall 2027",
-     {
-      "posted": "2026-12-17",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
   },
   "Texas Instruments": {
    "rows": [
@@ -16693,23 +16845,6 @@
    "rows": [],
    "n": 0
   },
-  "Lubrizol": {
-   "rows": [
-    [
-     "1431424500",
-     "Mechanical Test Engineering Co-Op Fall 2027",
-     "Wickliffe, OH, US, 44092-2298",
-     "https://jobs.lubrizol.com/job/Wickliffe-Mechanical-Test-Engineering-Co-Op-Fall-2027-OH-44092-2298/1431424500/",
-     "title_exclude",
-     "fall 2027",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
   "Wacker": {
    "rows": [],
    "n": 0
@@ -16926,10 +17061,6 @@
    ],
    "n": 8
   },
-  "SK hynix America": {
-   "rows": [],
-   "n": 0
-  },
   "Peloton": {
    "rows": [],
    "n": 0
@@ -16946,19 +17077,11 @@
    "rows": [],
    "n": 0
   },
-  "Duke Energy": {
-   "rows": [],
-   "n": 0
-  },
   "Dominion Energy": {
    "rows": [],
    "n": 0
   },
   "NextEra Energy": {
-   "rows": [],
-   "n": 0
-  },
-  "Con Edison": {
    "rows": [],
    "n": 0
   },
@@ -17221,10 +17344,6 @@
     ]
    ],
    "n": 2
-  },
-  "Fortune Brands": {
-   "rows": [],
-   "n": 0
   },
   "Skydweller": {
    "rows": [],
@@ -18374,27 +18493,6 @@
    "rows": [],
    "n": 0
   },
-  "Hensel Phelps": {
-   "rows": [
-    [
-     "1430284000",
-     "Estimating Intern",
-     "US",
-     "https://careers.henselphelps.com/job/Estimating-Intern/1430284000/",
-     "title_exclude_unless",
-     "estimating",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
-  "Holder Construction": {
-   "rows": [],
-   "n": 0
-  },
   "JE Dunn": {
    "rows": [
     [
@@ -18607,10 +18705,6 @@
    "n": 0
   },
   "Cemex USA": {
-   "rows": [],
-   "n": 0
-  },
-  "Autodesk": {
    "rows": [],
    "n": 0
   },
@@ -19172,66 +19266,6 @@
      }
     ],
     [
-     "446720740637",
-     "Wireless Systems Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740637",
-     "title_exclude_unless",
-     "wireless",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740912",
-     "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740912",
-     "title_exclude_unless",
-     "rf",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740636",
-     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740636",
-     "title_exclude_unless",
-     "cyber",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740640",
-     "Multimedia Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740640",
-     "title_exclude",
-     "multimedia",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720741668",
-     "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720741668",
-     "title_exclude",
-     "cloud",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
      "446720740529",
      "Software Engineering Internship - Summer 2027",
      "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
@@ -19276,6 +19310,66 @@
      "citizenship required",
      {
       "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740637",
+     "Wireless Systems Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740637",
+     "title_exclude_unless",
+     "wireless",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740912",
+     "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740912",
+     "title_exclude_unless",
+     "rf",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740640",
+     "Multimedia Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740640",
+     "title_exclude",
+     "multimedia",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720741668",
+     "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720741668",
+     "title_exclude",
+     "cloud",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740636",
+     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740636",
+     "title_exclude_unless",
+     "cyber",
+     {
+      "posted": "2026-08-25",
       "first_seen": ""
      }
     ]
@@ -20087,19 +20181,11 @@
    "rows": [],
    "n": 0
   },
-  "Nexamp": {
-   "rows": [],
-   "n": 0
-  },
   "Salt River Project": {
    "rows": [],
    "n": 0
   },
   "J.S. Held": {
-   "rows": [],
-   "n": 0
-  },
-  "Walt Disney Company": {
    "rows": [],
    "n": 0
   },
@@ -20254,10 +20340,6 @@
    "rows": [],
    "n": 0
   },
-  "ENSCO": {
-   "rows": [],
-   "n": 0
-  },
   "Skyryse": {
    "rows": [],
    "n": 0
@@ -20266,11 +20348,11 @@
    "rows": [],
    "n": 0
   },
-  "Saint-Gobain": {
+  "Kaiser Aluminum": {
    "rows": [],
    "n": 0
   },
-  "Lunar Outpost": {
+  "Saint-Gobain": {
    "rows": [],
    "n": 0
   },
@@ -20324,6 +20406,10 @@
    "n": 3
   },
   "Pyka": {
+   "rows": [],
+   "n": 0
+  },
+  "Torch Technologies": {
    "rows": [],
    "n": 0
   },
@@ -20800,10 +20886,6 @@
    ],
    "n": 16
   },
-  "Merit Medical": {
-   "rows": [],
-   "n": 0
-  },
   "Repligen": {
    "rows": [],
    "n": 0
@@ -20853,99 +20935,17 @@
    ],
    "n": 3
   },
-  "RES": {
+  "Accuray": {
    "rows": [],
    "n": 0
   },
-  "QuidelOrtho": {
+  "RES": {
    "rows": [],
    "n": 0
   },
   "Lexington Medical": {
    "rows": [],
    "n": 0
-  },
-  "Rendezvous Robotics": {
-   "rows": [
-    [
-     "4332465009",
-     "GNC Intern (Spring 2027)",
-     "Golden, CO",
-     "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4332465009",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-07-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4329123009",
-     "Mechanical Engineering Intern (Spring 2027)",
-     "Golden, CO",
-     "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4329123009",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-07-22",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 2
-  },
-  "\ufeffGeneral Matter": {
-   "rows": [
-    [
-     "5377122008",
-     "Summer 2027 Internship - Civil Engineering",
-     "Los Angeles, CA",
-     "https://job-boards.greenhouse.io/generalmatter/jobs/5377122008",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5376639008",
-     "Summer 2027 Internship - Electrical Engineering (Buildings) ",
-     "Los Angeles, CA",
-     "https://job-boards.greenhouse.io/generalmatter/jobs/5376639008",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-08-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5376633008",
-     "Summer 2027 Internship - Environmental, Health & Safety (EHS)",
-     "Los Angeles, CA",
-     "https://job-boards.greenhouse.io/generalmatter/jobs/5376633008",
-     "title_exclude_unless",
-     "health & safety",
-     {
-      "posted": "2026-08-26",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5448019008",
-     "Summer 2027 Internship - Information Security Engineer",
-     "Los Angeles, CA",
-     "https://job-boards.greenhouse.io/generalmatter/jobs/5448019008",
-     "title_exclude_unless",
-     "information security",
-     {
-      "posted": "2026-10-15",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 4
   },
   "Carlisle": {
    "rows": [
@@ -21015,18 +21015,6 @@
      }
     ],
     [
-     "4415038009",
-     "Electrical Engineering Intern - Summer 2027",
-     "Colorado Springs, CO",
-     "https://www.f-w.com/job-search/?gh_jid=4415038009",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
      "4415045009",
      "Electrical Engineering Intern - Summer 2027",
      "St. Louis, MO",
@@ -21039,12 +21027,12 @@
      }
     ],
     [
-     "4418564009",
-     " Transportation Engineering Intern - Summer 2027",
-     "Nashville, TN",
-     "https://www.f-w.com/job-search/?gh_jid=4418564009",
+     "4415038009",
+     "Electrical Engineering Intern - Summer 2027",
+     "Colorado Springs, CO",
+     "https://www.f-w.com/job-search/?gh_jid=4415038009",
      "title_exclude_unless",
-     "transportation",
+     "electrical",
      {
       "posted": "2026-09-24",
       "first_seen": ""
@@ -21055,6 +21043,18 @@
      " Transportation Engineering Intern - Summer 2027",
      "Peoria, IL",
      "https://www.f-w.com/job-search/?gh_jid=4418554009",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4418564009",
+     " Transportation Engineering Intern - Summer 2027",
+     "Nashville, TN",
+     "https://www.f-w.com/job-search/?gh_jid=4418564009",
      "title_exclude_unless",
      "transportation",
      {
