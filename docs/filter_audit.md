@@ -1,104 +1,66 @@
-# Filter audit (2026-12-16)
+# Filter audit (2026-12-19)
 
-1648 roles hidden by title rules across 479 companies; 1478 look like core fits, 72 new since the last audit.
+1603 roles hidden by title rules across 479 companies; 1450 look like core fits, 34 new since the last audit.
 
 ## New flagged roles (check each rule)
-- AECOM: [Traffic Engineer Intern](https://jobs.smartrecruiters.com/AECOM2/744000167449799) (Birmingham, AL, us) hidden by title_exclude_unless: **traffic**
-- AECOM: [Structural Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000167039749) (Providence, RI, us) hidden by title_exclude_unless: **structural**
-- AECOM: [Electrical Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000166991679) (Chicago, IL, us) hidden by title_exclude_unless: **electrical**
-- Atoms: [Electrical Engineering Intern](https://job-boards.greenhouse.io/atoms/jobs/8980582002) (San Francisco, CA) hidden by title_exclude_unless: **electrical**
-- Atoms: [Software Engineering Intern - 2027 Summer Term ](https://job-boards.greenhouse.io/atoms/jobs/8356100002) (San Francisco, CA) hidden by title_exclude_unless: **software**
-- Black and Veatch: [Structural Engineer Intern, Substation (Central Region)](https://careers.bv.com/job/Overland-Park-Structural-Engineer-Intern%2C-Substation-%28Central-Region%29-KS-66062/1439142533/) (Overland Park, KS, US) hidden by title_exclude_unless: **substation**
-- Cabot: [Undergraduate Intern - Battery Materials](https://cabotcorp.wd12.myworkdayjobs.com/Careers/job/Billerica-MA/Undergraduate-Intern---Battery-Materials_R26_001213-1) (Billerica, MA) hidden by description_exclude: **undergrad-only title**
-- Carlisle: [R&D Analytical Intern (Spring Semester)](https://jobs.smartrecruiters.com/Carlisle/3743990017193706) (Carlisle, Pennsylvania, us) hidden by title_exclude: **spring**
-- DLR Group: [Civil Engineering Intern | Summer 2027 ](https://job-boards.greenhouse.io/dlrgroup/jobs/5441775008) (Orlando, Florida, United States) hidden by title_exclude_unless: **civil**
-- DLR Group: [Electrical Engineering Intern | Summer 2027 ](https://job-boards.greenhouse.io/dlrgroup/jobs/5486589008) (Chicago, Illinois, United States) hidden by title_exclude_unless: **electrical**
-- DLR Group: [Electrical Engineering Intern | Summer 2027 ](https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008) (Minneapolis, Minnesota, United States) hidden by title_exclude_unless: **electrical**
-- DLR Group: [Electrical Engineering Intern | Summer 2027 ](https://job-boards.greenhouse.io/dlrgroup/jobs/5441288008) (Los Angeles, California, United States) hidden by title_exclude_unless: **electrical**
-- DLR Group: [Electrical Engineering Intern | Summer 2027 ](https://job-boards.greenhouse.io/dlrgroup/jobs/5441041008) (Portland, Oregon, United States; Seattle, Washington, United States) hidden by title_exclude_unless: **electrical**
-- DLR Group: [Electrical Engineering Intern | Summer 2027 ](https://job-boards.greenhouse.io/dlrgroup/jobs/5441880008) (Cleveland, Ohio, United States) hidden by title_exclude_unless: **electrical**
-- DLR Group: [Electrical Engineering Intern | Summer 2027 ](https://job-boards.greenhouse.io/dlrgroup/jobs/5441771008) (Orlando, Florida, United States) hidden by title_exclude_unless: **electrical**
-- DLR Group: [Structural Engineering Intern | Summer 2027 ](https://job-boards.greenhouse.io/dlrgroup/jobs/5441869008) (Charlotte, North Carolina, United States) hidden by title_exclude_unless: **structural**
-- DLR Group: [Structural Engineering Intern | Summer 2027 ](https://job-boards.greenhouse.io/dlrgroup/jobs/5441213008) (Minneapolis, Minnesota, United States) hidden by title_exclude_unless: **structural**
-- DLR Group: [Structural Engineering Intern | Summer 2027 ](https://job-boards.greenhouse.io/dlrgroup/jobs/5486592008) (Chicago, Illinois, United States) hidden by title_exclude_unless: **structural**
-- DLR Group: [Structural Engineering Intern | Summer 2027 ](https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008) (Dallas, Texas, United States) hidden by title_exclude_unless: **structural**
-- Dominion Energy: [Intern - Supply Chain - Electric Transmission Materials](https://careers.dominionenergy.com/job/Glen-Allen-Intern-Supply-Chain-Electric-Transmission-Materials-VA-23060/1458776600/) (Glen Allen, VA, US, 23060) hidden by title_exclude: **supply chain**
-- Farnsworth Group: [Civil Engineering Co-Op - Renewables (Jan-Aug 2027)](https://www.f-w.com/job-search/?gh_jid=4424881009) (St. Louis, MO) hidden by title_exclude_unless: **civil**
-- Farnsworth Group: [Civil Engineering Co-Op - Renewables (May - Dec 2027)](https://www.f-w.com/job-search/?gh_jid=4424994009) (St. Louis, MO) hidden by title_exclude_unless: **civil**
-- Farnsworth Group: [Civil Engineering Intern - Summer 2027](https://www.f-w.com/job-search/?gh_jid=4418516009) (Tinley Park, IL) hidden by title_exclude_unless: **civil**
-- Farnsworth Group: [Civil or Mechanical Engineering Telecom Co-Op (Jan – Aug 2027)](https://www.f-w.com/job-search/?gh_jid=4418419009) (Charlotte, NC; Frisco, TX; Lisle, IL; St. Louis, MO) hidden by internship_season: **months**
-- Farnsworth Group: [Electrical Engineering Intern - Summer 2027](https://www.f-w.com/job-search/?gh_jid=4415045009) (St. Louis, MO) hidden by title_exclude_unless: **electrical**
-- Farnsworth Group: [Electrical Engineering Intern - Summer 2027](https://www.f-w.com/job-search/?gh_jid=4415038009) (Colorado Springs, CO) hidden by title_exclude_unless: **electrical**
-- Farnsworth Group: [Energy and Utilities Engineering Co-Op (Jan - Aug 2027)](https://www.f-w.com/job-search/?gh_jid=4504369009) (St. Louis, MO) hidden by internship_season: **months**
-- Farnsworth Group: [ Transportation Engineering Intern - Summer 2027](https://www.f-w.com/job-search/?gh_jid=4418564009) (Nashville, TN) hidden by title_exclude_unless: **transportation**
-- Farnsworth Group: [ Transportation Engineering Intern - Summer 2027](https://www.f-w.com/job-search/?gh_jid=4418533009) (Champaign, IL) hidden by title_exclude_unless: **transportation**
-- Farnsworth Group: [ Transportation Engineering Intern - Summer 2027](https://www.f-w.com/job-search/?gh_jid=4418554009) (Peoria, IL) hidden by title_exclude_unless: **transportation**
-- Figure AI: [Systems Integration Engineer Intern [Winter 2027]](https://job-boards.greenhouse.io/figureai/jobs/4736285006) (San Jose, CA) hidden by title_exclude: **winter 2027**
-- Gannett Fleming: [Intern - Roadway Engineering](https://careers-gannettfleming.icims.com/jobs/16080/intern---roadway-engineering/job) (Baltimore, MD, US) hidden by title_exclude_unless: **roadway**
-- Graco: [Environment, Health and Safety (EHS) Data Analytics Intern](https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530) (Dayton, Minnesota, USA (French Lake)) hidden by title_exclude: **analytics intern**
-- Intuitive Surgical: [Manufacturing Software Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000167342199) (Sunnyvale, CA, us) hidden by title_exclude: **manufacturing software**
-- Kimley-Horn: [Structural Intern](https://careers.kimley-horn.com/jobs/33298) (Richmond, Virginia) hidden by title_exclude_unless: **structural**
-- Kimley-Horn: [Civil Engineering Intern](https://careers.kimley-horn.com/jobs/33166) (Palm Beach Gardens, Florida) hidden by title_exclude_unless: **civil**
-- Kimley-Horn: [Part-Time Transportation Planning Intern](https://careers.kimley-horn.com/jobs/33104) (Oklahoma City, Oklahoma) hidden by title_exclude_unless: **transportation**
-- Kimley-Horn: [Civil Engineering Intern](https://careers.kimley-horn.com/jobs/32539) (Daytona Beach, Florida) hidden by title_exclude_unless: **civil**
-- Kimley-Horn: [Civil Engineering Intern- Roadway](https://careers.kimley-horn.com/jobs/32770) (Southfield, Michigan) hidden by title_exclude_unless: **civil**
-- Kimley-Horn: [Structural Intern](https://careers.kimley-horn.com/jobs/25390) (Orlando, Florida) hidden by title_exclude_unless: **structural**
-- Lawrence Livermore: [National Security Engineering Division (NSED) Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017471946) (Livermore, CA, us) hidden by description_exclude: **undergrad-only title**
-- Michael Baker International: [Civil Engineering Intern, Water/Wastewater](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310299) (Phoenix, AZ, United States) hidden by title_exclude_unless: **civil**
-- Michael Baker International: [Civil Engineering Intern, Water/Wastewater](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310300) (Greenville, SC, United States) hidden by title_exclude_unless: **civil**
-- Michael Baker International: [Civil Engineering Intern, Water/Wastewater](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310297) (Baltimore, MD, United States) hidden by title_exclude_unless: **civil**
-- Nintendo: [Intern - Software Engineer, Audio (NTD)](https://careers.nintendo.com/?gh_jid=4470048009) (Redmond, WA) hidden by title_exclude_unless: **software**
-- Nintendo: [Intern - Software Engineer, Connectivity (NTD)](https://careers.nintendo.com/?gh_jid=4472147009) (Redmond, WA) hidden by title_exclude_unless: **software**
-- Nintendo: [Intern - Software Engineer, CPU Debugger (NTD)](https://careers.nintendo.com/?gh_jid=4471972009) (Redmond, WA) hidden by title_exclude_unless: **software**
-- Nintendo: [Intern - Software Engineer, CPU Profiler (NTD)](https://careers.nintendo.com/?gh_jid=4469762009) (Redmond, WA) hidden by title_exclude_unless: **software**
-- Nintendo: [Intern - Software Engineer, DevOps (NTD)](https://careers.nintendo.com/?gh_jid=4472002009) (Redmond, WA) hidden by title_exclude: **devops**
-- Nintendo: [Intern - Software Engineer, Graphics (NTD)](https://careers.nintendo.com/?gh_jid=4473550009) (Redmond, WA) hidden by title_exclude_unless: **software**
-- Nintendo: [Intern - Software Engineer, Performance Tools (NTD)](https://careers.nintendo.com/?gh_jid=4473568009) (Redmond, WA) hidden by title_exclude_unless: **software**
-- Nintendo: [Intern - Software Engineer, Platform Security (NTD)](https://careers.nintendo.com/?gh_jid=4469778009) (Redmond, WA) hidden by title_exclude_unless: **software**
-- Olsson: [Civil Engineering Internship - Rail Traffic](https://job-boards.greenhouse.io/olsson/jobs/5511437008) (Irvine, CA) hidden by title_exclude_unless: **traffic**
-- Olsson: [Student Internship - Geotechnical](https://job-boards.greenhouse.io/olsson/jobs/5504228008) (Fayetteville, AR) hidden by title_exclude_unless: **geotechnical**
-- Planet Labs: [Intern, Software Engineer - Enterprise AI](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) (San Francisco, CA) hidden by title_exclude_unless: **software**
-- Re:Build: [High School Intern – Welding & Fabrication ](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4764449005) (Rochester, NY) hidden by title_exclude: **high school**
-- Shield AI: [June 2027 Co-Op Software Engineer - Hardware Test - 6381](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333) (Seattle, WA, US) hidden by title_exclude_unless: **software**
-- Skydio: [Wireless Software Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) (San Mateo, California, United States) hidden by title_exclude_unless: **software**
-- Stantec: [Structural Engineering Intern - Mining (Summer 2027)](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009205) (Bakersfield, CA, United States) hidden by title_exclude_unless: **structural**
-- Terracon: [Geotechnical Intern (Alternate Delivery)](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4659) (Charlotte, NC, United States) hidden by title_exclude_unless: **geotechnical**
-- Terracon: [Geotechnical Intern](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4707) (Theodore, AL, United States) hidden by title_exclude_unless: **geotechnical**
-- Vertiv: [Software Engineering Intern (Summer 2027)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087) (Austin, TX, United States) hidden by title_exclude_unless: **software**
-- Westinghouse: [Summer Intern - Electrical Engineering](http://careers.westinghousenuclear.com/job/Ogden-Summer-Intern-Electrical-Engineering-UT-84404/1458983700/) (Ogden, UT, US, 84404) hidden by title_exclude_unless: **electrical**
-- X-energy: [Project Controls and Project Management Intern](https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Gaithersburg-MD/Project-Controls-and-Project-Management-Intern_R101488-1) (Gaithersburg, MD) hidden by title_exclude: **project controls**
-- X-energy: [Civil Engineering Internship - Summer 2027](https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Gaithersburg-MD/Civil-Engineering-Internship---Summer-2027_R101321) (Gaithersburg, MD) hidden by title_exclude_unless: **civil**
-- Xcimer Energy: [Summer 2027 Internship - Computational and Software Engineering](https://jobs.lever.co/xcimer/fee9965c-8040-4614-8fd1-10bddfe3b911) (Denver, CO) hidden by title_exclude_unless: **software**
-- Xcimer Energy: [Summer 2027 Internship - Electrical Engineering](https://jobs.lever.co/xcimer/87bceb04-faeb-4365-9fed-d8f5cd3fb8ac) (Denver, CO) hidden by title_exclude_unless: **electrical**
-- Xcimer Energy: [Summer 2027 Internship - Optical Engineering](https://jobs.lever.co/xcimer/89ffbeda-ebea-4539-9676-c6441751b95a) (Denver, CO) hidden by title_exclude_unless: **optical**
-- ﻿General Matter: [Summer 2027 Internship - Civil Engineering](https://job-boards.greenhouse.io/generalmatter/jobs/5377122008) (Los Angeles, CA) hidden by title_exclude_unless: **civil**
-- ﻿General Matter: [Summer 2027 Internship - Electrical Engineering (Buildings) ](https://job-boards.greenhouse.io/generalmatter/jobs/5376639008) (Los Angeles, CA) hidden by title_exclude_unless: **electrical**
-- ﻿General Matter: [Summer 2027 Internship - Environmental, Health & Safety (EHS)](https://job-boards.greenhouse.io/generalmatter/jobs/5376633008) (Los Angeles, CA) hidden by title_exclude_unless: **health & safety**
-- ﻿General Matter: [Summer 2027 Internship - Information Security Engineer](https://job-boards.greenhouse.io/generalmatter/jobs/5448019008) (Los Angeles, CA) hidden by title_exclude_unless: **information security**
+- Anduril: [2027 Software Engineer Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) (Washington, District of Columbia, United States) hidden by title_exclude_unless: **software**
+- BWX Technologies: [Environmental Health & Safety (EHS) Intern](https://careers.bwxt.com/job/Lynchburg-Environmental-Health-&-Safety-%28EHS%29-Intern-VA-24501/1459167200/) (Lynchburg, VA, US) hidden by title_exclude_unless: **environmental health**
+- Black and Veatch: [Civil Engineer Intern - Dams](https://careers.bv.com/job/Tampa-Civil-Engineer-Intern-Dams-FL-33601/1467495833/) (Tampa, FL, US) hidden by title_exclude_unless: **civil**
+- Boston Scientific: [Software Test Engineer Intern](https://jobs.bostonscientific.com/job/Waltham-Software-Test-Engineer-Intern-MA-02138/1433424600/) (Waltham, MA, US, 02138) hidden by title_exclude_unless: **software**
+- Draper Laboratory: [Software Engineering Intern (Summer 2027)](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) (Cambridge, MA) hidden by title_exclude_unless: **software**
+- Figure AI: [Embedded Software Engineering Intern [Summer 2027]](https://job-boards.greenhouse.io/figureai/jobs/4736969006) (San Jose, CA) hidden by title_exclude_unless: **embedded**
+- Firefly Aerospace: [Internship - Electrical Engineering - Summer 2027](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493) (Cedar Park, TX) hidden by title_exclude_unless: **electrical**
+- Firefly Aerospace: [Internship - Software Engineering - Summer 2027](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491) (Cedar Park, TX) hidden by title_exclude_unless: **software**
+- GE Appliances: [Engineering/Manufacturing Co-op_Fall 2027](https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-LaFayette-GA/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26590) (USA, LaFayette, GA) hidden by title_exclude: **fall 2027**
+- GE Appliances: [Engineering/Manufacturing Co-op_Fall 2027](https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Decatur-AL/Engineering-Manufacturing-Co-op-Fall-2027_REQ-26591) (USA, Decatur, AL) hidden by title_exclude: **fall 2027**
+- Hubbell: [Engineering Co-Op (Spring 2028)](https://careers.hubbell.com/job/Leeds-Engineering-Co-Op-%28Spring-2028%29-AL-35094/1452300700/) (Leeds, AL, US, 35094) hidden by title_exclude: **spring 2028**
+- Hubbell: [Engineering Co-Op (Fall 2027)](https://careers.hubbell.com/job/Leeds-Engineering-Co-Op-%28Fall-2027%29-AL-35094/1452301200/) (Leeds, AL, US, 35094) hidden by title_exclude: **fall 2027**
+- Intuitive Surgical: [Software Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000167742699) (Sunnyvale, CA, us) hidden by title_exclude_unless: **software**
+- JE Dunn: [Electrical Engineer Intern](https://jobs.jedunn.com/job/Tempe-Electrical-Engineer-Intern-AZ-85281/1460077200/) (Tempe, AZ, US, 85281) hidden by title_exclude_unless: **electrical**
+- KPFF: [Civil Engineering Intern – Summer 2027](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017540026) (New York, NY, us) hidden by title_exclude_unless: **civil**
+- Kimley-Horn: [Civil Engineering Intern](https://careers.kimley-horn.com/jobs/33892) (Sarasota, Florida) hidden by title_exclude_unless: **civil**
+- Kimley-Horn: [Civil Engineering Intern](https://careers.kimley-horn.com/jobs/33859) (Naples, Florida) hidden by title_exclude_unless: **civil**
+- Kimley-Horn: [Electrical Engineering Intern](https://careers.kimley-horn.com/jobs/32670) (Warrenville, Illinois) hidden by title_exclude_unless: **electrical**
+- Kimley-Horn: [Electrical Engineering Intern](https://careers.kimley-horn.com/jobs/32665) (Chicago, Illinois) hidden by title_exclude_unless: **electrical**
+- Kimley-Horn: [Civil Engineering Intern](https://careers.kimley-horn.com/jobs/33266) (Jacksonville, Florida) hidden by title_exclude_unless: **civil**
+- Michael Baker International: [Civil Engineering Intern, Water/Wastewater](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310298) (Virginia Beach, VA, United States) hidden by title_exclude_unless: **civil**
+- Planet Labs: [Intern, Electrical Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) (San Francisco, CA) hidden by title_exclude_unless: **electrical**
+- Planet Labs: [Intern, Geometric Software Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) (San Francisco, CA) hidden by title_exclude_unless: **software**
+- Planet Labs: [ Intern, GTM Business Systems & Automation](https://job-boards.greenhouse.io/planetlabs/jobs/8448331) (San Francisco, CA) hidden by title_exclude_unless: **business**
+- Planet Labs: [Intern, Radiometry Software Engineering - Calibration & Validation](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) (San Francisco, CA) hidden by title_exclude_unless: **software**
+- Planet Labs: [Intern, RF Engineer](https://job-boards.greenhouse.io/planetlabs/jobs/8458221) (San Francisco, CA) hidden by title_exclude_unless: **rf**
+- Skyworks: [Semiconductor Packaging Summer Intern (May - Aug '27)](https://careers.skyworksinc.com/job/Irvine-Semiconductor-Packaging-Summer-Intern-%28May-Aug-'27%29-CA-92617/1452252300/) (Irvine, CA, US, 92617) hidden by title_exclude_unless: **semiconductor**
+- Stantec: [Civil Engineering Intern (Summer 2027)](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009316) (Sturgeon Bay, WI, United States) hidden by title_exclude_unless: **civil**
+- Terracon: [Geotechnical Intern 2027](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4732) (Springfield, MO, United States) hidden by title_exclude_unless: **geotechnical**
+- Vertiv: [Electrical Engineering Intern (Spring/Winter 2027)](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293044) (United States) hidden by title_exclude: **spring**
+- Vistra: [Summer Intern Undergrad - Engineering](https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Glen-Rose-Texas/Summer-Intern-Undergrad---Engineering_40017173) (Glen Rose, Texas) hidden by description_exclude: **undergrad-only title**
+- Walter P Moore: [Engineering Intern - Structural](https://careers-walterpmoore.icims.com/jobs/5564/engineering-intern---structural/job) (Bengaluru | IN-GJ-Ahmedabad | IN-Pune, KA, IN) hidden by title_exclude_unless: **structural**
+- Walter P Moore: [Technical Modeler Intern - Structural](https://careers-walterpmoore.icims.com/jobs/4566/technical-modeler-intern---structural/job) (GJ-Ahmedabad | IN-KA-Bengaluru, Pune | IN, IN) hidden by title_exclude_unless: **structural**
+- Zebra: [2027 Summer Internship (US) - Electrical Engineer](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103628) (Holtsville, New York) hidden by title_exclude_unless: **electrical**
 
 ## Top rules by roles hidden
-- civil: 192
-- electrical: 155
-- software: 138
-- structural: 97
-- spring 2027: 70
-- sales: 62
-- ai: 49
-- spring: 43
-- geotechnical: 41
-- technician: 38
+- civil: 188
+- electrical: 159
+- software: 144
+- structural: 92
+- spring 2027: 58
+- sales: 57
+- ai: 48
+- spring: 44
+- geotechnical: 39
+- technician: 36
+- undergrad-only title: 35
 - transportation: 35
-- undergrad-only title: 34
 - january: 30
-- winter 2027: 23
-- phd-only title: 22
 - hardware: 22
-- optical: 20
+- phd-only title: 21
+- fall 2027: 20
+- optical: 19
+- winter 2027: 19
 - materials: 19
+- embedded: 18
 - construction: 18
-- fall 2027: 17
-- embedded: 17
-- construction materials: 17
+- construction materials: 16
 - engineer intern: 14
-- machine learning: 13
 - person required: 13
+- business: 12
