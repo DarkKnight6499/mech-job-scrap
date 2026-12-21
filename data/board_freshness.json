@@ -6,20 +6,20 @@
   "changed": "2026-11-15"
  },
  "Relativity Space": {
-  "n": 346,
-  "sig": "ecf36d1af94f",
+  "n": 347,
+  "sig": "aa2f877a849d",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "Rocket Lab": {
-  "n": 559,
-  "sig": "14b3feae2f52",
+  "n": 564,
+  "sig": "dd45a9d18819",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "SpaceX": {
-  "n": 3583,
-  "sig": "7ff0e7efb478",
+  "n": 3599,
+  "sig": "7aad8f24cd3f",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -42,10 +42,10 @@
   "changed": "2026-12-18"
  },
  "Divergent": {
-  "n": 145,
-  "sig": "ebf24783a0b1",
+  "n": 142,
+  "sig": "81e4b6a9f688",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Hermeus": {
   "n": 80,
@@ -54,40 +54,40 @@
   "changed": "2026-12-18"
  },
  "Skydio": {
-  "n": 197,
-  "sig": "9e82dbb5b0dd",
+  "n": 193,
+  "sig": "03bdb1b22248",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "Vast": {
-  "n": 205,
-  "sig": "0956b8f0013f",
+  "n": 204,
+  "sig": "596a0c7e7e8e",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Lucid Motors": {
-  "n": 609,
-  "sig": "29e3344b7476",
+  "n": 608,
+  "sig": "5e98d5f4c0e3",
   "checked": "2026-12-21",
-  "changed": "2026-12-20"
+  "changed": "2026-12-21"
  },
  "Waymo": {
-  "n": 311,
-  "sig": "d0bde24ee6eb",
+  "n": 310,
+  "sig": "047fb082401c",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Nuro": {
-  "n": 92,
-  "sig": "8dc3715b0b8c",
+  "n": 93,
+  "sig": "9d2279e15e14",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Agility Robotics": {
-  "n": 58,
-  "sig": "7d54264a8765",
+  "n": 57,
+  "sig": "91d51c9e8c0a",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Figure AI": {
   "n": 116,
@@ -96,10 +96,10 @@
   "changed": "2026-12-18"
  },
  "Apptronik": {
-  "n": 82,
-  "sig": "3bbea13c8838",
+  "n": 81,
+  "sig": "a0cfa9e942ed",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Locus Robotics": {
   "n": 10,
@@ -114,14 +114,14 @@
   "changed": "2026-12-16"
  },
  "Formlabs": {
-  "n": 281,
-  "sig": "84257616712c",
+  "n": 299,
+  "sig": "df6a81fe06ea",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Anybotics": {
-  "n": 23,
-  "sig": "c862c2cd3550",
+  "n": 24,
+  "sig": "925a750f043a",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -138,10 +138,10 @@
   "changed": "2026-12-18"
  },
  "Saronic": {
-  "n": 324,
-  "sig": "6966be1f0b45",
+  "n": 333,
+  "sig": "6962c952d06c",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Fervo Energy": {
   "n": 61,
@@ -150,16 +150,16 @@
   "changed": "2026-12-17"
  },
  "Zoox": {
-  "n": 273,
-  "sig": "54d0c74aeefc",
+  "n": 275,
+  "sig": "8ffebe970615",
   "checked": "2026-12-21",
-  "changed": "2026-12-20"
+  "changed": "2026-12-21"
  },
  "Sila Nano": {
-  "n": 41,
-  "sig": "e8fe855b668d",
+  "n": 40,
+  "sig": "241a7fff795a",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Redwood Materials": {
   "n": 85,
@@ -198,10 +198,10 @@
   "changed": "2026-12-19"
  },
  "PsiQuantum": {
-  "n": 97,
-  "sig": "69e5b2ed0ca9",
+  "n": 96,
+  "sig": "ebe21c35b53f",
   "checked": "2026-12-21",
-  "changed": "2026-12-17"
+  "changed": "2026-12-21"
  },
  "IonQ": {
   "n": 122,
@@ -210,10 +210,10 @@
   "changed": "2026-12-19"
  },
  "Form Energy": {
-  "n": 172,
-  "sig": "fae4de558d73",
+  "n": 171,
+  "sig": "b7b7555e8e2a",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Aeva": {
   "n": 49,
@@ -241,9 +241,9 @@
  },
  "Astranis": {
   "n": 142,
-  "sig": "7531abdbe98e",
+  "sig": "f9f0b7b2c499",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "Vulcan Elements": {
   "n": 66,
@@ -252,10 +252,10 @@
   "changed": "2026-12-17"
  },
  "Re:Build": {
-  "n": 132,
-  "sig": "afff0992108f",
+  "n": 130,
+  "sig": "a05e51cd72c8",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "Formic": {
   "n": 74,
@@ -282,22 +282,22 @@
   "changed": "2026-12-14"
  },
  "Bright Machines": {
-  "n": 14,
-  "sig": "6d0e0cd9327e",
+  "n": 16,
+  "sig": "37023ecee7e6",
   "checked": "2026-12-21",
-  "changed": "2026-12-17"
+  "changed": "2026-12-21"
  },
  "Kodiak Robotics": {
-  "n": 42,
-  "sig": "9825bc19950e",
+  "n": 39,
+  "sig": "63a7acc59bbe",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Torc Robotics": {
-  "n": 33,
-  "sig": "739dc8d80e04",
+  "n": 31,
+  "sig": "7634c47b16ba",
   "checked": "2026-12-21",
-  "changed": "2026-12-17"
+  "changed": "2026-12-21"
  },
  "Ambi Robotics": {
   "n": 4,
@@ -307,19 +307,19 @@
  },
  "Pickle Robot": {
   "n": 13,
-  "sig": "df86657a9040",
+  "sig": "d2eabc001990",
   "checked": "2026-12-21",
-  "changed": "2026-12-16"
+  "changed": "2026-12-21"
  },
  "Standard Bots": {
   "n": 23,
-  "sig": "efc242f4c48b",
+  "sig": "d036f1c595ca",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Wayve": {
-  "n": 137,
-  "sig": "5edf9699631c",
+  "n": 135,
+  "sig": "4c12c1008e2d",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -336,10 +336,10 @@
   "changed": "2026-12-18"
  },
  "Brimstone": {
-  "n": 1,
-  "sig": "24272e95dc6f",
+  "n": 2,
+  "sig": "fc896353adfb",
   "checked": "2026-12-21",
-  "changed": "2026-11-15"
+  "changed": "2026-12-21"
  },
  "Twelve": {
   "n": 8,
@@ -348,14 +348,14 @@
   "changed": "2026-12-17"
  },
  "Xometry": {
-  "n": 270,
-  "sig": "1e219a2e33e7",
+  "n": 272,
+  "sig": "22a904b516ff",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Fictiv": {
-  "n": 100,
-  "sig": "feb72f1c5d02",
+  "n": 101,
+  "sig": "65a89435dbef",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -390,10 +390,10 @@
   "changed": "2026-12-16"
  },
  "Oklo": {
-  "n": 62,
-  "sig": "4a2c2c48e338",
+  "n": 64,
+  "sig": "f1d500d52310",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "Kairos Power": {
   "n": 92,
@@ -402,16 +402,16 @@
   "changed": "2026-12-19"
  },
  "Valar Atomics": {
-  "n": 146,
-  "sig": "66f51007668c",
+  "n": 147,
+  "sig": "773dad54f29b",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "Pacific Fusion": {
-  "n": 47,
-  "sig": "4617681f606a",
+  "n": 45,
+  "sig": "0f39b1669251",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Malta": {
   "n": 4,
@@ -504,10 +504,10 @@
   "changed": "2026-12-18"
  },
  "Johnson Controls": {
-  "n": 245,
-  "sig": "14d0f5ced3b0",
-  "checked": "2026-12-18",
-  "changed": "2026-12-18"
+  "n": 184,
+  "sig": "c0baddca3f15",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Medtronic": {
   "n": 108,
@@ -546,10 +546,10 @@
   "changed": "2026-12-21"
  },
  "Intel": {
-  "n": 510,
-  "sig": "00cbe640cc65",
-  "checked": "2026-12-20",
-  "changed": "2026-12-20"
+  "n": 298,
+  "sig": "89299aaf9af1",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Dow": {
   "n": 175,
@@ -564,10 +564,10 @@
   "changed": "2026-12-19"
  },
  "Blue Origin": {
-  "n": 1917,
-  "sig": "439e7a3d658e",
-  "checked": "2026-11-30",
-  "changed": "2026-11-30"
+  "n": 202,
+  "sig": "685e11ef55a0",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "NVIDIA": {
   "n": 471,
@@ -588,10 +588,10 @@
   "changed": "2026-12-17"
  },
  "Curtiss-Wright": {
-  "n": 130,
-  "sig": "47483907ac86",
-  "checked": "2026-12-15",
-  "changed": "2026-12-15"
+  "n": 50,
+  "sig": "188b9dfc7b08",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Sierra Space": {
   "n": 78,
@@ -600,10 +600,10 @@
   "changed": "2026-12-17"
  },
  "Shield AI": {
-  "n": 728,
-  "sig": "90d57cab7f8a",
+  "n": 723,
+  "sig": "191cae3d27ff",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Apex Space": {
   "n": 138,
@@ -673,13 +673,13 @@
  },
  "Bosch USA": {
   "n": 2000,
-  "sig": "c339c306fc48",
+  "sig": "0a47bf1420ae",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Continental": {
-  "n": 542,
-  "sig": "f696b9c41ca6",
+  "n": 544,
+  "sig": "d5d841d7f936",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -696,8 +696,8 @@
   "changed": "2026-12-21"
  },
  "Avery Dennison": {
-  "n": 418,
-  "sig": "fa6a91728925",
+  "n": 421,
+  "sig": "ad6990ca31cf",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -708,8 +708,8 @@
   "changed": "2026-12-20"
  },
  "Cabot": {
-  "n": 68,
-  "sig": "2a8ca2774252",
+  "n": 69,
+  "sig": "54061053cc26",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -738,8 +738,8 @@
   "changed": "2026-12-16"
  },
  "Crown Holdings": {
-  "n": 275,
-  "sig": "eb2f0244cce6",
+  "n": 280,
+  "sig": "ca2f8c63a0e0",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -750,10 +750,10 @@
   "changed": "2026-12-19"
  },
  "Donaldson": {
-  "n": 172,
-  "sig": "70e10c1ef5ac",
-  "checked": "2026-12-20",
-  "changed": "2026-12-19"
+  "n": 167,
+  "sig": "a3c335f02f63",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Pentair": {
   "n": 91,
@@ -762,10 +762,10 @@
   "changed": "2026-12-19"
  },
  "Trojan Technologies": {
-  "n": 32,
-  "sig": "1924c81cc647",
-  "checked": "2026-12-19",
-  "changed": "2026-12-19"
+  "n": 25,
+  "sig": "9690be98c833",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Dover": {
   "n": 256,
@@ -780,10 +780,10 @@
   "changed": "2026-12-21"
  },
  "Graco": {
-  "n": 154,
-  "sig": "31da2f4f20a9",
-  "checked": "2026-12-20",
-  "changed": "2026-12-19"
+  "n": 156,
+  "sig": "db002a22b402",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Regal Rexnord": {
   "n": 620,
@@ -846,8 +846,8 @@
   "changed": "2026-12-19"
  },
  "Intuitive Surgical": {
-  "n": 834,
-  "sig": "c16b7c72f10e",
+  "n": 841,
+  "sig": "0a321c9bb79b",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -888,10 +888,10 @@
   "changed": "2026-12-19"
  },
  "Wolfspeed": {
-  "n": 195,
-  "sig": "6f853ce41b6b",
+  "n": 191,
+  "sig": "2a131340747d",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Western Digital": {
   "n": 369,
@@ -900,10 +900,10 @@
   "changed": "2026-12-21"
  },
  "Lawrence Livermore": {
-  "n": 196,
-  "sig": "2da6b360c5f6",
+  "n": 197,
+  "sig": "5d935a4af873",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "NREL (Golden CO)": {
   "n": 81,
@@ -930,10 +930,10 @@
   "changed": "2026-12-20"
  },
  "Ursa Major (Berthoud CO)": {
-  "n": 123,
-  "sig": "145475b97310",
+  "n": 120,
+  "sig": "467780f95a13",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "KBR": {
   "n": 252,
@@ -948,16 +948,16 @@
   "changed": "2026-12-21"
  },
  "Commonwealth Fusion Systems": {
-  "n": 142,
-  "sig": "fcd5bc9c0ba3",
+  "n": 140,
+  "sig": "ae805828ef72",
   "checked": "2026-12-21",
-  "changed": "2026-12-17"
+  "changed": "2026-12-21"
  },
  "TAE Technologies": {
-  "n": 13,
-  "sig": "11a0d51b64f1",
+  "n": 12,
+  "sig": "543f18312bb1",
   "checked": "2026-12-21",
-  "changed": "2026-12-16"
+  "changed": "2026-12-21"
  },
  "X-energy": {
   "n": 50,
@@ -984,14 +984,14 @@
   "changed": "2026-11-30"
  },
  "Protolabs": {
-  "n": 67,
-  "sig": "c8998843401d",
+  "n": 70,
+  "sig": "40f1a0ad575b",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Amazon": {
   "n": 590,
-  "sig": "e6b34da82af6",
+  "sig": "85449e003807",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1002,26 +1002,26 @@
   "changed": "2026-12-18"
  },
  "Mach Industries": {
-  "n": 198,
-  "sig": "f8a2b013e3c2",
+  "n": 200,
+  "sig": "eb60d1bb46d4",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Chaos Industries": {
-  "n": 181,
-  "sig": "0eb5b09c5c22",
+  "n": 180,
+  "sig": "f5dfb4c83b1f",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "HawkEye 360": {
-  "n": 33,
-  "sig": "1591fcc5fde9",
+  "n": 32,
+  "sig": "348f248cd292",
   "checked": "2026-12-21",
-  "changed": "2026-12-16"
+  "changed": "2026-12-21"
  },
  "Anduril": {
-  "n": 2644,
-  "sig": "e35ba13d142e",
+  "n": 2640,
+  "sig": "007fc58e65b9",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1032,10 +1032,10 @@
   "changed": "2026-12-18"
  },
  "Picogrid": {
-  "n": 27,
-  "sig": "5c33550669f3",
+  "n": 28,
+  "sig": "8290e473bd1e",
   "checked": "2026-12-21",
-  "changed": "2026-12-17"
+  "changed": "2026-12-21"
  },
  "Albedo": {
   "n": 13,
@@ -1074,8 +1074,8 @@
   "changed": "2026-12-17"
  },
  "Booz Allen Hamilton": {
-  "n": 515,
-  "sig": "252fdb2a5749",
+  "n": 249,
+  "sig": "dde3774653bb",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1104,8 +1104,8 @@
   "changed": "2026-12-19"
  },
  "Zipline": {
-  "n": 258,
-  "sig": "5e3f4e90be88",
+  "n": 257,
+  "sig": "267a83112d18",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1135,7 +1135,7 @@
  },
  "L3Harris": {
   "n": 2000,
-  "sig": "c12eff76eb51",
+  "sig": "b4f23e8d2063",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1146,8 +1146,8 @@
   "changed": "2026-12-16"
  },
  "Howmet": {
-  "n": 837,
-  "sig": "4e37c0191c70",
+  "n": 823,
+  "sig": "ee8d9bdf9787",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1159,7 +1159,7 @@
  },
  "Leonardo DRS": {
   "n": 41,
-  "sig": "d17603641621",
+  "sig": "09a2f06c173d",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1176,14 +1176,14 @@
   "changed": "2026-12-17"
  },
  "Ford": {
-  "n": 822,
-  "sig": "73cb351873f0",
+  "n": 818,
+  "sig": "e26a5cbaf620",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Hyundai": {
   "n": 50,
-  "sig": "c15a39a7c27e",
+  "sig": "cce5754bf833",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1194,22 +1194,22 @@
   "changed": "2026-12-17"
  },
  "Volvo Group North America": {
-  "n": 49,
-  "sig": "f9f07285b243",
+  "n": 50,
+  "sig": "a1508f0be019",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Harley-Davidson": {
   "n": 20,
-  "sig": "94964d10c896",
+  "sig": "38e74f6cd4d5",
   "checked": "2026-12-21",
-  "changed": "2026-12-20"
+  "changed": "2026-12-21"
  },
  "Lear": {
   "n": 28,
-  "sig": "4ede51bce124",
+  "sig": "f871d885c122",
   "checked": "2026-12-21",
-  "changed": "2026-12-20"
+  "changed": "2026-12-21"
  },
  "Tenneco": {
   "n": 25,
@@ -1230,8 +1230,8 @@
   "changed": "2026-12-16"
  },
  "Arkema": {
-  "n": 35,
-  "sig": "4452d321150f",
+  "n": 34,
+  "sig": "b31634699eff",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1243,7 +1243,7 @@
  },
  "Ball Corp": {
   "n": 23,
-  "sig": "5daa0306085a",
+  "sig": "e2928c0934d7",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1254,8 +1254,8 @@
   "changed": "2026-11-18"
  },
  "AGCO": {
-  "n": 45,
-  "sig": "736da38f323f",
+  "n": 46,
+  "sig": "aecb20a070d8",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1272,14 +1272,14 @@
   "changed": "2026-12-20"
  },
  "Lincoln Electric": {
-  "n": 43,
-  "sig": "d3b2d71c49da",
+  "n": 44,
+  "sig": "5a12cd5ac002",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Kennametal": {
   "n": 20,
-  "sig": "fc73129dd6e6",
+  "sig": "ddfbba1f6c56",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1290,20 +1290,20 @@
   "changed": "2026-12-21"
  },
  "Boston Scientific": {
-  "n": 51,
-  "sig": "f9c8ee091544",
+  "n": 55,
+  "sig": "513345ac4771",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Texas Instruments": {
-  "n": 788,
-  "sig": "94cd7e609741",
+  "n": 782,
+  "sig": "4cec909941e1",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Skyworks": {
-  "n": 31,
-  "sig": "0439ffa7d879",
+  "n": 32,
+  "sig": "06132c6073c2",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1314,16 +1314,16 @@
   "changed": "2026-11-15"
  },
  "onsemi": {
-  "n": 646,
-  "sig": "cd44c9e0d7d5",
+  "n": 650,
+  "sig": "6df0cb85c31f",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Oak Ridge": {
   "n": 22,
-  "sig": "c8729ca4b055",
+  "sig": "8fe0685b645a",
   "checked": "2026-12-21",
-  "changed": "2026-12-20"
+  "changed": "2026-12-21"
  },
  "Pacific Northwest": {
   "n": 80,
@@ -1350,14 +1350,14 @@
   "changed": "2026-12-13"
  },
  "Fluor": {
-  "n": 804,
-  "sig": "371e0964bccf",
+  "n": 806,
+  "sig": "7067e9ef741c",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Black and Veatch": {
   "n": 44,
-  "sig": "5dc325826261",
+  "sig": "615afc9df022",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1368,20 +1368,20 @@
   "changed": "2026-12-17"
  },
  "Terracon": {
-  "n": 1187,
-  "sig": "d01a41a673ae",
+  "n": 1199,
+  "sig": "07df85fcf349",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Westinghouse": {
-  "n": 51,
-  "sig": "b6187a792cb4",
+  "n": 50,
+  "sig": "902f1ebf6435",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Vestas": {
-  "n": 40,
-  "sig": "f91100bebc63",
+  "n": 38,
+  "sig": "8ebd2ed00d55",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1446,10 +1446,10 @@
   "changed": "2026-12-20"
  },
  "RPM International": {
-  "n": 65,
-  "sig": "57a6d37da612",
+  "n": 70,
+  "sig": "0f4a6d685d5c",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Chemours": {
   "n": 91,
@@ -1458,10 +1458,10 @@
   "changed": "2026-12-20"
  },
  "Kinetico": {
-  "n": 39,
-  "sig": "4d55aa9523e1",
+  "n": 40,
+  "sig": "c6b04df7dbba",
   "checked": "2026-12-21",
-  "changed": "2026-12-16"
+  "changed": "2026-12-21"
  },
  "Kemira": {
   "n": 18,
@@ -1476,8 +1476,8 @@
   "changed": "2026-12-16"
  },
  "BWX Technologies": {
-  "n": 34,
-  "sig": "3a5d9b3cac51",
+  "n": 37,
+  "sig": "5349ff7e7a7c",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1507,13 +1507,13 @@
  },
  "Terumo": {
   "n": 24,
-  "sig": "6c746ccfc33f",
+  "sig": "9d81ba04568e",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Olympus America": {
   "n": 20,
-  "sig": "4227a20b4255",
+  "sig": "06e31916da54",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1524,10 +1524,10 @@
   "changed": "2026-12-17"
  },
  "GE HealthCare": {
-  "n": 1100,
-  "sig": "b8401058967f",
-  "checked": "2026-11-30",
-  "changed": "2026-11-30"
+  "n": 176,
+  "sig": "6388edcf2044",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Insulet": {
   "n": 80,
@@ -1614,8 +1614,8 @@
   "changed": "2026-12-21"
  },
  "Under Armour": {
-  "n": 51,
-  "sig": "6e007d3a1876",
+  "n": 54,
+  "sig": "d7dd174ee95d",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1644,10 +1644,10 @@
   "changed": "2026-11-26"
  },
  "Peloton": {
-  "n": 50,
-  "sig": "c61a9ebfd451",
+  "n": 52,
+  "sig": "d011a4e3bb93",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Yeti": {
   "n": 49,
@@ -1656,16 +1656,16 @@
   "changed": "2026-12-19"
  },
  "Oura": {
-  "n": 97,
-  "sig": "291d849dfa0c",
+  "n": 96,
+  "sig": "1e2e1234cff0",
   "checked": "2026-12-21",
-  "changed": "2026-12-20"
+  "changed": "2026-12-21"
  },
  "Whoop": {
-  "n": 77,
-  "sig": "b67013837514",
+  "n": 74,
+  "sig": "3e822e745199",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Baker Hughes": {
   "n": 360,
@@ -1717,15 +1717,15 @@
  },
  "NextEra Energy": {
   "n": 47,
-  "sig": "62b980f2db3b",
+  "sig": "729b896f1348",
   "checked": "2026-12-21",
-  "changed": "2026-12-20"
+  "changed": "2026-12-21"
  },
  "Con Edison": {
-  "n": 63,
-  "sig": "618e90250de8",
+  "n": 62,
+  "sig": "1325328a1581",
   "checked": "2026-12-21",
-  "changed": "2026-12-20"
+  "changed": "2026-12-21"
  },
  "Ameren": {
   "n": 79,
@@ -1735,7 +1735,7 @@
  },
  "Entergy": {
   "n": 26,
-  "sig": "65ecf299517f",
+  "sig": "37bcf17a0a4b",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1758,10 +1758,10 @@
   "changed": "2026-11-30"
  },
  "A. O. Smith": {
-  "n": 16,
-  "sig": "0322cbeb2136",
+  "n": 17,
+  "sig": "de84d8ced538",
   "checked": "2026-12-21",
-  "changed": "2026-12-17"
+  "changed": "2026-12-21"
  },
  "Badger Meter": {
   "n": 53,
@@ -1782,8 +1782,8 @@
   "changed": "2026-11-30"
  },
  "Hubbell": {
-  "n": 37,
-  "sig": "5d180c17e517",
+  "n": 42,
+  "sig": "6ed9608fbbaf",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1794,8 +1794,8 @@
   "changed": "2026-12-18"
  },
  "AMETEK": {
-  "n": 44,
-  "sig": "c5233843ba0c",
+  "n": 47,
+  "sig": "a6e11d9f9299",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -1848,10 +1848,10 @@
   "changed": "2026-12-20"
  },
  "Hyster-Yale": {
-  "n": 30,
-  "sig": "8fcacefb391f",
-  "checked": "2026-12-19",
-  "changed": "2026-12-19"
+  "n": 38,
+  "sig": "24826af4ced6",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Generac": {
   "n": 134,
@@ -1860,10 +1860,10 @@
   "changed": "2026-12-19"
  },
  "Fortune Brands": {
-  "n": 159,
-  "sig": "6fa0b87d7653",
+  "n": 160,
+  "sig": "6c0b7f900fe7",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Skydweller": {
   "n": 5,
@@ -1872,10 +1872,10 @@
   "changed": "2026-11-17"
  },
  "CesiumAstro": {
-  "n": 493,
-  "sig": "64ef64c73f69",
+  "n": 494,
+  "sig": "6e844c368f4c",
   "checked": "2026-12-21",
-  "changed": "2026-12-20"
+  "changed": "2026-12-21"
  },
  "Zone 5 Technologies": {
   "n": 75,
@@ -1944,10 +1944,10 @@
   "changed": "2026-12-20"
  },
  "McKesson": {
-  "n": 243,
-  "sig": "6eeb03d8267d",
-  "checked": "2026-12-19",
-  "changed": "2026-12-19"
+  "n": 258,
+  "sig": "64f6cb7e921f",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Owens and Minor": {
   "n": 40,
@@ -1980,10 +1980,10 @@
   "changed": "2026-12-19"
  },
  "Natera": {
-  "n": 202,
-  "sig": "23e2793d1665",
+  "n": 203,
+  "sig": "61efeedaa0c5",
   "checked": "2026-12-21",
-  "changed": "2026-12-20"
+  "changed": "2026-12-21"
  },
  "Pacific Biosciences": {
   "n": 22,
@@ -2004,8 +2004,8 @@
   "changed": "2026-12-19"
  },
  "Merck": {
-  "n": 250,
-  "sig": "869007d865e3",
+  "n": 347,
+  "sig": "585affbefd5f",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -2017,7 +2017,7 @@
  },
  "AbbVie": {
   "n": 2000,
-  "sig": "383da0633024",
+  "sig": "006759bbc862",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -2088,10 +2088,10 @@
   "changed": "2026-12-16"
  },
  "Orthofix": {
-  "n": 22,
-  "sig": "b4d379578e81",
-  "checked": "2026-12-18",
-  "changed": "2026-12-18"
+  "n": 23,
+  "sig": "536e0787974e",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Cochlear Americas": {
   "n": 87,
@@ -2101,7 +2101,7 @@
  },
  "Dentsply Sirona": {
   "n": 36,
-  "sig": "bc7f035e3536",
+  "sig": "3f869b45c127",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -2124,16 +2124,16 @@
   "changed": "2026-12-19"
  },
  "Stantec": {
-  "n": 1611,
-  "sig": "dc6e01d23c5f",
+  "n": 1615,
+  "sig": "a0f91a40c375",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Michael Baker International": {
-  "n": 271,
-  "sig": "a228f6d47074",
+  "n": 273,
+  "sig": "f5db87613a87",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "Gannett Fleming": {
   "n": 241,
@@ -2148,10 +2148,10 @@
   "changed": "2026-12-15"
  },
  "Sundt Construction": {
-  "n": 102,
-  "sig": "e92b70c2c354",
+  "n": 99,
+  "sig": "520ad50ca11b",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Skanska USA": {
   "n": 347,
@@ -2166,8 +2166,8 @@
   "changed": "2026-12-20"
  },
  "Hensel Phelps": {
-  "n": 35,
-  "sig": "5eae909acbde",
+  "n": 36,
+  "sig": "9d5b22d537f8",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -2178,14 +2178,14 @@
   "changed": "2026-12-20"
  },
  "Holder Construction": {
-  "n": 294,
-  "sig": "5fe7000401a6",
+  "n": 295,
+  "sig": "cb41a09bbc4b",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "JE Dunn": {
-  "n": 37,
-  "sig": "871af1943b2a",
+  "n": 36,
+  "sig": "bd57277772ec",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -2232,10 +2232,10 @@
   "changed": "2026-12-16"
  },
  "Brown and Caldwell": {
-  "n": 146,
-  "sig": "1b88dd091b39",
+  "n": 142,
+  "sig": "3833714fd41e",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Union Pacific": {
   "n": 11,
@@ -2244,16 +2244,16 @@
   "changed": "2026-12-16"
  },
  "CSX": {
-  "n": 79,
-  "sig": "6d2fdd3bc185",
+  "n": 81,
+  "sig": "c612d50735da",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Norfolk Southern": {
-  "n": 18,
-  "sig": "967d552f512d",
+  "n": 21,
+  "sig": "df04076cebfd",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Martin Marietta": {
   "n": 155,
@@ -2263,7 +2263,7 @@
  },
  "Cemex USA": {
   "n": 43,
-  "sig": "245f197c976e",
+  "sig": "3af8a0474269",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -2281,13 +2281,13 @@
  },
  "Komatsu America": {
   "n": 35,
-  "sig": "e4bc14b7403d",
+  "sig": "8fda01e5a8de",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "AECOM": {
-  "n": 5972,
-  "sig": "4c21cf5d55a6",
+  "n": 6000,
+  "sig": "f21828ae40a0",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -2298,8 +2298,8 @@
   "changed": "2026-12-20"
  },
  "Vertiv": {
-  "n": 2397,
-  "sig": "0a955006dfc9",
+  "n": 2394,
+  "sig": "bcc456f8dae2",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -2310,16 +2310,16 @@
   "changed": "2026-12-17"
  },
  "Qualcomm": {
-  "n": 2224,
-  "sig": "0181d2dcdacd",
+  "n": 158,
+  "sig": "f1e66586626b",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Cisco": {
-  "n": 172,
-  "sig": "6788eba41fbe",
-  "checked": "2026-12-17",
-  "changed": "2026-12-17"
+  "n": 109,
+  "sig": "d48420a2f6d8",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Xcel Energy": {
   "n": 108,
@@ -2340,10 +2340,10 @@
   "changed": "2026-12-19"
  },
  "Clarios": {
-  "n": 93,
-  "sig": "62dbc21b6341",
-  "checked": "2026-12-19",
-  "changed": "2026-12-19"
+  "n": 203,
+  "sig": "73bec35ba8c7",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Thermo Fisher Scientific": {
   "n": 377,
@@ -2352,8 +2352,8 @@
   "changed": "2026-12-20"
  },
  "Trane": {
-  "n": 1232,
-  "sig": "35e86080274d",
+  "n": 1233,
+  "sig": "60af03a15819",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -2388,10 +2388,10 @@
   "changed": "2026-11-28"
  },
  "GlobalFoundries": {
-  "n": 191,
-  "sig": "ab7cbbabfb69",
-  "checked": "2026-12-18",
-  "changed": "2026-12-18"
+  "n": 144,
+  "sig": "4ba50a3984c2",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Eversource": {
   "n": 137,
@@ -2412,8 +2412,8 @@
   "changed": "2026-12-19"
  },
  "AES": {
-  "n": 117,
-  "sig": "05bd590ad633",
+  "n": 78,
+  "sig": "736ac6381eaa",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -2436,16 +2436,16 @@
   "changed": "2026-11-16"
  },
  "ONEOK": {
-  "n": 54,
-  "sig": "a12db17d00c3",
-  "checked": "2026-12-19",
-  "changed": "2026-12-19"
+  "n": 100,
+  "sig": "7cd6d46bb0aa",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Devon Energy": {
-  "n": 42,
-  "sig": "51fee9a0c968",
+  "n": 41,
+  "sig": "67fd9096f97d",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "Expand Energy": {
   "n": 8,
@@ -2455,9 +2455,9 @@
  },
  "Venture Global": {
   "n": 253,
-  "sig": "a3f671d67143",
+  "sig": "2ab230f8762b",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Pattern Energy": {
   "n": 49,
@@ -2466,14 +2466,14 @@
   "changed": "2026-12-16"
  },
  "Nexamp": {
-  "n": 25,
-  "sig": "400195892488",
+  "n": 24,
+  "sig": "41a28ac2b55a",
   "checked": "2026-12-21",
-  "changed": "2026-12-17"
+  "changed": "2026-12-21"
  },
  "Salt River Project": {
-  "n": 6,
-  "sig": "b7af1feccdcf",
+  "n": 8,
+  "sig": "3f7adf0405f0",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -2485,15 +2485,15 @@
  },
  "Turner & Townsend": {
   "n": 3500,
-  "sig": "6f82ec88764b",
+  "sig": "6eb2958e2585",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "J.S. Held": {
-  "n": 101,
-  "sig": "85124956cbc0",
+  "n": 105,
+  "sig": "ef1bbb527ddc",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "SPC Construction": {
   "n": 11,
@@ -2526,10 +2526,10 @@
   "changed": "2026-12-18"
  },
  "Hadrian": {
-  "n": 191,
-  "sig": "cf621a794ef2",
+  "n": 189,
+  "sig": "217e76d6a5c2",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Planet Labs": {
   "n": 125,
@@ -2538,16 +2538,16 @@
   "changed": "2026-12-21"
  },
  "Karman Space & Defense": {
-  "n": 286,
-  "sig": "38f54dc26437",
+  "n": 283,
+  "sig": "4c17e73c5c16",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Voyager Technologies": {
-  "n": 212,
-  "sig": "69f8b69ec579",
+  "n": 215,
+  "sig": "99abc43c5cd9",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "Starfish Space": {
   "n": 14,
@@ -2562,16 +2562,16 @@
   "changed": "2026-12-18"
  },
  "Elveo": {
-  "n": 25,
-  "sig": "edc48d835e87",
+  "n": 28,
+  "sig": "f4fff44acb6d",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "ENSCO": {
   "n": 48,
-  "sig": "e88ba054cc78",
+  "sig": "8e8e554bc428",
   "checked": "2026-12-21",
-  "changed": "2026-12-17"
+  "changed": "2026-12-21"
  },
  "Skyryse": {
   "n": 26,
@@ -2580,10 +2580,10 @@
   "changed": "2026-12-16"
  },
  "Stratolaunch": {
-  "n": 87,
-  "sig": "261c7dbd5658",
+  "n": 88,
+  "sig": "a648e7fd5841",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "Kaiser Aluminum": {
   "n": 3,
@@ -2604,10 +2604,10 @@
   "changed": "2026-11-16"
  },
  "Wing": {
-  "n": 41,
-  "sig": "c6aebf7a1f71",
+  "n": 42,
+  "sig": "5f4c13a763be",
   "checked": "2026-12-21",
-  "changed": "2026-12-17"
+  "changed": "2026-12-21"
  },
  "Plexus": {
   "n": 2,
@@ -2622,10 +2622,10 @@
   "changed": "2026-12-17"
  },
  "Pivotal": {
-  "n": 41,
-  "sig": "16495847c28b",
+  "n": 40,
+  "sig": "59100165ba97",
   "checked": "2026-12-21",
-  "changed": "2026-12-17"
+  "changed": "2026-12-21"
  },
  "Pyka": {
   "n": 17,
@@ -2688,16 +2688,16 @@
   "changed": "2026-12-18"
  },
  "Konecranes": {
-  "n": 395,
-  "sig": "091b48c8394a",
+  "n": 401,
+  "sig": "fd17814316be",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "CaptiveAire": {
-  "n": 103,
-  "sig": "62f3c7333d46",
+  "n": 105,
+  "sig": "f5d7d508ea25",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Vantor": {
   "n": 70,
@@ -2712,10 +2712,10 @@
   "changed": "2026-11-16"
  },
  "AAON": {
-  "n": 207,
-  "sig": "81f150797427",
+  "n": 206,
+  "sig": "f2c4c7be9215",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Lennox": {
   "n": 373,
@@ -2736,8 +2736,8 @@
   "changed": "2026-12-21"
  },
  "Wabtec": {
-  "n": 659,
-  "sig": "bf5dc1521fc7",
+  "n": 663,
+  "sig": "0716ae61e322",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
@@ -2755,9 +2755,9 @@
  },
  "Simpson Gumpertz & Heger": {
   "n": 106,
-  "sig": "f7f461353431",
+  "sig": "baf252f75a4f",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "Stanley Consultants": {
   "n": 79,
@@ -2778,10 +2778,10 @@
   "changed": "2026-12-16"
  },
  "KPFF": {
-  "n": 151,
-  "sig": "3e9e21701090",
+  "n": 139,
+  "sig": "12d709258a2b",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "Sargent & Lundy": {
   "n": 400,
@@ -2790,10 +2790,10 @@
   "changed": "2026-12-16"
  },
  "Merit Medical": {
-  "n": 88,
-  "sig": "2bd7e6b988b2",
+  "n": 89,
+  "sig": "410c2c12c415",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "VHB": {
   "n": 148,
@@ -2802,28 +2802,28 @@
   "changed": "2026-12-16"
  },
  "Repligen": {
-  "n": 85,
-  "sig": "7f76f1dea034",
+  "n": 87,
+  "sig": "5668a3e52ec2",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "AtriCure": {
   "n": 56,
-  "sig": "d742e8f3add2",
+  "sig": "dc54f9f01cdd",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "ASM": {
   "n": 546,
-  "sig": "5b4268b8b3f2",
+  "sig": "273f1f8d1b4f",
   "checked": "2026-12-21",
   "changed": "2026-12-21"
  },
  "Accuray": {
-  "n": 32,
-  "sig": "8be11487ef51",
-  "checked": "2026-12-20",
-  "changed": "2026-12-19"
+  "n": 35,
+  "sig": "2dc035c4c1ad",
+  "checked": "2026-12-21",
+  "changed": "2026-12-21"
  },
  "Walter P Moore": {
   "n": 251,
@@ -2832,10 +2832,10 @@
   "changed": "2026-12-17"
  },
  "RES": {
-  "n": 33,
-  "sig": "6005031671e3",
+  "n": 32,
+  "sig": "380050c0c1c4",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "QuidelOrtho": {
   "n": 16,
@@ -2911,9 +2911,9 @@
  },
  "Carlisle": {
   "n": 231,
-  "sig": "5803625d4f11",
+  "sig": "376f367b228e",
   "checked": "2026-12-21",
-  "changed": "2026-12-19"
+  "changed": "2026-12-21"
  },
  "Farnsworth Group": {
   "n": 165,
@@ -2928,10 +2928,10 @@
   "changed": "2026-12-19"
  },
  "Xcimer Energy": {
-  "n": 89,
-  "sig": "8d8598843fd0",
+  "n": 90,
+  "sig": "002600763347",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  },
  "ITT": {
   "n": 138,
@@ -2952,9 +2952,9 @@
   "changed": "2026-12-21"
  },
  "DLR Group": {
-  "n": 139,
-  "sig": "813a3d3dac56",
+  "n": 128,
+  "sig": "ab2fb4e1376c",
   "checked": "2026-12-21",
-  "changed": "2026-12-18"
+  "changed": "2026-12-21"
  }
 }
