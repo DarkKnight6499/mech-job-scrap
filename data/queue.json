@@ -5667,7 +5667,7 @@
   "state": "new",
   "first_run": true,
   "last_seen_live": "2026-12-21",
-  "miss_count": 2,
+  "miss_count": 3,
   "closed_on": null,
   "closed_reason": null,
   "repost_count": 0,
@@ -5706,7 +5706,7 @@
   "state": "new",
   "first_run": true,
   "last_seen_live": "2026-12-21",
-  "miss_count": 2,
+  "miss_count": 3,
   "closed_on": null,
   "closed_reason": null,
   "repost_count": 0,
@@ -6505,7 +6505,7 @@
   ],
   "state": "auto_blocked",
   "first_run": true,
-  "last_seen_live": "2026-12-20",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -6582,7 +6582,7 @@
   ],
   "state": "auto_blocked",
   "first_run": true,
-  "last_seen_live": "2026-12-20",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -15693,7 +15693,7 @@
   "state": "new",
   "first_run": true,
   "last_seen_live": "2026-12-22",
-  "miss_count": 1,
+  "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
   "repost_count": 2,
@@ -15796,7 +15796,7 @@
   "state": "new",
   "first_run": true,
   "last_seen_live": "2026-12-22",
-  "miss_count": 0,
+  "miss_count": 1,
   "closed_on": null,
   "closed_reason": null,
   "repost_count": 2,
@@ -18820,7 +18820,7 @@
   ],
   "state": "new",
   "first_run": true,
-  "last_seen_live": "2026-12-21",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -31685,7 +31685,7 @@
   "state": "new",
   "first_run": false,
   "last_seen_live": "2026-12-21",
-  "miss_count": 2,
+  "miss_count": 3,
   "closed_on": null,
   "closed_reason": null,
   "repost_count": 1,
@@ -31723,7 +31723,7 @@
   "state": "new",
   "first_run": false,
   "last_seen_live": "2026-12-21",
-  "miss_count": 2,
+  "miss_count": 3,
   "closed_on": null,
   "closed_reason": null,
   "repost_count": 0,
@@ -32942,7 +32942,7 @@
   "state": "new",
   "first_run": false,
   "last_seen_live": "2026-12-21",
-  "miss_count": 2,
+  "miss_count": 3,
   "closed_on": null,
   "closed_reason": null,
   "repost_count": 0,
@@ -37139,7 +37139,7 @@
   "state": "new",
   "first_run": false,
   "last_seen_live": "2026-12-22",
-  "miss_count": 1,
+  "miss_count": 2,
   "closed_on": null,
   "closed_reason": null,
   "repost_count": 0,
@@ -44480,7 +44480,7 @@
   "state": "new",
   "first_run": false,
   "last_seen_live": "2026-12-22",
-  "miss_count": 1,
+  "miss_count": 2,
   "closed_on": null,
   "closed_reason": null,
   "repost_count": 1,
@@ -52201,7 +52201,7 @@
   "kw_hits": [],
   "state": "new",
   "first_run": true,
-  "last_seen_live": "2026-12-19",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -54409,7 +54409,7 @@
   ],
   "state": "auto_blocked",
   "first_run": true,
-  "last_seen_live": "2026-12-20",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -54560,7 +54560,7 @@
   ],
   "state": "auto_blocked",
   "first_run": true,
-  "last_seen_live": "2026-12-20",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -54596,7 +54596,7 @@
   ],
   "state": "auto_blocked",
   "first_run": true,
-  "last_seen_live": "2026-12-20",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -59670,7 +59670,7 @@
   "state": "new",
   "first_run": false,
   "last_seen_live": "2026-12-22",
-  "miss_count": 1,
+  "miss_count": 2,
   "closed_on": null,
   "closed_reason": null,
   "repost_count": 0,
@@ -59709,7 +59709,7 @@
   "state": "new",
   "first_run": false,
   "last_seen_live": "2026-12-21",
-  "miss_count": 4,
+  "miss_count": 5,
   "closed_on": null,
   "closed_reason": null,
   "repost_count": 0,
@@ -65570,7 +65570,7 @@
   "state": "new",
   "first_run": false,
   "last_seen_live": "2026-12-22",
-  "miss_count": 1,
+  "miss_count": 2,
   "closed_on": null,
   "closed_reason": null,
   "repost_count": 0,
@@ -68540,7 +68540,7 @@
   ],
   "state": "auto_blocked",
   "first_run": false,
-  "last_seen_live": "2026-12-20",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -68766,7 +68766,7 @@
   ],
   "state": "auto_blocked",
   "first_run": false,
-  "last_seen_live": "2026-12-20",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -68802,7 +68802,7 @@
   "kw_hits": [],
   "state": "new",
   "first_run": true,
-  "last_seen_live": "2026-12-20",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -69402,7 +69402,7 @@
   ],
   "state": "new",
   "first_run": false,
-  "last_seen_live": "2026-12-18",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -69438,7 +69438,7 @@
   ],
   "state": "new",
   "first_run": false,
-  "last_seen_live": "2026-12-18",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -69593,7 +69593,7 @@
   ],
   "state": "new",
   "first_run": false,
-  "last_seen_live": "2026-12-18",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -69745,7 +69745,7 @@
   ],
   "state": "auto_blocked",
   "first_run": false,
-  "last_seen_live": "2026-12-19",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -70271,7 +70271,7 @@
   ],
   "state": "auto_blocked",
   "first_run": false,
-  "last_seen_live": "2026-12-20",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -71298,7 +71298,7 @@
   ],
   "state": "auto_blocked",
   "first_run": false,
-  "last_seen_live": "2026-12-19",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -71336,7 +71336,7 @@
   ],
   "state": "auto_blocked",
   "first_run": false,
-  "last_seen_live": "2026-12-19",
+  "last_seen_live": "2026-12-22",
   "miss_count": 0,
   "closed_on": null,
   "closed_reason": null,
@@ -73375,7 +73375,7 @@
   "lineage_first_seen": "2026-12-21",
   "ghost_status": "Unclear",
   "ghost_evidence": "",
-  "alert_pending": true,
+  "alert_pending": false,
   "alert_attempts": 3,
   "enrich_attempts": 1,
   "enrich_next": "2026-12-22"
@@ -73449,7 +73449,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Cabot:/job/Billerica-MA/Undergraduate-Intern---Battery-Materials_R26_001213-1",
@@ -73521,7 +73521,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Leonardo DRS:1460436300",
@@ -73555,7 +73555,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "GE HealthCare:/job/Florence-SC-USA/Advanced-Manufacturing-Engineering-Intern-Co-op_R4051481-1",
@@ -73592,7 +73592,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2,
+  "alert_attempts": 3,
   "enrich_attempts": 2,
   "enrich_next": "2026-12-23"
  },
@@ -73630,7 +73630,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Stantec:1009463",
@@ -73666,7 +73666,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Cisco:/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867",
@@ -73702,7 +73702,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2,
+  "alert_attempts": 3,
   "enrich_attempts": 1,
   "enrich_next": "2026-12-22"
  },
@@ -73738,7 +73738,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Salt River Project:1460446800",
@@ -73772,7 +73772,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Lucid Motors:5290811007",
@@ -73810,7 +73810,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Baxter:/job/Batesville-Indiana/Intern---Manufacturing_JR-215374-1",
@@ -73850,7 +73850,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Baxter:/job/Round-Lake-Illinois/Intern---R-D_JR-214487-1",
@@ -73887,7 +73887,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2,
+  "alert_attempts": 3,
   "enrich_attempts": 1,
   "enrich_next": "2026-12-23"
  },
@@ -73926,7 +73926,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Micron:/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---SHPE_JR114740",
@@ -73968,7 +73968,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2,
+  "alert_attempts": 3,
   "enrich_attempts": 1,
   "enrich_next": "2026-12-23"
  },
@@ -74012,7 +74012,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2,
+  "alert_attempts": 3,
   "enrich_attempts": 1,
   "enrich_next": "2026-12-23"
  },
@@ -74054,7 +74054,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Micron:/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---VMEC_JR116715",
@@ -74096,7 +74096,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2,
+  "alert_attempts": 3,
   "enrich_attempts": 1,
   "enrich_next": "2026-12-23"
  },
@@ -74140,7 +74140,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2,
+  "alert_attempts": 3,
   "enrich_attempts": 1,
   "enrich_next": "2026-12-23"
  },
@@ -74182,7 +74182,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Bloom Energy:/job/Newark-Delaware/Manufacturing-Industrial-Engineering-Intern_JR-25783",
@@ -74219,7 +74219,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Bloom Energy:/job/San-Jose-California/Controls-Engineering-Intern_JR-25650",
@@ -74260,7 +74260,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Bloom Energy:/job/San-Jose-California/Structural-Analysis--FEA--Intern--Modeling_JR-25463",
@@ -74299,7 +74299,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Bloom Energy:/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25788",
@@ -74337,7 +74337,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Bloom Energy:/job/Newark-Delaware/Manufacturing-Engineering-Intern_JR-25789",
@@ -74374,7 +74374,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Bloom Energy:/job/San-Jose-California/Fuel-Cell-Stack-Reliability-Intern_JR-25611",
@@ -74412,7 +74412,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Bloom Energy:/job/San-Jose-California/Controls-Engineering-Intern_JR-25629",
@@ -74451,7 +74451,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Bloom Energy:/job/San-Jose-California/Manufacturing-Engineer-Intern_JR-25647",
@@ -74487,7 +74487,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Bloom Energy:/job/San-Jose-California/Program-Management-Intern_JR-25722",
@@ -74523,7 +74523,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Bloom Energy:/job/San-Jose-California/Mechanical-Engineering-Intern_JR-25813",
@@ -74561,7 +74561,7 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "alert_pending": true,
-  "alert_attempts": 2
+  "alert_attempts": 3
  },
  {
   "id": "Parsons:/job/US---AL-Huntsville/Missile-Guidance---Control-Systems-Intern--Summer-2027-_R189305",
@@ -74973,5 +74973,41 @@
   "ghost_status": "Unclear",
   "ghost_evidence": "",
   "origin": "recall"
+ },
+ {
+  "id": "Leidos:/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701",
+  "company": "Leidos",
+  "role": "Missile Systems Engineer Intern",
+  "location": "Huntsville, AL",
+  "link": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701",
+  "posted": "2026-12-21",
+  "posted_source": "approx",
+  "posted_reverified": false,
+  "description_status": "failed",
+  "site": "External",
+  "source": "job-scout",
+  "first_seen": "2026-12-22",
+  "sponsorship_status": "Unclear",
+  "sponsorship_evidence": "Description unavailable; not checked.",
+  "salary": "Unclear",
+  "salary_evidence": "",
+  "kw_hits": [],
+  "state": "new",
+  "first_run": false,
+  "last_seen_live": "2026-12-22",
+  "miss_count": 0,
+  "closed_on": null,
+  "closed_reason": null,
+  "repost_count": 0,
+  "repost_of": null,
+  "reposted_on": null,
+  "lineage_root": "Leidos:/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701",
+  "lineage_first_seen": "2026-12-22",
+  "ghost_status": "Unclear",
+  "ghost_evidence": "",
+  "alert_pending": true,
+  "alert_attempts": 1,
+  "enrich_attempts": 1,
+  "enrich_next": "2026-12-23"
  }
 ]
