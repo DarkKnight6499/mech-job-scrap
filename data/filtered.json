@@ -7494,10 +7494,6 @@
    ],
    "n": 18
   },
-  "Williams Companies": {
-   "rows": [],
-   "n": 0
-  },
   "Tyson Foods": {
    "rows": [
     [
@@ -12333,10 +12329,6 @@
    ],
    "n": 4
   },
-  "Devon Energy": {
-   "rows": [],
-   "n": 0
-  },
   "Accuray": {
    "rows": [],
    "n": 0
@@ -12401,87 +12393,6 @@
    "rows": [],
    "n": 0
   },
-  "Merit Medical": {
-   "rows": [],
-   "n": 0
-  },
-  "Graco": {
-   "rows": [
-    [
-     "/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
-     "Environment, Health and Safety (EHS) Data Analytics Intern",
-     "Dayton, Minnesota, USA (French Lake)",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
-     "title_exclude",
-     "analytics intern",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
-     "Engineering Technician Intern",
-     "Dayton, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-12-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
-     "Electrical Engineering Intern",
-     "Dexter, Michigan, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
-     "Manufacturing Engineering Co-op (January - August 2027)",
-     "Dayton, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
-     "title_exclude",
-     "january",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
-     "Manufacturing Engineering Co-op (January - August 2027)",
-     "Rogers, Minnesota, USA (David Koch Center)",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
-     "title_exclude",
-     "january",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
-     "Manufacturing Engineering Co-Op (January - August 2027)",
-     "Anoka, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
-     "title_exclude",
-     "january",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 6
-  },
   "Firefly Aerospace": {
    "rows": [
     [
@@ -12527,9 +12438,1124 @@
    "rows": [],
    "n": 0
   },
-  "Torch Technologies": {
+  "Astra": {
    "rows": [],
    "n": 0
+  },
+  "Skydio": {
+   "rows": [
+    [
+     "f1a72f5b-6157-47c1-8de9-379a32c7419f",
+     "PhD Autonomy Engineer Intern - Deep Learning / Computer Vision, 2027",
+     "San Mateo, California, United States",
+     "https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f",
+     "description_exclude",
+     "phd-only title",
+     {
+      "posted": "2026-10-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "2282be30-b1b5-41d5-b0b3-d72215338639",
+     "Wireless Software Engineer Intern - Summer 2027",
+     "San Mateo, California, United States",
+     "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-12-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "79fdda46-4ff5-42c7-b208-55f2084cdb8c",
+     "Software Engineer Intern - Summer 2027",
+     "San Mateo, California, United States",
+     "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-10-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1ac972b1-8094-4765-8869-63e1c4d50dea",
+     "Wireless Hardware Engineer Intern - Summer 2027",
+     "San Mateo, California, United States",
+     "https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea",
+     "title_exclude_unless",
+     "hardware",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8a237302-3fe8-4403-b32b-7690f333ba52",
+     "Mobile Software Engineer Intern - Summer 2027",
+     "San Mateo, California, United States",
+     "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-10-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
+     "Frontend Software Engineer Intern",
+     "San Mateo, California, United States",
+     "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
+     "title_exclude_unless",
+     "frontend",
+     {
+      "posted": "2026-10-22",
+      "first_seen": ""
+     }
+    ],
+    [
+     "fe26fdf8-15b2-44e6-8e43-ace13431453c",
+     "PhD Autonomy Engineer Intern, 2027",
+     "San Mateo, California, United States",
+     "https://jobs.ashbyhq.com/skydio/fe26fdf8-15b2-44e6-8e43-ace13431453c",
+     "description_exclude",
+     "phd-only title",
+     {
+      "posted": "2026-10-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "57336f0f-a8ed-4ede-b6da-d399e5335fe4",
+     "Electrical Engineer Intern",
+     "San Mateo, California, United States",
+     "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-10-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "add7fd86-78e6-483e-98cd-cdfc1029fded",
+     "Hardware In Loop (HIL) Software Engineer Intern - Winter 2027",
+     "San Mateo, California, United States",
+     "https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded",
+     "title_exclude",
+     "winter 2027",
+     {
+      "posted": "2026-11-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "c85af510-9fe4-4167-a914-c3ab344bef03",
+     "Middleware Software Engineer Intern - Summer 2027",
+     "San Mateo, California, United States",
+     "https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-10",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 10
+  },
+  "Hyliion": {
+   "rows": [],
+   "n": 0
+  },
+  "Neuralink": {
+   "rows": [
+    [
+     "7565469003",
+     "Analog and Mixed-Signal IC Design Engineer Intern ",
+     "South San Francisco, California, United States",
+     "https://boards.greenhouse.io/neuralink/jobs/7565469003?gh_jid=7565469003",
+     "title_exclude_unless",
+     "analog",
+     {
+      "posted": "2026-02-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "7090489003",
+     "Digital IC Design Engineer Intern",
+     "South San Francisco, California, United States",
+     "https://boards.greenhouse.io/neuralink/jobs/7090489003?gh_jid=7090489003",
+     "title_exclude_unless",
+     "digital ic",
+     {
+      "posted": "2025-10-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "7702527003",
+     "Electrical Engineer Intern, Implant Embedded Systems",
+     "Austin, Texas, United States; South San Francisco, California, United States",
+     "https://boards.greenhouse.io/neuralink/jobs/7702527003?gh_jid=7702527003",
+     "title_exclude_unless",
+     "embedded",
+     {
+      "posted": "2026-04-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "6607398003",
+     "Electrical Engineer Intern, Robotics and Surgery Engineering",
+     "South San Francisco, California, United States",
+     "https://boards.greenhouse.io/neuralink/jobs/6607398003?gh_jid=6607398003",
+     "title_exclude_unless",
+     "electrical engineer",
+     {
+      "posted": "2025-06-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8197808003",
+     "Electrical Test Engineer Intern",
+     "South San Francisco, California, United States",
+     "https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "6283663003",
+     "Embedded Software Engineer Intern, Implant Embedded Systems",
+     "Austin, Texas, United States; South San Francisco, California, United States",
+     "https://boards.greenhouse.io/neuralink/jobs/6283663003?gh_jid=6283663003",
+     "title_exclude_unless",
+     "embedded",
+     {
+      "posted": "2024-11-26",
+      "first_seen": ""
+     }
+    ],
+    [
+     "6648992003",
+     "Firmware Engineer Intern, Robotics and Surgery Engineering",
+     "South San Francisco, California, United States",
+     "https://boards.greenhouse.io/neuralink/jobs/6648992003?gh_jid=6648992003",
+     "title_exclude",
+     "firmware engineer",
+     {
+      "posted": "2025-07-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "6594261003",
+     "Machine Learning Engineer Intern",
+     "Austin, Texas, United States; South San Francisco, California, United States",
+     "https://boards.greenhouse.io/neuralink/jobs/6594261003?gh_jid=6594261003",
+     "title_exclude",
+     "machine learning",
+     {
+      "posted": "2025-05-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "6594422003",
+     "Software Engineer Intern, BCI Applications",
+     "Austin, Texas, United States; South San Francisco, California, United States",
+     "https://boards.greenhouse.io/neuralink/jobs/6594422003?gh_jid=6594422003",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2025-05-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "6569018003",
+     "Software Engineer Intern, Implant",
+     "Austin, Texas, United States; South San Francisco, California, United States",
+     "https://boards.greenhouse.io/neuralink/jobs/6569018003?gh_jid=6569018003",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2025-05-07",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5469298003",
+     "Software Engineer Intern, Infrastructure",
+     "South San Francisco, California, United States",
+     "https://boards.greenhouse.io/neuralink/jobs/5469298003?gh_jid=5469298003",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2024-06-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "6083322003",
+     "Software Engineer Intern, Internal Apps",
+     "Austin, Texas, United States; South San Francisco, California, United States",
+     "https://boards.greenhouse.io/neuralink/jobs/6083322003?gh_jid=6083322003",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2024-12-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5469305003",
+     "Software Engineer Intern, Robotics",
+     "Austin, Texas, United States; South San Francisco, California, United States",
+     "https://boards.greenhouse.io/neuralink/jobs/5469305003?gh_jid=5469305003",
+     "title_exclude_unless",
+     "software engineer",
+     {
+      "posted": "2025-01-14",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 13
+  },
+  "Via Separations": {
+   "rows": [],
+   "n": 0
+  },
+  "Momentus": {
+   "rows": [],
+   "n": 0
+  },
+  "Diligent Robotics": {
+   "rows": [],
+   "n": 0
+  },
+  "Torc Robotics": {
+   "rows": [],
+   "n": 0
+  },
+  "Brimstone": {
+   "rows": [],
+   "n": 0
+  },
+  "Oklo": {
+   "rows": [],
+   "n": 0
+  },
+  "Apex Space": {
+   "rows": [],
+   "n": 0
+  },
+  "Donaldson": {
+   "rows": [],
+   "n": 0
+  },
+  "Intuitive Surgical": {
+   "rows": [
+    [
+     "744000168572679",
+     "Computer Vision Software Engineering Intern",
+     "Sunnyvale, CA, us",
+     "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-12-22",
+      "first_seen": ""
+     }
+    ],
+    [
+     "744000167342199",
+     "Manufacturing Software Engineering Intern",
+     "Sunnyvale, CA, us",
+     "https://jobs.smartrecruiters.com/Intuitive/744000167342199",
+     "title_exclude",
+     "manufacturing software",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "744000163546809",
+     "Product Management MBA Intern",
+     "Sunnyvale, CA, us",
+     "https://jobs.smartrecruiters.com/Intuitive/744000163546809",
+     "title_exclude",
+     "product management mba",
+     {
+      "posted": "2026-11-24",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
+  "Neros": {
+   "rows": [],
+   "n": 0
+  },
+  "Mach Industries": {
+   "rows": [
+    [
+     "4397035009",
+     "Spring 2027 Engineering Internship",
+     "Huntington Beach, California, United States; San Francisco, California, United States; San Luis Obispo, California, United States; Victorville, California, United States",
+     "https://job-boards.greenhouse.io/machindustries/jobs/4397035009",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-09-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4420623009",
+     "Summer 2027 Engineering Internship, Electrical",
+     "Huntington Beach, California, United States; San Francisco, California, United States",
+     "https://job-boards.greenhouse.io/machindustries/jobs/4420623009",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4420626009",
+     "Summer 2027 Engineering Internship, Software/GNC",
+     "Huntington Beach, California, United States; San Francisco, California, United States",
+     "https://job-boards.greenhouse.io/machindustries/jobs/4420626009",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-09-25",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
+  "Picogrid": {
+   "rows": [],
+   "n": 0
+  },
+  "Huntington Ingalls": {
+   "rows": [
+    [
+     "1330996900",
+     "MECHANICAL ENGINEER SKILLBRIDGE INTERN (PLANT OPERATIONS",
+     "Newport News, Virginia, United States",
+     "https://careers.huntingtoningalls.com/job/Newport-News-MECHANICAL-ENGINEER-SKILLBRIDGE-INTERN-%28PLANT-OPERATIONS-Virg/1330996900/",
+     "title_exclude",
+     "skillbridge",
+     {
+      "posted": "2026-12-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1314827300",
+     "PROJECT MANAGEMENT ANALYST SKILLBRIDGE INTERN",
+     "Newport News, Virginia, United States",
+     "https://careers.huntingtoningalls.com/job/Newport-News-PROJECT-MANAGEMENT-ANALYST-SKILLBRIDGE-INTERN-Virg/1314827300/",
+     "title_exclude",
+     "skillbridge",
+     {
+      "posted": "2026-12-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1430056400",
+     "2027 COLLEGE SUMMER INTERN - INFRASTRUCTURE & SUSTAINABILITY",
+     "Pascagoula, Mississippi, United States",
+     "https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-INFRASTRUCTURE-&-SUSTAINABILITY-Miss/1430056400/",
+     "title_exclude_unless",
+     "infrastructure & sustainability",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1330996400",
+     "STRUCTURAL/CIVIL ENGINEER SKILLBRIDGE INTERN(PLANT OPERATIONS",
+     "Newport News, Virginia, United States",
+     "https://careers.huntingtoningalls.com/job/Newport-News-STRUCTURALCIVIL-ENGINEER-SKILLBRIDGE-INTERN%28PLANT-OPERATIONS-Virg/1330996400/",
+     "title_exclude",
+     "skillbridge",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1330996500",
+     "ELECTRICAL ENGINEER SKILLBRIDGE INTERN(PLANT OPERATIONS",
+     "Newport News, Virginia, United States",
+     "https://careers.huntingtoningalls.com/job/Newport-News-ELECTRICAL-ENGINEER-SKILLBRIDGE-INTERN%28PLANT-OPERATIONS-Virg/1330996500/",
+     "title_exclude",
+     "skillbridge",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1330995100",
+     "ENGINEERING TECH SKILLBRIDGE INTERN",
+     "Newport News, Virginia, United States",
+     "https://careers.huntingtoningalls.com/job/Newport-News-ENGINEERING-TECH-SKILLBRIDGE-INTERN-Virg/1330995100/",
+     "title_exclude",
+     "skillbridge",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 6
+  },
+  "Volvo Group North America": {
+   "rows": [],
+   "n": 0
+  },
+  "Harley-Davidson": {
+   "rows": [],
+   "n": 0
+  },
+  "Lincoln Electric": {
+   "rows": [
+    [
+     "1449588133",
+     "Engineering Fall 2027 Co-op (Euclid, OH)",
+     "Cleveland, OH, US, 44117",
+     "https://jobs.lincolnelectric.com/job/Cleveland-Engineering-Fall-2027-Co-op-%28Euclid%2C-OH%29-OH-44117/1449588133/",
+     "title_exclude",
+     "fall 2027",
+     {
+      "posted": "2026-12-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1428830533",
+     "Electrical Engineering Summer 2027 Internship (Michigan City, IN)",
+     "Michigan City, IN, US, 46360",
+     "https://jobs.lincolnelectric.com/job/Michigan-City-Electrical-Engineering-Summer-2027-Internship-%28Michigan-City%2C-IN%29-IN-46360/1428830533/",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1428892333",
+     "Technical Sales Summer 2027 Internship (U.S.)",
+     "Houston, TX, US, 77086",
+     "https://jobs.lincolnelectric.com/job/Houston-Technical-Sales-Summer-2027-Internship-%28U_S_%29-TX-77086/1428892333/",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "2026-12-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1468780833",
+     "Technical Sales Fall 2027 Co-op (Houston, Tx)",
+     "Houston, TX, US, 77086",
+     "https://jobs.lincolnelectric.com/job/Houston-Technical-Sales-Fall-2027-Co-op-%28Houston%2C-Tx%29-TX-77086/1468780833/",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "2026-12-22",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 4
+  },
+  "Oak Ridge": {
+   "rows": [],
+   "n": 0
+  },
+  "Fluor": {
+   "rows": [
+    [
+     "1099557788354",
+     "Electrical/Civil Engineering - Summer Internship (SRPPF)",
+     "Aiken, US-SC, United States",
+     "https://careers.fluor.com/careers/job/1099557788354",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557786744",
+     "Construction Engineering Aide - Summer Internship - Ohio (Centrus)",
+     "Piketon, US-OH, United States",
+     "https://careers.fluor.com/careers/job/1099557786744",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557780862",
+     "Project Controls Tech - Summer Internship - Ohio (Centrus))",
+     "Piketon, US-OH, United States",
+     "https://careers.fluor.com/careers/job/1099557780862",
+     "title_exclude",
+     "project controls",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557687026",
+     "Construction Engineering Aide - Summer Internship (SRPPF)",
+     "Aiken, US-SC, United States",
+     "https://careers.fluor.com/careers/job/1099557687026",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-12-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557677661",
+     "Project Controls Tech - Summer Internship (SRPPF)",
+     "Aiken, US-SC, United States",
+     "https://careers.fluor.com/careers/job/1099557677661",
+     "title_exclude",
+     "project controls",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557654301",
+     "Structural Engineering Intern (Part-Time)",
+     "Aliso Viejo, US-CA, United States",
+     "https://careers.fluor.com/careers/job/1099557654301",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556889731",
+     "Construction Engineering Aide I- Summer Internship",
+     "Lebanon, US-IN, United States",
+     "https://careers.fluor.com/careers/job/1099556889731",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556886863",
+     "Construction Engineering Aide II- Summer Internship",
+     "Lebanon, US-IN, United States",
+     "https://careers.fluor.com/careers/job/1099556886863",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556860687",
+     "Engineering Technician I - Civil Structural Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556860687",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-10-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556232674",
+     "Engineering Technician I- Piping Material Engineer Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556232674",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556157513",
+     "Engineering Technician I- Control Systems Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556157513",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556157507",
+     "Engineering Technician I- Control Systems Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556157507",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556137670",
+     "Project Controls Tech II - Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556137670",
+     "title_exclude",
+     "project controls",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556116892",
+     "Engineering Technician I- Chemical Engineering Internship",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556116892",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556116838",
+     "Engineering Technician I- Nuclear Engineering Internship",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556116838",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556046337",
+     "Engineering Technician I- Mechanical Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556046337",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-08",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 16
+  },
+  "Vestas": {
+   "rows": [],
+   "n": 0
+  },
+  "Samsung Semiconductor": {
+   "rows": [
+    [
+     "8221383003",
+     "Intern, AI Storage Systems Engineering",
+     "San Jose, California, United States",
+     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-12-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8208600003",
+     "Intern, Architecture Research Engineer (Agentic AI Workload Characterization)",
+     "San Jose, California, United States",
+     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003",
+     "title_exclude",
+     "architecture research engineer",
+     {
+      "posted": "2026-11-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8208494003",
+     "Intern, Architecture Research Engineer (MoE Placement for Serving at Scale)",
+     "San Jose, California, United States",
+     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003",
+     "title_exclude",
+     "architecture research engineer",
+     {
+      "posted": "2026-11-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8202902003",
+     "Intern, Compiler Engineer",
+     "San Jose, California, United States",
+     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003",
+     "title_exclude_unless",
+     "compiler",
+     {
+      "posted": "2026-11-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8227801003",
+     "Intern, Generative AI Software Engineer",
+     "San Diego, California, United States (9868 Scranton)",
+     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-12-08",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8213439003",
+     "Intern, RF Analog Circuit Design Engineer",
+     "San Jose, California, United States",
+     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8213439003",
+     "title_exclude_unless",
+     "rf",
+     {
+      "posted": "2026-11-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8197312003",
+     "Intern, Serdes Analog Design Engineer",
+     "San Jose, California, United States",
+     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197312003",
+     "title_exclude_unless",
+     "analog",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8208662003",
+     "Intern, SSD Firmware Engineer",
+     "San Jose, California, United States",
+     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
+     "title_exclude",
+     "firmware engineer",
+     {
+      "posted": "2026-11-18",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 8
+  },
+  "Skydweller": {
+   "rows": [],
+   "n": 0
+  },
+  "Dentsply Sirona": {
+   "rows": [],
+   "n": 0
+  },
+  "CSX": {
+   "rows": [],
+   "n": 0
+  },
+  "Stratolaunch": {
+   "rows": [],
+   "n": 0
+  },
+  "Lunar Outpost": {
+   "rows": [],
+   "n": 0
+  },
+  "Konecranes": {
+   "rows": [],
+   "n": 0
+  },
+  "Stanley Consultants": {
+   "rows": [
+    [
+     "9f5e063c-70b8-4ab6-9fc6-601925a2a505",
+     "Student Intern 2027 - Civil, Water Resources",
+     "Minneapolis, MN",
+     "https://jobs.lever.co/stanleygroup/9f5e063c-70b8-4ab6-9fc6-601925a2a505",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "0be5f281-4ced-4756-a3ed-abcd066c7318",
+     "Student Intern 2027 - Electrical",
+     "Muscatine, IA",
+     "https://jobs.lever.co/stanleygroup/0be5f281-4ced-4756-a3ed-abcd066c7318",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "80b7085e-c61f-4759-9b6f-6e183cafa871",
+     "Student Intern 2027 - Transportation Construction Services",
+     "Salt Lake City, UT",
+     "https://jobs.lever.co/stanleygroup/80b7085e-c61f-4759-9b6f-6e183cafa871",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "9417e337-1386-481d-96dd-7bb73bd119e9",
+     "Student Intern 2027 - Transportation Design",
+     "West Palm Beach, FL",
+     "https://jobs.lever.co/stanleygroup/9417e337-1386-481d-96dd-7bb73bd119e9",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-10-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "d35b6223-29dd-474e-8920-29eaed01111f",
+     "Student Intern 2027 - Transportation Traffic",
+     "Chicago, IL",
+     "https://jobs.lever.co/stanleygroup/d35b6223-29dd-474e-8920-29eaed01111f",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "f149f506-b70f-4d32-a4c7-bd427659e4a2",
+     "Student Intern 2027 - Transportation Traffic",
+     "DeBary, FL",
+     "https://jobs.lever.co/stanleygroup/f149f506-b70f-4d32-a4c7-bd427659e4a2",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-09",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 6
+  },
+  "QuidelOrtho": {
+   "rows": [],
+   "n": 0
+  },
+  "\ufeffGeneral Matter": {
+   "rows": [
+    [
+     "5377122008",
+     "Summer 2027 Internship - Civil Engineering",
+     "Los Angeles, CA",
+     "https://job-boards.greenhouse.io/generalmatter/jobs/5377122008",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5376639008",
+     "Summer 2027 Internship - Electrical Engineering (Buildings) ",
+     "Los Angeles, CA",
+     "https://job-boards.greenhouse.io/generalmatter/jobs/5376639008",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-08-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5376633008",
+     "Summer 2027 Internship - Environmental, Health & Safety (EHS)",
+     "Los Angeles, CA",
+     "https://job-boards.greenhouse.io/generalmatter/jobs/5376633008",
+     "title_exclude_unless",
+     "health & safety",
+     {
+      "posted": "2026-08-26",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5448019008",
+     "Summer 2027 Internship - Information Security Engineer",
+     "Los Angeles, CA",
+     "https://job-boards.greenhouse.io/generalmatter/jobs/5448019008",
+     "title_exclude_unless",
+     "information security",
+     {
+      "posted": "2026-10-15",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 4
+  },
+  "Farnsworth Group": {
+   "rows": [
+    [
+     "4424994009",
+     "Civil Engineering Co-Op - Renewables (May - Dec 2027)",
+     "St. Louis, MO",
+     "https://www.f-w.com/job-search/?gh_jid=4424994009",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4418516009",
+     "Civil Engineering Intern - Summer 2027",
+     "Tinley Park, IL",
+     "https://www.f-w.com/job-search/?gh_jid=4418516009",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4418419009",
+     "Civil or Mechanical Engineering Telecom Co-Op (Jan \u2013 Aug 2027)",
+     "Charlotte, NC; Frisco, TX; Lisle, IL; St. Louis, MO",
+     "https://www.f-w.com/job-search/?gh_jid=4418419009",
+     "internship_season",
+     "months",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4415045009",
+     "Electrical Engineering Intern - Summer 2027",
+     "St. Louis, MO",
+     "https://www.f-w.com/job-search/?gh_jid=4415045009",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4415038009",
+     "Electrical Engineering Intern - Summer 2027",
+     "Colorado Springs, CO",
+     "https://www.f-w.com/job-search/?gh_jid=4415038009",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4418554009",
+     " Transportation Engineering Intern - Summer 2027",
+     "Peoria, IL",
+     "https://www.f-w.com/job-search/?gh_jid=4418554009",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4418533009",
+     " Transportation Engineering Intern - Summer 2027",
+     "Champaign, IL",
+     "https://www.f-w.com/job-search/?gh_jid=4418533009",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4418564009",
+     " Transportation Engineering Intern - Summer 2027",
+     "Nashville, TN",
+     "https://www.f-w.com/job-search/?gh_jid=4418564009",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 8
   },
   "Relativity Space": {
    "rows": [],
@@ -12613,10 +13639,6 @@
    "n": 6
   },
   "SpaceX": {
-   "rows": [],
-   "n": 0
-  },
-  "Astra": {
    "rows": [],
    "n": 0
   },
@@ -12841,131 +13863,6 @@
     ]
    ],
    "n": 16
-  },
-  "Skydio": {
-   "rows": [
-    [
-     "f1a72f5b-6157-47c1-8de9-379a32c7419f",
-     "PhD Autonomy Engineer Intern - Deep Learning / Computer Vision, 2027",
-     "San Mateo, California, United States",
-     "https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f",
-     "description_exclude",
-     "phd-only title",
-     {
-      "posted": "2026-10-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "2282be30-b1b5-41d5-b0b3-d72215338639",
-     "Wireless Software Engineer Intern - Summer 2027",
-     "San Mateo, California, United States",
-     "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-12-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "79fdda46-4ff5-42c7-b208-55f2084cdb8c",
-     "Software Engineer Intern - Summer 2027",
-     "San Mateo, California, United States",
-     "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-10-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1ac972b1-8094-4765-8869-63e1c4d50dea",
-     "Wireless Hardware Engineer Intern - Summer 2027",
-     "San Mateo, California, United States",
-     "https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea",
-     "title_exclude_unless",
-     "hardware",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8a237302-3fe8-4403-b32b-7690f333ba52",
-     "Mobile Software Engineer Intern - Summer 2027",
-     "San Mateo, California, United States",
-     "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-10-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
-     "Frontend Software Engineer Intern",
-     "San Mateo, California, United States",
-     "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
-     "title_exclude_unless",
-     "frontend",
-     {
-      "posted": "2026-10-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "fe26fdf8-15b2-44e6-8e43-ace13431453c",
-     "PhD Autonomy Engineer Intern, 2027",
-     "San Mateo, California, United States",
-     "https://jobs.ashbyhq.com/skydio/fe26fdf8-15b2-44e6-8e43-ace13431453c",
-     "description_exclude",
-     "phd-only title",
-     {
-      "posted": "2026-10-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "57336f0f-a8ed-4ede-b6da-d399e5335fe4",
-     "Electrical Engineer Intern",
-     "San Mateo, California, United States",
-     "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-10-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "add7fd86-78e6-483e-98cd-cdfc1029fded",
-     "Hardware In Loop (HIL) Software Engineer Intern - Winter 2027",
-     "San Mateo, California, United States",
-     "https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded",
-     "title_exclude",
-     "winter 2027",
-     {
-      "posted": "2026-11-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "c85af510-9fe4-4167-a914-c3ab344bef03",
-     "Middleware Software Engineer Intern - Summer 2027",
-     "San Mateo, California, United States",
-     "https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-10",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 10
   },
   "Vast": {
    "rows": [],
@@ -13613,175 +14510,6 @@
    "rows": [],
    "n": 0
   },
-  "Hyliion": {
-   "rows": [],
-   "n": 0
-  },
-  "Neuralink": {
-   "rows": [
-    [
-     "7565469003",
-     "Analog and Mixed-Signal IC Design Engineer Intern ",
-     "South San Francisco, California, United States",
-     "https://boards.greenhouse.io/neuralink/jobs/7565469003?gh_jid=7565469003",
-     "title_exclude_unless",
-     "analog",
-     {
-      "posted": "2026-02-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "7090489003",
-     "Digital IC Design Engineer Intern",
-     "South San Francisco, California, United States",
-     "https://boards.greenhouse.io/neuralink/jobs/7090489003?gh_jid=7090489003",
-     "title_exclude_unless",
-     "digital ic",
-     {
-      "posted": "2025-10-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "7702527003",
-     "Electrical Engineer Intern, Implant Embedded Systems",
-     "Austin, Texas, United States; South San Francisco, California, United States",
-     "https://boards.greenhouse.io/neuralink/jobs/7702527003?gh_jid=7702527003",
-     "title_exclude_unless",
-     "embedded",
-     {
-      "posted": "2026-04-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "6607398003",
-     "Electrical Engineer Intern, Robotics and Surgery Engineering",
-     "South San Francisco, California, United States",
-     "https://boards.greenhouse.io/neuralink/jobs/6607398003?gh_jid=6607398003",
-     "title_exclude_unless",
-     "electrical engineer",
-     {
-      "posted": "2025-06-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8197808003",
-     "Electrical Test Engineer Intern",
-     "South San Francisco, California, United States",
-     "https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "6283663003",
-     "Embedded Software Engineer Intern, Implant Embedded Systems",
-     "Austin, Texas, United States; South San Francisco, California, United States",
-     "https://boards.greenhouse.io/neuralink/jobs/6283663003?gh_jid=6283663003",
-     "title_exclude_unless",
-     "embedded",
-     {
-      "posted": "2024-11-26",
-      "first_seen": ""
-     }
-    ],
-    [
-     "6648992003",
-     "Firmware Engineer Intern, Robotics and Surgery Engineering",
-     "South San Francisco, California, United States",
-     "https://boards.greenhouse.io/neuralink/jobs/6648992003?gh_jid=6648992003",
-     "title_exclude",
-     "firmware engineer",
-     {
-      "posted": "2025-07-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "6594261003",
-     "Machine Learning Engineer Intern",
-     "Austin, Texas, United States; South San Francisco, California, United States",
-     "https://boards.greenhouse.io/neuralink/jobs/6594261003?gh_jid=6594261003",
-     "title_exclude",
-     "machine learning",
-     {
-      "posted": "2025-05-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "6594422003",
-     "Software Engineer Intern, BCI Applications",
-     "Austin, Texas, United States; South San Francisco, California, United States",
-     "https://boards.greenhouse.io/neuralink/jobs/6594422003?gh_jid=6594422003",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2025-05-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "6569018003",
-     "Software Engineer Intern, Implant",
-     "Austin, Texas, United States; South San Francisco, California, United States",
-     "https://boards.greenhouse.io/neuralink/jobs/6569018003?gh_jid=6569018003",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2025-05-07",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5469298003",
-     "Software Engineer Intern, Infrastructure",
-     "South San Francisco, California, United States",
-     "https://boards.greenhouse.io/neuralink/jobs/5469298003?gh_jid=5469298003",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2024-06-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "6083322003",
-     "Software Engineer Intern, Internal Apps",
-     "Austin, Texas, United States; South San Francisco, California, United States",
-     "https://boards.greenhouse.io/neuralink/jobs/6083322003?gh_jid=6083322003",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2024-12-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5469305003",
-     "Software Engineer Intern, Robotics",
-     "Austin, Texas, United States; South San Francisco, California, United States",
-     "https://boards.greenhouse.io/neuralink/jobs/5469305003?gh_jid=5469305003",
-     "title_exclude_unless",
-     "software engineer",
-     {
-      "posted": "2025-01-14",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 13
-  },
-  "Via Separations": {
-   "rows": [],
-   "n": 0
-  },
   "Helion": {
    "rows": [],
    "n": 0
@@ -13807,10 +14535,6 @@
    "n": 0
   },
   "Rigetti": {
-   "rows": [],
-   "n": 0
-  },
-  "Momentus": {
    "rows": [],
    "n": 0
   },
@@ -13901,10 +14625,6 @@
    "rows": [],
    "n": 0
   },
-  "Diligent Robotics": {
-   "rows": [],
-   "n": 0
-  },
   "Bright Machines": {
    "rows": [],
    "n": 0
@@ -13925,10 +14645,6 @@
     ]
    ],
    "n": 1
-  },
-  "Torc Robotics": {
-   "rows": [],
-   "n": 0
   },
   "Ambi Robotics": {
    "rows": [],
@@ -13951,10 +14667,6 @@
    "n": 0
   },
   "Solid Power": {
-   "rows": [],
-   "n": 0
-  },
-  "Brimstone": {
    "rows": [],
    "n": 0
   },
@@ -13987,10 +14699,6 @@
    "n": 0
   },
   "Rondo Energy": {
-   "rows": [],
-   "n": 0
-  },
-  "Oklo": {
    "rows": [],
    "n": 0
   },
@@ -14193,10 +14901,6 @@
    ],
    "n": 11
   },
-  "Apex Space": {
-   "rows": [],
-   "n": 0
-  },
   "Muon Space": {
    "rows": [
     [
@@ -14367,54 +15071,86 @@
    "rows": [],
    "n": 0
   },
-  "Donaldson": {
-   "rows": [],
-   "n": 0
-  },
-  "Fluence": {
-   "rows": [],
-   "n": 0
-  },
-  "Intuitive Surgical": {
+  "Graco": {
    "rows": [
     [
-     "744000168572679",
-     "Computer Vision Software Engineering Intern",
-     "Sunnyvale, CA, us",
-     "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
+     "/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
+     "Environment, Health and Safety (EHS) Data Analytics Intern",
+     "Dayton, Minnesota, USA (French Lake)",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
+     "title_exclude",
+     "analytics intern",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
+     "Engineering Technician Intern",
+     "Dayton, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-12-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
+     "Electrical Engineering Intern",
+     "Dexter, Michigan, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
      "title_exclude_unless",
-     "software",
+     "electrical",
      {
-      "posted": "2026-12-22",
+      "posted": "",
       "first_seen": ""
      }
     ],
     [
-     "744000167342199",
-     "Manufacturing Software Engineering Intern",
-     "Sunnyvale, CA, us",
-     "https://jobs.smartrecruiters.com/Intuitive/744000167342199",
+     "/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
+     "Manufacturing Engineering Co-op (January - August 2027)",
+     "Dayton, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
      "title_exclude",
-     "manufacturing software",
+     "january",
      {
-      "posted": "2026-12-16",
+      "posted": "",
       "first_seen": ""
      }
     ],
     [
-     "744000163546809",
-     "Product Management MBA Intern",
-     "Sunnyvale, CA, us",
-     "https://jobs.smartrecruiters.com/Intuitive/744000163546809",
+     "/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
+     "Manufacturing Engineering Co-op (January - August 2027)",
+     "Rogers, Minnesota, USA (David Koch Center)",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
      "title_exclude",
-     "product management mba",
+     "january",
      {
-      "posted": "2026-11-24",
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
+     "Manufacturing Engineering Co-Op (January - August 2027)",
+     "Anoka, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
+     "title_exclude",
+     "january",
+     {
+      "posted": "",
       "first_seen": ""
      }
     ]
    ],
-   "n": 3
+   "n": 6
+  },
+  "Fluence": {
+   "rows": [],
+   "n": 0
   },
   "Wolfspeed": {
    "rows": [],
@@ -14687,51 +15423,6 @@
    "rows": [],
    "n": 0
   },
-  "Neros": {
-   "rows": [],
-   "n": 0
-  },
-  "Mach Industries": {
-   "rows": [
-    [
-     "4397035009",
-     "Spring 2027 Engineering Internship",
-     "Huntington Beach, California, United States; San Francisco, California, United States; San Luis Obispo, California, United States; Victorville, California, United States",
-     "https://job-boards.greenhouse.io/machindustries/jobs/4397035009",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-09-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4420623009",
-     "Summer 2027 Engineering Internship, Electrical",
-     "Huntington Beach, California, United States; San Francisco, California, United States",
-     "https://job-boards.greenhouse.io/machindustries/jobs/4420623009",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4420626009",
-     "Summer 2027 Engineering Internship, Software/GNC",
-     "Huntington Beach, California, United States; San Francisco, California, United States",
-     "https://job-boards.greenhouse.io/machindustries/jobs/4420626009",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-09-25",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
-  },
   "Chaos Industries": {
    "rows": [],
    "n": 0
@@ -14941,10 +15632,6 @@
    "rows": [],
    "n": 0
   },
-  "Picogrid": {
-   "rows": [],
-   "n": 0
-  },
   "Albedo": {
    "rows": [],
    "n": 0
@@ -15068,83 +15755,6 @@
    ],
    "n": 2
   },
-  "Huntington Ingalls": {
-   "rows": [
-    [
-     "1330996900",
-     "MECHANICAL ENGINEER SKILLBRIDGE INTERN (PLANT OPERATIONS",
-     "Newport News, Virginia, United States",
-     "https://careers.huntingtoningalls.com/job/Newport-News-MECHANICAL-ENGINEER-SKILLBRIDGE-INTERN-%28PLANT-OPERATIONS-Virg/1330996900/",
-     "title_exclude",
-     "skillbridge",
-     {
-      "posted": "2026-12-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1314827300",
-     "PROJECT MANAGEMENT ANALYST SKILLBRIDGE INTERN",
-     "Newport News, Virginia, United States",
-     "https://careers.huntingtoningalls.com/job/Newport-News-PROJECT-MANAGEMENT-ANALYST-SKILLBRIDGE-INTERN-Virg/1314827300/",
-     "title_exclude",
-     "skillbridge",
-     {
-      "posted": "2026-12-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1430056400",
-     "2027 COLLEGE SUMMER INTERN - INFRASTRUCTURE & SUSTAINABILITY",
-     "Pascagoula, Mississippi, United States",
-     "https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-INFRASTRUCTURE-&-SUSTAINABILITY-Miss/1430056400/",
-     "title_exclude_unless",
-     "infrastructure & sustainability",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1330996400",
-     "STRUCTURAL/CIVIL ENGINEER SKILLBRIDGE INTERN(PLANT OPERATIONS",
-     "Newport News, Virginia, United States",
-     "https://careers.huntingtoningalls.com/job/Newport-News-STRUCTURALCIVIL-ENGINEER-SKILLBRIDGE-INTERN%28PLANT-OPERATIONS-Virg/1330996400/",
-     "title_exclude",
-     "skillbridge",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1330996500",
-     "ELECTRICAL ENGINEER SKILLBRIDGE INTERN(PLANT OPERATIONS",
-     "Newport News, Virginia, United States",
-     "https://careers.huntingtoningalls.com/job/Newport-News-ELECTRICAL-ENGINEER-SKILLBRIDGE-INTERN%28PLANT-OPERATIONS-Virg/1330996500/",
-     "title_exclude",
-     "skillbridge",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1330995100",
-     "ENGINEERING TECH SKILLBRIDGE INTERN",
-     "Newport News, Virginia, United States",
-     "https://careers.huntingtoningalls.com/job/Newport-News-ENGINEERING-TECH-SKILLBRIDGE-INTERN-Virg/1330995100/",
-     "title_exclude",
-     "skillbridge",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 6
-  },
   "Ford": {
    "rows": [],
    "n": 0
@@ -15189,14 +15799,6 @@
     ]
    ],
    "n": 3
-  },
-  "Volvo Group North America": {
-   "rows": [],
-   "n": 0
-  },
-  "Harley-Davidson": {
-   "rows": [],
-   "n": 0
   },
   "Lear": {
    "rows": [],
@@ -15255,59 +15857,6 @@
   "Timken": {
    "rows": [],
    "n": 0
-  },
-  "Lincoln Electric": {
-   "rows": [
-    [
-     "1449588133",
-     "Engineering Fall 2027 Co-op (Euclid, OH)",
-     "Cleveland, OH, US, 44117",
-     "https://jobs.lincolnelectric.com/job/Cleveland-Engineering-Fall-2027-Co-op-%28Euclid%2C-OH%29-OH-44117/1449588133/",
-     "title_exclude",
-     "fall 2027",
-     {
-      "posted": "2026-12-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1428830533",
-     "Electrical Engineering Summer 2027 Internship (Michigan City, IN)",
-     "Michigan City, IN, US, 46360",
-     "https://jobs.lincolnelectric.com/job/Michigan-City-Electrical-Engineering-Summer-2027-Internship-%28Michigan-City%2C-IN%29-IN-46360/1428830533/",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1428892333",
-     "Technical Sales Summer 2027 Internship (U.S.)",
-     "Houston, TX, US, 77086",
-     "https://jobs.lincolnelectric.com/job/Houston-Technical-Sales-Summer-2027-Internship-%28U_S_%29-TX-77086/1428892333/",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-12-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1468780833",
-     "Technical Sales Fall 2027 Co-op (Houston, Tx)",
-     "Houston, TX, US, 77086",
-     "https://jobs.lincolnelectric.com/job/Houston-Technical-Sales-Fall-2027-Co-op-%28Houston%2C-Tx%29-TX-77086/1468780833/",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-12-22",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 4
   },
   "Kennametal": {
    "rows": [],
@@ -15882,210 +16431,9 @@
    "rows": [],
    "n": 0
   },
-  "Oak Ridge": {
-   "rows": [],
-   "n": 0
-  },
   "Vaya Space": {
    "rows": [],
    "n": 0
-  },
-  "Fluor": {
-   "rows": [
-    [
-     "1099557788354",
-     "Electrical/Civil Engineering - Summer Internship (SRPPF)",
-     "Aiken, US-SC, United States",
-     "https://careers.fluor.com/careers/job/1099557788354",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557786744",
-     "Construction Engineering Aide - Summer Internship - Ohio (Centrus)",
-     "Piketon, US-OH, United States",
-     "https://careers.fluor.com/careers/job/1099557786744",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-12-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557780862",
-     "Project Controls Tech - Summer Internship - Ohio (Centrus))",
-     "Piketon, US-OH, United States",
-     "https://careers.fluor.com/careers/job/1099557780862",
-     "title_exclude",
-     "project controls",
-     {
-      "posted": "2026-12-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557687026",
-     "Construction Engineering Aide - Summer Internship (SRPPF)",
-     "Aiken, US-SC, United States",
-     "https://careers.fluor.com/careers/job/1099557687026",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-12-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557677661",
-     "Project Controls Tech - Summer Internship (SRPPF)",
-     "Aiken, US-SC, United States",
-     "https://careers.fluor.com/careers/job/1099557677661",
-     "title_exclude",
-     "project controls",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557654301",
-     "Structural Engineering Intern (Part-Time)",
-     "Aliso Viejo, US-CA, United States",
-     "https://careers.fluor.com/careers/job/1099557654301",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556889731",
-     "Construction Engineering Aide I- Summer Internship",
-     "Lebanon, US-IN, United States",
-     "https://careers.fluor.com/careers/job/1099556889731",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556886863",
-     "Construction Engineering Aide II- Summer Internship",
-     "Lebanon, US-IN, United States",
-     "https://careers.fluor.com/careers/job/1099556886863",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556860687",
-     "Engineering Technician I - Civil Structural Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556860687",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-10-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556232674",
-     "Engineering Technician I- Piping Material Engineer Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556232674",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556157513",
-     "Engineering Technician I- Control Systems Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556157513",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556157507",
-     "Engineering Technician I- Control Systems Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556157507",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556137670",
-     "Project Controls Tech II - Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556137670",
-     "title_exclude",
-     "project controls",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556116892",
-     "Engineering Technician I- Chemical Engineering Internship",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556116892",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556116838",
-     "Engineering Technician I- Nuclear Engineering Internship",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556116838",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556046337",
-     "Engineering Technician I- Mechanical Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556046337",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-08",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 16
   },
   "Black and Veatch": {
    "rows": [
@@ -17002,10 +17350,6 @@
    ],
    "n": 5
   },
-  "Vestas": {
-   "rows": [],
-   "n": 0
-  },
   "Berkshire Grey": {
    "rows": [
     [
@@ -17158,107 +17502,6 @@
     ]
    ],
    "n": 1
-  },
-  "Samsung Semiconductor": {
-   "rows": [
-    [
-     "8221383003",
-     "Intern, AI Storage Systems Engineering",
-     "San Jose, California, United States",
-     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-12-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8208600003",
-     "Intern, Architecture Research Engineer (Agentic AI Workload Characterization)",
-     "San Jose, California, United States",
-     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003",
-     "title_exclude",
-     "architecture research engineer",
-     {
-      "posted": "2026-11-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8208494003",
-     "Intern, Architecture Research Engineer (MoE Placement for Serving at Scale)",
-     "San Jose, California, United States",
-     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003",
-     "title_exclude",
-     "architecture research engineer",
-     {
-      "posted": "2026-11-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8202902003",
-     "Intern, Compiler Engineer",
-     "San Jose, California, United States",
-     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003",
-     "title_exclude_unless",
-     "compiler",
-     {
-      "posted": "2026-11-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8227801003",
-     "Intern, Generative AI Software Engineer",
-     "San Diego, California, United States (9868 Scranton)",
-     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-12-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8213439003",
-     "Intern, RF Analog Circuit Design Engineer",
-     "San Jose, California, United States",
-     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8213439003",
-     "title_exclude_unless",
-     "rf",
-     {
-      "posted": "2026-11-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8197312003",
-     "Intern, Serdes Analog Design Engineer",
-     "San Jose, California, United States",
-     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197312003",
-     "title_exclude_unless",
-     "analog",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8208662003",
-     "Intern, SSD Firmware Engineer",
-     "San Jose, California, United States",
-     "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
-     "title_exclude",
-     "firmware engineer",
-     {
-      "posted": "2026-11-18",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 8
   },
   "SK hynix America": {
    "rows": [],
@@ -17579,10 +17822,6 @@
    "rows": [],
    "n": 0
   },
-  "Skydweller": {
-   "rows": [],
-   "n": 0
-  },
   "CesiumAstro": {
    "rows": [
     [
@@ -17686,10 +17925,6 @@
    "n": 0
   },
   "Pacific Biosciences": {
-   "rows": [],
-   "n": 0
-  },
-  "Dentsply Sirona": {
    "rows": [],
    "n": 0
   },
@@ -18748,18 +18983,6 @@
   "Olsson": {
    "rows": [
     [
-     "5408688008",
-     "Civil Engineering Internship - Data Centers Site Design",
-     "Omaha, NE",
-     "https://job-boards.greenhouse.io/olsson/jobs/5408688008",
-     "title_exclude_unless",
-     "site design",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
      "5408678008",
      "Civil Engineering Internship - Data Centers Site Design",
      "Fort Worth, TX",
@@ -18768,6 +18991,18 @@
      "site design",
      {
       "posted": "2026-08-31",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5408688008",
+     "Civil Engineering Internship - Data Centers Site Design",
+     "Omaha, NE",
+     "https://job-boards.greenhouse.io/olsson/jobs/5408688008",
+     "title_exclude_unless",
+     "site design",
+     {
+      "posted": "2026-09-02",
       "first_seen": ""
      }
     ],
@@ -18924,10 +19159,6 @@
    "n": 5
   },
   "Union Pacific": {
-   "rows": [],
-   "n": 0
-  },
-  "CSX": {
    "rows": [],
    "n": 0
   },
@@ -19120,6 +19351,18 @@
   "Qualcomm": {
    "rows": [
     [
+     "446720740529",
+     "Software Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740529",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
      "446720737089",
      "Embedded Engineering Internship - Summer 2027",
      "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | Santa Clara, California, United States of America",
@@ -19156,30 +19399,6 @@
      }
     ],
     [
-     "446720740912",
-     "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740912",
-     "title_exclude_unless",
-     "rf",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740636",
-     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740636",
-     "title_exclude_unless",
-     "cyber",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
      "446720740640",
      "Multimedia Engineering Internship \u2013 Summer 2027",
      "San Diego, California, United States of America | Santa Clara, California, United States of America",
@@ -19204,6 +19423,30 @@
      }
     ],
     [
+     "446720740912",
+     "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740912",
+     "title_exclude_unless",
+     "rf",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740636",
+     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740636",
+     "title_exclude_unless",
+     "cyber",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
      "446720741668",
      "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
      "San Diego, California, United States of America",
@@ -19222,18 +19465,6 @@
      "https://careers.qualcomm.com/careers/job/446720740540",
      "title_exclude",
      "citizenship required",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720740529",
-     "Software Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740529",
-     "title_exclude_unless",
-     "software",
      {
       "posted": "2026-09-18",
       "first_seen": ""
@@ -20015,6 +20246,14 @@
    ],
    "n": 64
   },
+  "Williams Companies": {
+   "rows": [],
+   "n": 0
+  },
+  "Devon Energy": {
+   "rows": [],
+   "n": 0
+  },
   "Expand Energy": {
    "rows": [],
    "n": 0
@@ -20207,15 +20446,7 @@
    "rows": [],
    "n": 0
   },
-  "Stratolaunch": {
-   "rows": [],
-   "n": 0
-  },
   "Saint-Gobain": {
-   "rows": [],
-   "n": 0
-  },
-  "Lunar Outpost": {
    "rows": [],
    "n": 0
   },
@@ -20272,11 +20503,11 @@
    "rows": [],
    "n": 0
   },
-  "Enovix": {
+  "Torch Technologies": {
    "rows": [],
    "n": 0
   },
-  "Konecranes": {
+  "Enovix": {
    "rows": [],
    "n": 0
   },
@@ -20458,83 +20689,6 @@
     ]
    ],
    "n": 10
-  },
-  "Stanley Consultants": {
-   "rows": [
-    [
-     "9f5e063c-70b8-4ab6-9fc6-601925a2a505",
-     "Student Intern 2027 - Civil, Water Resources",
-     "Minneapolis, MN",
-     "https://jobs.lever.co/stanleygroup/9f5e063c-70b8-4ab6-9fc6-601925a2a505",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "0be5f281-4ced-4756-a3ed-abcd066c7318",
-     "Student Intern 2027 - Electrical",
-     "Muscatine, IA",
-     "https://jobs.lever.co/stanleygroup/0be5f281-4ced-4756-a3ed-abcd066c7318",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "80b7085e-c61f-4759-9b6f-6e183cafa871",
-     "Student Intern 2027 - Transportation Construction Services",
-     "Salt Lake City, UT",
-     "https://jobs.lever.co/stanleygroup/80b7085e-c61f-4759-9b6f-6e183cafa871",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "9417e337-1386-481d-96dd-7bb73bd119e9",
-     "Student Intern 2027 - Transportation Design",
-     "West Palm Beach, FL",
-     "https://jobs.lever.co/stanleygroup/9417e337-1386-481d-96dd-7bb73bd119e9",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-10-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "d35b6223-29dd-474e-8920-29eaed01111f",
-     "Student Intern 2027 - Transportation Traffic",
-     "Chicago, IL",
-     "https://jobs.lever.co/stanleygroup/d35b6223-29dd-474e-8920-29eaed01111f",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "f149f506-b70f-4d32-a4c7-bd427659e4a2",
-     "Student Intern 2027 - Transportation Traffic",
-     "DeBary, FL",
-     "https://jobs.lever.co/stanleygroup/f149f506-b70f-4d32-a4c7-bd427659e4a2",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-09",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 6
   },
   "KPFF": {
    "rows": [
@@ -20721,6 +20875,10 @@
    ],
    "n": 15
   },
+  "Merit Medical": {
+   "rows": [],
+   "n": 0
+  },
   "Repligen": {
    "rows": [],
    "n": 0
@@ -20774,10 +20932,6 @@
    "rows": [],
    "n": 0
   },
-  "QuidelOrtho": {
-   "rows": [],
-   "n": 0
-  },
   "Lexington Medical": {
    "rows": [],
    "n": 0
@@ -20811,59 +20965,6 @@
    ],
    "n": 2
   },
-  "\ufeffGeneral Matter": {
-   "rows": [
-    [
-     "5377122008",
-     "Summer 2027 Internship - Civil Engineering",
-     "Los Angeles, CA",
-     "https://job-boards.greenhouse.io/generalmatter/jobs/5377122008",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5376639008",
-     "Summer 2027 Internship - Electrical Engineering (Buildings) ",
-     "Los Angeles, CA",
-     "https://job-boards.greenhouse.io/generalmatter/jobs/5376639008",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-08-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5376633008",
-     "Summer 2027 Internship - Environmental, Health & Safety (EHS)",
-     "Los Angeles, CA",
-     "https://job-boards.greenhouse.io/generalmatter/jobs/5376633008",
-     "title_exclude_unless",
-     "health & safety",
-     {
-      "posted": "2026-08-26",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5448019008",
-     "Summer 2027 Internship - Information Security Engineer",
-     "Los Angeles, CA",
-     "https://job-boards.greenhouse.io/generalmatter/jobs/5448019008",
-     "title_exclude_unless",
-     "information security",
-     {
-      "posted": "2026-10-15",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 4
-  },
   "Carlisle": {
    "rows": [
     [
@@ -20880,107 +20981,6 @@
     ]
    ],
    "n": 1
-  },
-  "Farnsworth Group": {
-   "rows": [
-    [
-     "4424994009",
-     "Civil Engineering Co-Op - Renewables (May - Dec 2027)",
-     "St. Louis, MO",
-     "https://www.f-w.com/job-search/?gh_jid=4424994009",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4418516009",
-     "Civil Engineering Intern - Summer 2027",
-     "Tinley Park, IL",
-     "https://www.f-w.com/job-search/?gh_jid=4418516009",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4418419009",
-     "Civil or Mechanical Engineering Telecom Co-Op (Jan \u2013 Aug 2027)",
-     "Charlotte, NC; Frisco, TX; Lisle, IL; St. Louis, MO",
-     "https://www.f-w.com/job-search/?gh_jid=4418419009",
-     "internship_season",
-     "months",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4415045009",
-     "Electrical Engineering Intern - Summer 2027",
-     "St. Louis, MO",
-     "https://www.f-w.com/job-search/?gh_jid=4415045009",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4415038009",
-     "Electrical Engineering Intern - Summer 2027",
-     "Colorado Springs, CO",
-     "https://www.f-w.com/job-search/?gh_jid=4415038009",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4418554009",
-     " Transportation Engineering Intern - Summer 2027",
-     "Peoria, IL",
-     "https://www.f-w.com/job-search/?gh_jid=4418554009",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4418533009",
-     " Transportation Engineering Intern - Summer 2027",
-     "Champaign, IL",
-     "https://www.f-w.com/job-search/?gh_jid=4418533009",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4418564009",
-     " Transportation Engineering Intern - Summer 2027",
-     "Nashville, TN",
-     "https://www.f-w.com/job-search/?gh_jid=4418564009",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 8
   },
   "Nintendo": {
    "rows": [
