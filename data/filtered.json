@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "companies": {
   "AtkinsRealis": {
    "rows": [
@@ -5436,10 +5436,6 @@
    ],
    "n": 1
   },
-  "Chevron": {
-   "rows": [],
-   "n": 0
-  },
   "Shell USA": {
    "rows": [],
    "n": 0
@@ -7696,10 +7692,6 @@
    "n": 0
   },
   "Invenergy": {
-   "rows": [],
-   "n": 0
-  },
-  "Koppers": {
    "rows": [],
    "n": 0
   },
@@ -12264,10 +12256,6 @@
    "rows": [],
    "n": 0
   },
-  "Sulzer": {
-   "rows": [],
-   "n": 0
-  },
   "Pentair": {
    "rows": [],
    "n": 0
@@ -12381,9 +12369,1347 @@
    "rows": [],
    "n": 0
   },
-  "Torch Technologies": {
+  "Saronic": {
+   "rows": [
+    [
+     "c7779462-3c4c-44d9-8314-1be93a0e478a",
+     "Electrical Engineer Intern (Summer 2027)",
+     "Austin, TX",
+     "https://jobs.ashbyhq.com/saronic/c7779462-3c4c-44d9-8314-1be93a0e478a",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "60afb634-5515-4347-824a-3816735541c2",
+     "Software Engineer Intern (Summer 2027)",
+     "Austin, TX",
+     "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-09-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "45058422-8f60-426d-af8a-a5567d68deb7",
+     "EHS Intern (Summer 2027)",
+     "Austin, TX",
+     "https://jobs.ashbyhq.com/saronic/45058422-8f60-426d-af8a-a5567d68deb7",
+     "title_exclude_unless",
+     "ehs",
+     {
+      "posted": "2026-09-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1",
+     "Enterprise Technology Intern - AI and Automation (Summer 2027)",
+     "Austin, TX",
+     "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-09-09",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 4
+  },
+  "Group14": {
    "rows": [],
    "n": 0
+  },
+  "Fathom": {
+   "rows": [],
+   "n": 0
+  },
+  "Lydian": {
+   "rows": [],
+   "n": 0
+  },
+  "Apex Space": {
+   "rows": [],
+   "n": 0
+  },
+  "Neros": {
+   "rows": [],
+   "n": 0
+  },
+  "Zipline": {
+   "rows": [
+    [
+     "8020865003",
+     "Firmware Engineer Intern (Summer 2027) ",
+     "South San Francisco, California, USA",
+     "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003",
+     "title_exclude",
+     "firmware engineer",
+     {
+      "posted": "2026-10-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "7999929003",
+     "Flight Test Engineer Intern (Spring 2027)",
+     "South San Francisco, California, USA",
+     "https://www.zipline.com/open-roles/7999929003?gh_jid=7999929003",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-09-21",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 2
+  },
+  "Arkema": {
+   "rows": [],
+   "n": 0
+  },
+  "Ingersoll Rand": {
+   "rows": [
+    [
+     "1461118600",
+     "Manufacturing Engineer Intern - Fall",
+     "Charleroi, PA, US, 15022",
+     "https://careers.irco.com/job/Charleroi-Manufacturing-Engineer-Intern-Fall-PA-15022/1461118600/",
+     "title_exclude",
+     "fall",
+     {
+      "posted": "2026-12-23",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
+  "Timken": {
+   "rows": [],
+   "n": 0
+  },
+  "Texas Instruments": {
+   "rows": [
+    [
+     "25015924",
+     "Analog Design Engineering Intern - ATD",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25015924",
+     "title_exclude_unless",
+     "analog",
+     {
+      "posted": "2026-10-07",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25016340",
+     "Systems Engineering Intern - MEMS",
+     "Santa Clara, CA, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016340",
+     "title_exclude",
+     "mems",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25016336",
+     "Systems Engineering Intern (Robotics and AI) at Kilby Labs",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336",
+     "title_exclude",
+     "kilby",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25016339",
+     "Synthetic Data for Edge AI System Engineer Intern",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016339",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25016331",
+     "Compute In-Memory System Engineer Intern",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016331",
+     "title_exclude_unless",
+     "compute in-memory",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25016332",
+     "Systems Engineering Intern - Edge AI",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25017474",
+     "2027 Manufacturing Technician Intern (Dallas/Richardson, TX)",
+     "Richardson, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017474",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25020319",
+     "Analog IC Design (AI/ML) Engineering Intern",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-11-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "25020328",
+     "Machine Learning Research Engineering Intern - Kilby Labs",
+     "Dallas, TX, United States",
+     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328",
+     "title_exclude",
+     "machine learning",
+     {
+      "posted": "2026-12-01",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 9
+  },
+  "Oak Ridge": {
+   "rows": [],
+   "n": 0
+  },
+  "Terracon": {
+   "rows": [
+    [
+     "4722",
+     "Intern (Geotechnical)",
+     "Tucson, AZ, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4722",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-12-22",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3701",
+     "Materials Engineering Intern 2027",
+     "Rochester, MN, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3701",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-12-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4607",
+     "Materials Intern",
+     "Winter Park, FL, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4607",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4659",
+     "Geotechnical Intern (Alternate Delivery)",
+     "Charlotte, NC, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4659",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-12-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4707",
+     "Geotechnical Intern",
+     "Theodore, AL, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4707",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-12-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4732",
+     "Geotechnical Intern 2027",
+     "Springfield, MO, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4732",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "2573",
+     "Materials  Intern",
+     "Houston, TX, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2573",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "2940",
+     "Specialty Engineering and Consulting Intern - CU Boulder",
+     "Wheat Ridge, CO, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2940",
+     "title_exclude_unless",
+     "consulting",
+     {
+      "posted": "2026-08-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3048",
+     "2027 Summer Materials Dept Intern",
+     "Charlotte, NC, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3048",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-09-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3159",
+     "Construction Materials Testing/Engineering Intern - Summer 2027",
+     "Omaha, NE, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3159",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3160",
+     "Summer Engineering Technician - Summer 2027",
+     "Omaha, NE, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3160",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3161",
+     "Construction Materials Testing/Engineering Intern - Summer 2027",
+     "Lincoln, NE, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3161",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3162",
+     "Summer Engineering Technician - Summer 2027",
+     "Lincoln, NE, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3162",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3274",
+     "Geotechnical Intern - Summer 2027",
+     "Des Moines, IA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3274",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3275",
+     "Construction Materials Testing/Engineering Intern - Summer 2027",
+     "Des Moines, IA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3275",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3279",
+     "Construction Materials Testing / Engineering Intern - Summer 2027",
+     "Cedar Rapids, IA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3279",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3281",
+     "Summer Engineering/Construction Materials Testing Technician - Summer 2027",
+     "Cedar Rapids, IA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3281",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3283",
+     "Geotechnical Intern - Summer 2027",
+     "Cedar Rapids, IA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3283",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3285",
+     "Geotechnical Intern - Summer 2027",
+     "Bettendorf, IA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3285",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3437",
+     "Materials Engineering Intern 2027",
+     "Saint Paul, MN, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3437",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-09-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3542",
+     "Geotechnical Intern",
+     "Saint Louis, MO, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3542",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-09-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3573",
+     "Geotechnical Intern",
+     "Mountlake Terrace, WA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3573",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3623",
+     "Materials Intern",
+     "Saint Louis, MO, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3623",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-10-06",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3736",
+     "Specialty Engineering and Consulting Intern",
+     "Wheat Ridge, CO, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3736",
+     "title_exclude_unless",
+     "consulting",
+     {
+      "posted": "2026-10-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3869",
+     "Geotechnical Intern",
+     "Savannah, GA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3869",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-10-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3870",
+     "Materials Testing Intern",
+     "Savannah, GA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3870",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-10-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3881",
+     "Terracon Summer Internship & Co-Op Program - Geotechnical",
+     "Concord, CA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3881",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-10-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3882",
+     "Terracon Summer Internship & Co-Op Program - Geotechnical",
+     "Sacramento, CA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3882",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-10-26",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3883",
+     "Terracon Summer Internship & Co-Op Program - Geotechnical",
+     "Lodi, CA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3883",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-10-26",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3903",
+     "Geotechnical Intern",
+     "North Charleston, SC, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3903",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-10-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3911",
+     "Geotechnical Internship - Summer 2027",
+     "Midvale, UT, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3911",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-10-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3919",
+     "Geotechnical Intern",
+     "Greenville, SC, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3919",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-10-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3920",
+     "Materials Testing Intern",
+     "Greenville, SC, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3920",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-10-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4054",
+     "Geotechnical Intern",
+     "Columbia, SC, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4054",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-11-04",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4055",
+     "Materials Testing Intern",
+     "Columbia, SC, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4055",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-11-04",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4086",
+     "Terracon Summer Internship & Co-Op Program - Materials",
+     "Sacramento, CA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4086",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-11-04",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4087",
+     "Terracon Summer Internship & Co-Op Program - Materials",
+     "Concord, CA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4087",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-11-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4088",
+     "Terracon Summer Internship & Co-Op Program - Materials",
+     "Lodi, CA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4088",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-11-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4090",
+     "Intern - Geotechnical",
+     "Portland, OR, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4090",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-11-05",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4092",
+     "Construction Materials Engineering Intern",
+     "Waco, TX, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4092",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-11-04",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4166",
+     "Geotechnical Intern",
+     "Lawrenceville, GA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4166",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-11-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4216",
+     "Intern - Materials",
+     "Midland, TX, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4216",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-11-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4217",
+     "Intern - Materials",
+     "Amarillo, TX, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4217",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-11-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4220",
+     "Intern - Materials",
+     "Lubbock, TX, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4220",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-11-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4222",
+     "Intern - Geotechnical",
+     "Lubbock, TX, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4222",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-11-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4235",
+     "Geotechnical Intern",
+     "Lenexa, KS, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4235",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4288",
+     "Materials Department Intern",
+     "Powell, TN, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4288",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-11-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4291",
+     "Geotechnical/Geophysical Department Intern",
+     "Powell, TN, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4291",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-11-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4293",
+     "Geotechnical/Geophysical Department Intern",
+     "Chattanooga, TN, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4293",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-11-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4295",
+     "Materials Department Intern",
+     "Nashville, TN, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4295",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4298",
+     "Geotechnical Department Intern",
+     "Nashville, TN, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4298",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-11-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4314",
+     "Construction Materials Services Intern",
+     "Austin, TX, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4314",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-11-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4351",
+     "Construction Materials Testing (CMT) Intern",
+     "Lawrenceville, GA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4351",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4378",
+     "Intern - Construction Materials",
+     "Dallas, TX, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4378",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-12-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4380",
+     "Intern - Geotechnical",
+     "Dallas, TX, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4380",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-12-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4391",
+     "Environmental & Geotechnical Intern",
+     "Auburn, AL, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4391",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4392",
+     "Construction Materials Testing (CMT) Intern",
+     "Auburn, AL, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4392",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4394",
+     "Geotechnical Intern",
+     "Columbus, GA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4394",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4396",
+     "Geotechnical Intern",
+     "Macon, GA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4396",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4397",
+     "Construction Materials Testing (CMT) Intern",
+     "Macon, GA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4397",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4420",
+     "Materials Intern",
+     "Lenexa, KS, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4420",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4428",
+     "Geotechnical Summer Intern",
+     "Lufkin, TX, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4428",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4431",
+     "Construction Materials Intern",
+     "United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4431",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-11-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4492",
+     "Geotechnical Engineering Intern",
+     "Rochester, NY, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4492",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4528",
+     "Construction Materials Testing Intern",
+     "Morgantown, WV, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4528",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-12-04",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4529",
+     "Construction Materials Testing Intern",
+     "Pittsburgh, PA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4529",
+     "title_exclude",
+     "construction materials",
+     {
+      "posted": "2026-12-04",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4533",
+     "Materials Intern 2027",
+     "Springfield, MO, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4533",
+     "title_exclude_unless",
+     "materials",
+     {
+      "posted": "2026-12-04",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4578",
+     "Geotechnical Intern",
+     "Colton, CA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4578",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-12-07",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4623",
+     "Geotechnical Intern",
+     "Harrisburg, PA, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4623",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 69
+  },
+  "Wacker": {
+   "rows": [],
+   "n": 0
+  },
+  "SK hynix America": {
+   "rows": [],
+   "n": 0
+  },
+  "Occidental": {
+   "rows": [],
+   "n": 0
+  },
+  "Fortune Brands": {
+   "rows": [],
+   "n": 0
+  },
+  "Clark Construction": {
+   "rows": [
+    [
+     "/job/Charleston-SC/Summer-Associate---Water-Wastewater--Summer-2027-_R5025813",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Charleston, SC",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Charleston-SC/Summer-Associate---Water-Wastewater--Summer-2027-_R5025813",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-12-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Myrtle-Beach-SC/Summer-Associate--Summer-2027-_R5025417",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Myrtle Beach, SC",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Myrtle-Beach-SC/Summer-Associate--Summer-2027-_R5025417",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-12-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Louisa-VA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024347-1",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Louisa, VA",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Louisa-VA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024347-1",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-12-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Atlanta-GA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024348-1",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Atlanta, GA",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Atlanta-GA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024348-1",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-12-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Philadelphia-PA/Summer-Associate---Water-Wastewater--Summer-2027-_R5025590",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Philadelphia, PA\u00a0",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Philadelphia-PA/Summer-Associate---Water-Wastewater--Summer-2027-_R5025590",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-12-09",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 5
+  },
+  "Hensel Phelps": {
+   "rows": [
+    [
+     "1430284000",
+     "Estimating Intern",
+     "US",
+     "https://careers.henselphelps.com/job/Estimating-Intern/1430284000/",
+     "title_exclude_unless",
+     "estimating",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
+  "Autodesk": {
+   "rows": [],
+   "n": 0
+  },
+  "QuidelOrtho": {
+   "rows": [],
+   "n": 0
+  },
+  "Rendezvous Robotics": {
+   "rows": [
+    [
+     "4332465009",
+     "GNC Intern (Spring 2027)",
+     "Golden, CO",
+     "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4332465009",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-07-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4329123009",
+     "Mechanical Engineering Intern (Spring 2027)",
+     "Golden, CO",
+     "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4329123009",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-07-22",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 2
+  },
+  "Nintendo": {
+   "rows": [
+    [
+     "4470048009",
+     "Intern - Software Engineer, Audio (NTD)",
+     "Redmond, WA",
+     "https://careers.nintendo.com/?gh_jid=4470048009",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-10-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4472147009",
+     "Intern - Software Engineer, Connectivity (NTD)",
+     "Redmond, WA",
+     "https://careers.nintendo.com/?gh_jid=4472147009",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4471972009",
+     "Intern - Software Engineer, CPU Debugger (NTD)",
+     "Redmond, WA",
+     "https://careers.nintendo.com/?gh_jid=4471972009",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-10-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4469762009",
+     "Intern - Software Engineer, CPU Profiler (NTD)",
+     "Redmond, WA",
+     "https://careers.nintendo.com/?gh_jid=4469762009",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-10-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4472002009",
+     "Intern - Software Engineer, DevOps (NTD)",
+     "Redmond, WA",
+     "https://careers.nintendo.com/?gh_jid=4472002009",
+     "title_exclude",
+     "devops",
+     {
+      "posted": "2026-10-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4473550009",
+     "Intern - Software Engineer, Graphics (NTD)",
+     "Redmond, WA",
+     "https://careers.nintendo.com/?gh_jid=4473550009",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-10-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4473568009",
+     "Intern - Software Engineer, Performance Tools (NTD)",
+     "Redmond, WA",
+     "https://careers.nintendo.com/?gh_jid=4473568009",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-10-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4469778009",
+     "Intern - Software Engineer, Platform Security (NTD)",
+     "Redmond, WA",
+     "https://careers.nintendo.com/?gh_jid=4469778009",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-10-28",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 8
+  },
+  "Atoms": {
+   "rows": [
+    [
+     "8980582002",
+     "Electrical Engineering Intern",
+     "San Francisco, CA",
+     "https://job-boards.greenhouse.io/atoms/jobs/8980582002",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8356100002",
+     "Software Engineering Intern - 2027 Summer Term ",
+     "San Francisco, CA",
+     "https://job-boards.greenhouse.io/atoms/jobs/8356100002",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-01-06",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 2
   },
   "Relativity Space": {
    "rows": [],
@@ -13285,59 +14611,6 @@
    "rows": [],
    "n": 0
   },
-  "Saronic": {
-   "rows": [
-    [
-     "c7779462-3c4c-44d9-8314-1be93a0e478a",
-     "Electrical Engineer Intern (Summer 2027)",
-     "Austin, TX",
-     "https://jobs.ashbyhq.com/saronic/c7779462-3c4c-44d9-8314-1be93a0e478a",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "60afb634-5515-4347-824a-3816735541c2",
-     "Software Engineer Intern (Summer 2027)",
-     "Austin, TX",
-     "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-09-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "45058422-8f60-426d-af8a-a5567d68deb7",
-     "EHS Intern (Summer 2027)",
-     "Austin, TX",
-     "https://jobs.ashbyhq.com/saronic/45058422-8f60-426d-af8a-a5567d68deb7",
-     "title_exclude_unless",
-     "ehs",
-     {
-      "posted": "2026-09-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1",
-     "Enterprise Technology Intern - AI and Automation (Summer 2027)",
-     "Austin, TX",
-     "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-09-09",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 4
-  },
   "Fervo Energy": {
    "rows": [],
    "n": 0
@@ -13820,14 +15093,6 @@
    "rows": [],
    "n": 0
   },
-  "Group14": {
-   "rows": [],
-   "n": 0
-  },
-  "Fathom": {
-   "rows": [],
-   "n": 0
-  },
   "Rondo Energy": {
    "rows": [],
    "n": 0
@@ -13891,10 +15156,6 @@
    "n": 0
   },
   "Radiant": {
-   "rows": [],
-   "n": 0
-  },
-  "Lydian": {
    "rows": [],
    "n": 0
   },
@@ -14034,10 +15295,6 @@
     ]
    ],
    "n": 11
-  },
-  "Apex Space": {
-   "rows": [],
-   "n": 0
   },
   "Muon Space": {
    "rows": [
@@ -14215,7 +15472,7 @@
      "title_exclude",
      "analytics intern",
      {
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "first_seen": ""
      }
     ],
@@ -14227,7 +15484,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "first_seen": ""
      }
     ],
@@ -14598,10 +15855,6 @@
    "rows": [],
    "n": 0
   },
-  "Neros": {
-   "rows": [],
-   "n": 0
-  },
   "Mach Industries": {
    "rows": [
     [
@@ -14872,35 +16125,6 @@
    "rows": [],
    "n": 0
   },
-  "Zipline": {
-   "rows": [
-    [
-     "8020865003",
-     "Firmware Engineer Intern (Summer 2027) ",
-     "South San Francisco, California, USA",
-     "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003",
-     "title_exclude",
-     "firmware engineer",
-     {
-      "posted": "2026-10-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "7999929003",
-     "Flight Test Engineer Intern (Spring 2027)",
-     "South San Francisco, California, USA",
-     "https://www.zipline.com/open-roles/7999929003?gh_jid=7999929003",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-09-21",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 2
-  },
   "Electric Hydrogen": {
    "rows": [],
    "n": 0
@@ -15146,36 +16370,11 @@
    "rows": [],
    "n": 0
   },
-  "Arkema": {
-   "rows": [],
-   "n": 0
-  },
   "Ball Corp": {
    "rows": [],
    "n": 0
   },
   "AGCO": {
-   "rows": [],
-   "n": 0
-  },
-  "Ingersoll Rand": {
-   "rows": [
-    [
-     "1461118600",
-     "Manufacturing Engineer Intern - Fall",
-     "Charleroi, PA, US, 15022",
-     "https://careers.irco.com/job/Charleroi-Manufacturing-Engineer-Intern-Fall-PA-15022/1461118600/",
-     "title_exclude",
-     "fall",
-     {
-      "posted": "2026-12-23",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
-  "Timken": {
    "rows": [],
    "n": 0
   },
@@ -15238,18 +16437,6 @@
   },
   "Honeywell": {
    "rows": [
-    [
-     "121344",
-     "High School Intern (WA) - Engineering (US Persons)",
-     "Redmond, WA, United States",
-     "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121344",
-     "title_exclude",
-     "high school",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ],
     [
      "119690",
      "Electrical Engineering - Summer 2027 Intern (U.S. Person Required)",
@@ -15443,6 +16630,18 @@
      }
     ],
     [
+     "121344",
+     "High School Intern (WA) - Engineering (US Persons)",
+     "Redmond, WA, United States",
+     "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121344",
+     "title_exclude",
+     "high school",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ],
+    [
      "121380",
      "Honeywell Aerospace IT Intern / Co-Op",
      "United States",
@@ -15546,119 +16745,6 @@
    ],
    "n": 2
   },
-  "Texas Instruments": {
-   "rows": [
-    [
-     "25015924",
-     "Analog Design Engineering Intern - ATD",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25015924",
-     "title_exclude_unless",
-     "analog",
-     {
-      "posted": "2026-10-07",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25016340",
-     "Systems Engineering Intern - MEMS",
-     "Santa Clara, CA, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016340",
-     "title_exclude",
-     "mems",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25016336",
-     "Systems Engineering Intern (Robotics and AI) at Kilby Labs",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336",
-     "title_exclude",
-     "kilby",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25016339",
-     "Synthetic Data for Edge AI System Engineer Intern",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016339",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25016331",
-     "Compute In-Memory System Engineer Intern",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016331",
-     "title_exclude_unless",
-     "compute in-memory",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25016332",
-     "Systems Engineering Intern - Edge AI",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25017474",
-     "2027 Manufacturing Technician Intern (Dallas/Richardson, TX)",
-     "Richardson, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017474",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25020319",
-     "Analog IC Design (AI/ML) Engineering Intern",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-11-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "25020328",
-     "Machine Learning Research Engineering Intern - Kilby Labs",
-     "Dallas, TX, United States",
-     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328",
-     "title_exclude",
-     "machine learning",
-     {
-      "posted": "2026-12-01",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 9
-  },
   "Skyworks": {
    "rows": [
     [
@@ -15754,10 +16840,6 @@
    "n": 1
   },
   "onsemi": {
-   "rows": [],
-   "n": 0
-  },
-  "Oak Ridge": {
    "rows": [],
    "n": 0
   },
@@ -15991,839 +17073,6 @@
    ],
    "n": 2
   },
-  "Terracon": {
-   "rows": [
-    [
-     "4722",
-     "Intern (Geotechnical)",
-     "Tucson, AZ, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4722",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-12-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3701",
-     "Materials Engineering Intern 2027",
-     "Rochester, MN, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3701",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-12-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4607",
-     "Materials Intern",
-     "Winter Park, FL, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4607",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4659",
-     "Geotechnical Intern (Alternate Delivery)",
-     "Charlotte, NC, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4659",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-12-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4707",
-     "Geotechnical Intern",
-     "Theodore, AL, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4707",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-12-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4732",
-     "Geotechnical Intern 2027",
-     "Springfield, MO, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4732",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-12-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "2573",
-     "Materials  Intern",
-     "Houston, TX, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2573",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "2940",
-     "Specialty Engineering and Consulting Intern - CU Boulder",
-     "Wheat Ridge, CO, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2940",
-     "title_exclude_unless",
-     "consulting",
-     {
-      "posted": "2026-08-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3048",
-     "2027 Summer Materials Dept Intern",
-     "Charlotte, NC, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3048",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3159",
-     "Construction Materials Testing/Engineering Intern - Summer 2027",
-     "Omaha, NE, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3159",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3160",
-     "Summer Engineering Technician - Summer 2027",
-     "Omaha, NE, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3160",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3161",
-     "Construction Materials Testing/Engineering Intern - Summer 2027",
-     "Lincoln, NE, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3161",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3162",
-     "Summer Engineering Technician - Summer 2027",
-     "Lincoln, NE, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3162",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3274",
-     "Geotechnical Intern - Summer 2027",
-     "Des Moines, IA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3274",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3275",
-     "Construction Materials Testing/Engineering Intern - Summer 2027",
-     "Des Moines, IA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3275",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3279",
-     "Construction Materials Testing / Engineering Intern - Summer 2027",
-     "Cedar Rapids, IA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3279",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3281",
-     "Summer Engineering/Construction Materials Testing Technician - Summer 2027",
-     "Cedar Rapids, IA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3281",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3283",
-     "Geotechnical Intern - Summer 2027",
-     "Cedar Rapids, IA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3283",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3285",
-     "Geotechnical Intern - Summer 2027",
-     "Bettendorf, IA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3285",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3437",
-     "Materials Engineering Intern 2027",
-     "Saint Paul, MN, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3437",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-09-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3542",
-     "Geotechnical Intern",
-     "Saint Louis, MO, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3542",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-09-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3573",
-     "Geotechnical Intern",
-     "Mountlake Terrace, WA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3573",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3623",
-     "Materials Intern",
-     "Saint Louis, MO, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3623",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-10-06",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3736",
-     "Specialty Engineering and Consulting Intern",
-     "Wheat Ridge, CO, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3736",
-     "title_exclude_unless",
-     "consulting",
-     {
-      "posted": "2026-10-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3869",
-     "Geotechnical Intern",
-     "Savannah, GA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3869",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-10-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3870",
-     "Materials Testing Intern",
-     "Savannah, GA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3870",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-10-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3881",
-     "Terracon Summer Internship & Co-Op Program - Geotechnical",
-     "Concord, CA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3881",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-10-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3882",
-     "Terracon Summer Internship & Co-Op Program - Geotechnical",
-     "Sacramento, CA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3882",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-10-26",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3883",
-     "Terracon Summer Internship & Co-Op Program - Geotechnical",
-     "Lodi, CA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3883",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-10-26",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3903",
-     "Geotechnical Intern",
-     "North Charleston, SC, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3903",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-10-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3911",
-     "Geotechnical Internship - Summer 2027",
-     "Midvale, UT, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3911",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-10-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3919",
-     "Geotechnical Intern",
-     "Greenville, SC, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3919",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-10-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3920",
-     "Materials Testing Intern",
-     "Greenville, SC, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3920",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-10-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4054",
-     "Geotechnical Intern",
-     "Columbia, SC, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4054",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-11-04",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4055",
-     "Materials Testing Intern",
-     "Columbia, SC, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4055",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-11-04",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4086",
-     "Terracon Summer Internship & Co-Op Program - Materials",
-     "Sacramento, CA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4086",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-11-04",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4087",
-     "Terracon Summer Internship & Co-Op Program - Materials",
-     "Concord, CA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4087",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-11-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4088",
-     "Terracon Summer Internship & Co-Op Program - Materials",
-     "Lodi, CA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4088",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-11-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4090",
-     "Intern - Geotechnical",
-     "Portland, OR, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4090",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-11-05",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4092",
-     "Construction Materials Engineering Intern",
-     "Waco, TX, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4092",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-11-04",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4166",
-     "Geotechnical Intern",
-     "Lawrenceville, GA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4166",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-11-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4216",
-     "Intern - Materials",
-     "Midland, TX, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4216",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-11-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4217",
-     "Intern - Materials",
-     "Amarillo, TX, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4217",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-11-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4220",
-     "Intern - Materials",
-     "Lubbock, TX, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4220",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-11-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4222",
-     "Intern - Geotechnical",
-     "Lubbock, TX, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4222",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-11-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4235",
-     "Geotechnical Intern",
-     "Lenexa, KS, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4235",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4288",
-     "Materials Department Intern",
-     "Powell, TN, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4288",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-11-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4291",
-     "Geotechnical/Geophysical Department Intern",
-     "Powell, TN, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4291",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-11-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4293",
-     "Geotechnical/Geophysical Department Intern",
-     "Chattanooga, TN, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4293",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-11-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4295",
-     "Materials Department Intern",
-     "Nashville, TN, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4295",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4298",
-     "Geotechnical Department Intern",
-     "Nashville, TN, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4298",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-11-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4314",
-     "Construction Materials Services Intern",
-     "Austin, TX, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4314",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-11-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4351",
-     "Construction Materials Testing (CMT) Intern",
-     "Lawrenceville, GA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4351",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4378",
-     "Intern - Construction Materials",
-     "Dallas, TX, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4378",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-12-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4380",
-     "Intern - Geotechnical",
-     "Dallas, TX, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4380",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-12-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4391",
-     "Environmental & Geotechnical Intern",
-     "Auburn, AL, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4391",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4392",
-     "Construction Materials Testing (CMT) Intern",
-     "Auburn, AL, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4392",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4394",
-     "Geotechnical Intern",
-     "Columbus, GA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4394",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4396",
-     "Geotechnical Intern",
-     "Macon, GA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4396",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4397",
-     "Construction Materials Testing (CMT) Intern",
-     "Macon, GA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4397",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4420",
-     "Materials Intern",
-     "Lenexa, KS, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4420",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4428",
-     "Geotechnical Summer Intern",
-     "Lufkin, TX, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4428",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4431",
-     "Construction Materials Intern",
-     "United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4431",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-11-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4492",
-     "Geotechnical Engineering Intern",
-     "Rochester, NY, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4492",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4528",
-     "Construction Materials Testing Intern",
-     "Morgantown, WV, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4528",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-12-04",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4529",
-     "Construction Materials Testing Intern",
-     "Pittsburgh, PA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4529",
-     "title_exclude",
-     "construction materials",
-     {
-      "posted": "2026-12-04",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4533",
-     "Materials Intern 2027",
-     "Springfield, MO, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4533",
-     "title_exclude_unless",
-     "materials",
-     {
-      "posted": "2026-12-04",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4578",
-     "Geotechnical Intern",
-     "Colton, CA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4578",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-12-07",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4623",
-     "Geotechnical Intern",
-     "Harrisburg, PA, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4623",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 69
-  },
   "Westinghouse": {
    "rows": [
     [
@@ -16906,10 +17155,6 @@
     ]
    ],
    "n": 1
-  },
-  "Wacker": {
-   "rows": [],
-   "n": 0
   },
   "RPM International": {
    "rows": [],
@@ -17123,10 +17368,6 @@
    ],
    "n": 8
   },
-  "SK hynix America": {
-   "rows": [],
-   "n": 0
-  },
   "Peloton": {
    "rows": [],
    "n": 0
@@ -17139,11 +17380,11 @@
    "rows": [],
    "n": 0
   },
-  "ExxonMobil": {
+  "Chevron": {
    "rows": [],
    "n": 0
   },
-  "Occidental": {
+  "ExxonMobil": {
    "rows": [],
    "n": 0
   },
@@ -17442,10 +17683,6 @@
    ],
    "n": 3
   },
-  "Fortune Brands": {
-   "rows": [],
-   "n": 0
-  },
   "Skydweller": {
    "rows": [],
    "n": 0
@@ -17563,6 +17800,18 @@
   "Stantec": {
    "rows": [
     [
+     "1009457",
+     "Transmission Line Engineering Intern - Energy & Resources (Spring 2027)",
+     "Salt Lake City, UT, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009457",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-12-23",
+      "first_seen": ""
+     }
+    ],
+    [
      "1008075",
      "Civil/Geotechnical Engineering Intern - Energy & Resources (Summer 2027)",
      "Denver, CO, United States",
@@ -17583,30 +17832,6 @@
      "transportation",
      {
       "posted": "2026-12-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009457",
-     "Transmission Line Engineering Intern - Energy & Resources (Spring 2027)",
-     "Salt Lake City, UT, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009457",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-12-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009204",
-     "Structural Engineering Intern - Mining (Summer 2027)",
-     "Chandler, AZ, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009204",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-11",
       "first_seen": ""
      }
     ],
@@ -18269,6 +18494,18 @@
       "posted": "2026-12-08",
       "first_seen": ""
      }
+    ],
+    [
+     "1009204",
+     "Structural Engineering Intern - Mining (Summer 2027)",
+     "Chandler, AZ, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009204",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
     ]
    ],
    "n": 59
@@ -18570,88 +18807,6 @@
    "rows": [],
    "n": 0
   },
-  "Clark Construction": {
-   "rows": [
-    [
-     "/job/Charleston-SC/Summer-Associate---Water-Wastewater--Summer-2027-_R5025813",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Charleston, SC",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Charleston-SC/Summer-Associate---Water-Wastewater--Summer-2027-_R5025813",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-12-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Myrtle-Beach-SC/Summer-Associate--Summer-2027-_R5025417",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Myrtle Beach, SC",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Myrtle-Beach-SC/Summer-Associate--Summer-2027-_R5025417",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-12-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Louisa-VA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024347-1",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Louisa, VA",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Louisa-VA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024347-1",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-12-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Atlanta-GA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024348-1",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Atlanta, GA",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Atlanta-GA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024348-1",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-12-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Philadelphia-PA/Summer-Associate---Water-Wastewater--Summer-2027-_R5025590",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Philadelphia, PA\u00a0",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Philadelphia-PA/Summer-Associate---Water-Wastewater--Summer-2027-_R5025590",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-12-09",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 5
-  },
-  "Hensel Phelps": {
-   "rows": [
-    [
-     "1430284000",
-     "Estimating Intern",
-     "US",
-     "https://careers.henselphelps.com/job/Estimating-Intern/1430284000/",
-     "title_exclude_unless",
-     "estimating",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
   "Holder Construction": {
    "rows": [],
    "n": 0
@@ -18871,10 +19026,6 @@
    "rows": [],
    "n": 0
   },
-  "Autodesk": {
-   "rows": [],
-   "n": 0
-  },
   "Komatsu America": {
    "rows": [
     [
@@ -19056,14 +19207,14 @@
   "Qualcomm": {
    "rows": [
     [
-     "446720737089",
-     "Embedded Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720737089",
+     "446720740636",
+     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740636",
      "title_exclude_unless",
-     "embedded",
+     "cyber",
      {
-      "posted": "2026-09-18",
+      "posted": "2026-08-25",
       "first_seen": ""
      }
     ],
@@ -19116,26 +19267,14 @@
      }
     ],
     [
-     "446720740636",
-     "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740636",
+     "446720737089",
+     "Embedded Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720737089",
      "title_exclude_unless",
-     "cyber",
+     "embedded",
      {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720741668",
-     "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720741668",
-     "title_exclude",
-     "cloud",
-     {
-      "posted": "2026-08-25",
+      "posted": "2026-09-18",
       "first_seen": ""
      }
     ],
@@ -19152,24 +19291,36 @@
      }
     ],
     [
-     "446720740529",
-     "Software Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740529",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
      "446720740540",
      "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
      "San Diego, California, United States of America",
      "https://careers.qualcomm.com/careers/job/446720740540",
      "title_exclude",
      "citizenship required",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720741668",
+     "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720741668",
+     "title_exclude",
+     "cloud",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740529",
+     "Software Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740529",
+     "title_exclude_unless",
+     "software",
      {
       "posted": "2026-09-18",
       "first_seen": ""
@@ -19188,7 +19339,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "first_seen": ""
      }
     ],
@@ -19200,7 +19351,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "first_seen": ""
      }
     ],
@@ -19212,7 +19363,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-08",
+      "posted": "2026-12-09",
       "first_seen": ""
      }
     ],
@@ -19224,7 +19375,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-08",
+      "posted": "2026-12-09",
       "first_seen": ""
      }
     ],
@@ -19236,7 +19387,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "first_seen": ""
      }
     ],
@@ -19248,7 +19399,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "first_seen": ""
      }
     ],
@@ -19260,7 +19411,7 @@
      "title_exclude_unless",
      "construction",
      {
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "first_seen": ""
      }
     ],
@@ -19272,7 +19423,7 @@
      "title_exclude_unless",
      "construction",
      {
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "first_seen": ""
      }
     ],
@@ -19284,7 +19435,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "first_seen": ""
      }
     ],
@@ -20208,6 +20359,10 @@
    "rows": [],
    "n": 0
   },
+  "Torch Technologies": {
+   "rows": [],
+   "n": 0
+  },
   "Enovix": {
    "rows": [],
    "n": 0
@@ -20472,6 +20627,10 @@
    ],
    "n": 6
   },
+  "Koppers": {
+   "rows": [],
+   "n": 0
+  },
   "KPFF": {
    "rows": [
     [
@@ -20714,42 +20873,13 @@
    "rows": [],
    "n": 0
   },
-  "QuidelOrtho": {
+  "Sulzer": {
    "rows": [],
    "n": 0
   },
   "Lexington Medical": {
    "rows": [],
    "n": 0
-  },
-  "Rendezvous Robotics": {
-   "rows": [
-    [
-     "4332465009",
-     "GNC Intern (Spring 2027)",
-     "Golden, CO",
-     "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4332465009",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-07-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4329123009",
-     "Mechanical Engineering Intern (Spring 2027)",
-     "Golden, CO",
-     "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4329123009",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-07-22",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 2
   },
   "\ufeffGeneral Matter": {
    "rows": [
@@ -20896,18 +21026,6 @@
      }
     ],
     [
-     "4418564009",
-     " Transportation Engineering Intern - Summer 2027",
-     "Nashville, TN",
-     "https://www.f-w.com/job-search/?gh_jid=4418564009",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
      "4418533009",
      " Transportation Engineering Intern - Summer 2027",
      "Champaign, IL",
@@ -20918,105 +21036,16 @@
       "posted": "2026-09-24",
       "first_seen": ""
      }
-    ]
-   ],
-   "n": 8
-  },
-  "Nintendo": {
-   "rows": [
-    [
-     "4470048009",
-     "Intern - Software Engineer, Audio (NTD)",
-     "Redmond, WA",
-     "https://careers.nintendo.com/?gh_jid=4470048009",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-10-28",
-      "first_seen": ""
-     }
     ],
     [
-     "4472147009",
-     "Intern - Software Engineer, Connectivity (NTD)",
-     "Redmond, WA",
-     "https://careers.nintendo.com/?gh_jid=4472147009",
+     "4418564009",
+     " Transportation Engineering Intern - Summer 2027",
+     "Nashville, TN",
+     "https://www.f-w.com/job-search/?gh_jid=4418564009",
      "title_exclude_unless",
-     "software",
+     "transportation",
      {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4471972009",
-     "Intern - Software Engineer, CPU Debugger (NTD)",
-     "Redmond, WA",
-     "https://careers.nintendo.com/?gh_jid=4471972009",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-10-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4469762009",
-     "Intern - Software Engineer, CPU Profiler (NTD)",
-     "Redmond, WA",
-     "https://careers.nintendo.com/?gh_jid=4469762009",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-10-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4472002009",
-     "Intern - Software Engineer, DevOps (NTD)",
-     "Redmond, WA",
-     "https://careers.nintendo.com/?gh_jid=4472002009",
-     "title_exclude",
-     "devops",
-     {
-      "posted": "2026-10-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4473550009",
-     "Intern - Software Engineer, Graphics (NTD)",
-     "Redmond, WA",
-     "https://careers.nintendo.com/?gh_jid=4473550009",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-10-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4473568009",
-     "Intern - Software Engineer, Performance Tools (NTD)",
-     "Redmond, WA",
-     "https://careers.nintendo.com/?gh_jid=4473568009",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-10-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4469778009",
-     "Intern - Software Engineer, Platform Security (NTD)",
-     "Redmond, WA",
-     "https://careers.nintendo.com/?gh_jid=4469778009",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-10-28",
+      "posted": "2026-09-24",
       "first_seen": ""
      }
     ]
@@ -21063,35 +21092,6 @@
     ]
    ],
    "n": 3
-  },
-  "Atoms": {
-   "rows": [
-    [
-     "8980582002",
-     "Electrical Engineering Intern",
-     "San Francisco, CA",
-     "https://job-boards.greenhouse.io/atoms/jobs/8980582002",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8356100002",
-     "Software Engineering Intern - 2027 Summer Term ",
-     "San Francisco, CA",
-     "https://job-boards.greenhouse.io/atoms/jobs/8356100002",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-01-06",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 2
   },
   "DLR Group": {
    "rows": [
