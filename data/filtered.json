@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "companies": {
   "AtkinsRealis": {
    "rows": [
@@ -3422,10 +3422,6 @@
    "n": 0
   },
   "Air Products": {
-   "rows": [],
-   "n": 0
-  },
-  "Kimberly-Clark": {
    "rows": [],
    "n": 0
   },
@@ -11980,23 +11976,11 @@
    "rows": [],
    "n": 0
   },
-  "Yeti": {
-   "rows": [],
-   "n": 0
-  },
-  "Otis": {
-   "rows": [],
-   "n": 0
-  },
   "Williams Companies": {
    "rows": [],
    "n": 0
   },
   "Devon Energy": {
-   "rows": [],
-   "n": 0
-  },
-  "Crown Holdings": {
    "rows": [],
    "n": 0
   },
@@ -12080,10 +12064,6 @@
     ]
    ],
    "n": 5
-  },
-  "Koppers": {
-   "rows": [],
-   "n": 0
   },
   "Daimler Truck North America": {
    "rows": [],
@@ -12188,10 +12168,6 @@
    "n": 1
   },
   "Canadian Solar": {
-   "rows": [],
-   "n": 0
-  },
-  "Sulzer": {
    "rows": [],
    "n": 0
   },
@@ -12398,10 +12374,6 @@
    "rows": [],
    "n": 0
   },
-  "Nevro": {
-   "rows": [],
-   "n": 0
-  },
   "Talen Energy": {
    "rows": [],
    "n": 0
@@ -12410,9 +12382,192 @@
    "rows": [],
    "n": 0
   },
+  "Graco": {
+   "rows": [
+    [
+     "/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
+     "Environment, Health and Safety (EHS) Data Analytics Intern",
+     "Dayton, Minnesota, USA (French Lake)",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
+     "title_exclude",
+     "analytics intern",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
+     "Engineering Technician Intern",
+     "Dayton, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-12-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
+     "Electrical Engineering Intern",
+     "Dexter, Michigan, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
+     "Manufacturing Engineering Co-op (January - August 2027)",
+     "Dayton, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
+     "title_exclude",
+     "january",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
+     "Manufacturing Engineering Co-op (January - August 2027)",
+     "Rogers, Minnesota, USA (David Koch Center)",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
+     "title_exclude",
+     "january",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
+     "Manufacturing Engineering Co-Op (January - August 2027)",
+     "Anoka, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
+     "title_exclude",
+     "january",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 6
+  },
+  "Zebra": {
+   "rows": [],
+   "n": 0
+  },
+  "Kinetico": {
+   "rows": [],
+   "n": 0
+  },
   "Relativity Space": {
    "rows": [],
    "n": 0
+  },
+  "Rocket Lab": {
+   "rows": [
+    [
+     "7990683003",
+     "Electrical Engineering Intern Summer 2027",
+     "Long Beach, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "7998598003",
+     "Electrical Engineering Intern Summer 2027",
+     "Pasadena, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8042094003",
+     "Ground Systems Engineering Intern Spring 2027",
+     "Middle River, MD",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/8042094003",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-11-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "7984943003",
+     "Manufacturing Engineering Intern Spring 2027",
+     "Long Beach, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8042031003",
+     "Quality Engineering Intern Spring 2027",
+     "Long Beach, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/8042031003",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 5
+  },
+  "SpaceX": {
+   "rows": [],
+   "n": 0
+  },
+  "Astra": {
+   "rows": [],
+   "n": 0
+  },
+  "Archer Aviation": {
+   "rows": [],
+   "n": 0
+  },
+  "Epirus": {
+   "rows": [],
+   "n": 0
+  },
+  "Divergent": {
+   "rows": [
+    [
+     "5510181008",
+     "Summer 2027 Business Development (Aerospace & Defense) Intern",
+     "Washington, District of Columbia, United States",
+     "https://job-boards.greenhouse.io/divergent/jobs/5510181008",
+     "title_exclude_unless",
+     "business",
+     {
+      "posted": "2026-12-21",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
   },
   "Hermeus": {
    "rows": [
@@ -12562,7 +12717,7 @@
     ],
     [
      "6b65768c-a8b2-4c77-8d5f-f407e32bb878",
-     "Structures Engineering Intern - Spring/Summer/Fall 2027",
+     "Structures Engineering Intern - Spring/Fall 2027",
      "Los Angeles, CA",
      "https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878",
      "title_exclude",
@@ -12574,25 +12729,13 @@
     ],
     [
      "60b5d40a-1065-4bd2-8c72-6b2fb69d4761",
-     "Structures/Mechanical Engineering Intern - Spring/Fall 2027",
+     "Structures/Mechanical Engineering Intern - Fall 2027",
      "Atlanta, GA",
      "https://jobs.lever.co/hermeus/60b5d40a-1065-4bd2-8c72-6b2fb69d4761",
      "title_exclude",
-     "spring",
+     "fall 2027",
      {
       "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "643fd7b7-9015-43a1-aa2b-a54f117b403c",
-     "Subsystem Test Engineering Intern - Spring/Summer 2027",
-     "Atlanta, GA",
-     "https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c",
-     "title_exclude",
-     "spring",
-     {
-      "posted": "2026-09-01",
       "first_seen": ""
      }
     ],
@@ -12609,7 +12752,7 @@
      }
     ]
    ],
-   "n": 16
+   "n": 15
   },
   "Skydio": {
    "rows": [
@@ -12876,2311 +13019,6 @@
     ]
    ],
    "n": 11
-  },
-  "Fervo Energy": {
-   "rows": [],
-   "n": 0
-  },
-  "Sila Nano": {
-   "rows": [],
-   "n": 0
-  },
-  "Redwood Materials": {
-   "rows": [],
-   "n": 0
-  },
-  "Hyliion": {
-   "rows": [],
-   "n": 0
-  },
-  "PsiQuantum": {
-   "rows": [],
-   "n": 0
-  },
-  "Aeva": {
-   "rows": [],
-   "n": 0
-  },
-  "Diligent Robotics": {
-   "rows": [],
-   "n": 0
-  },
-  "Kodiak Robotics": {
-   "rows": [
-    [
-     "4562504009",
-     "Hardware Internships - General Application",
-     "Mountain View, CA",
-     "https://job-boards.greenhouse.io/kodiak/jobs/4562504009",
-     "title_exclude_unless",
-     "hardware",
-     {
-      "posted": "2026-12-21",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
-  "Twelve": {
-   "rows": [],
-   "n": 0
-  },
-  "Seurat Technologies": {
-   "rows": [],
-   "n": 0
-  },
-  "SES AI": {
-   "rows": [],
-   "n": 0
-  },
-  "Kairos Power": {
-   "rows": [
-    [
-     "6123620004",
-     "Civil Engineering Internship - Summer 2027",
-     "Alameda, CA, Albuquerque, NM or Oak Ridge TN ",
-     "https://job-boards.greenhouse.io/kairospower/jobs/6123620004",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-07-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "6123657004",
-     "Electrical Engineering Internship - Summer 2027",
-     "Alameda, CA, Albuquerque, NM or Oak Ridge, TN ",
-     "https://job-boards.greenhouse.io/kairospower/jobs/6123657004",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-07-23",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 2
-  },
-  "Pacific Fusion": {
-   "rows": [
-    [
-     "4505668009",
-     "Summer 2027 HPC/DevOps Engineering Intern",
-     "San Leandro, CA",
-     "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009",
-     "title_exclude",
-     "devops",
-     {
-      "posted": "2026-11-16",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
-  "Malta": {
-   "rows": [],
-   "n": 0
-  },
-  "Stellantis": {
-   "rows": [],
-   "n": 0
-  },
-  "Continental": {
-   "rows": [],
-   "n": 0
-  },
-  "Graco": {
-   "rows": [
-    [
-     "/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
-     "Environment, Health and Safety (EHS) Data Analytics Intern",
-     "Dayton, Minnesota, USA (French Lake)",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
-     "title_exclude",
-     "analytics intern",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
-     "Engineering Technician Intern",
-     "Dayton, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-12-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
-     "Electrical Engineering Intern",
-     "Dexter, Michigan, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
-     "Manufacturing Engineering Co-op (January - August 2027)",
-     "Dayton, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-op--January---August-2027-_R0023612",
-     "title_exclude",
-     "january",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
-     "Manufacturing Engineering Co-op (January - August 2027)",
-     "Rogers, Minnesota, USA (David Koch Center)",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-op--January---August-2027-_R0023611",
-     "title_exclude",
-     "january",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
-     "Manufacturing Engineering Co-Op (January - August 2027)",
-     "Anoka, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023507",
-     "title_exclude",
-     "january",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 6
-  },
-  "Protolabs": {
-   "rows": [],
-   "n": 0
-  },
-  "Albedo": {
-   "rows": [],
-   "n": 0
-  },
-  "Huntington Ingalls": {
-   "rows": [
-    [
-     "1330996900",
-     "MECHANICAL ENGINEER SKILLBRIDGE INTERN (PLANT OPERATIONS",
-     "Newport News, Virginia, United States",
-     "https://careers.huntingtoningalls.com/job/Newport-News-MECHANICAL-ENGINEER-SKILLBRIDGE-INTERN-%28PLANT-OPERATIONS-Virg/1330996900/",
-     "title_exclude",
-     "skillbridge",
-     {
-      "posted": "2026-12-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1314827300",
-     "PROJECT MANAGEMENT ANALYST SKILLBRIDGE INTERN",
-     "Newport News, Virginia, United States",
-     "https://careers.huntingtoningalls.com/job/Newport-News-PROJECT-MANAGEMENT-ANALYST-SKILLBRIDGE-INTERN-Virg/1314827300/",
-     "title_exclude",
-     "skillbridge",
-     {
-      "posted": "2026-12-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1430056400",
-     "2027 COLLEGE SUMMER INTERN - INFRASTRUCTURE & SUSTAINABILITY",
-     "Pascagoula, Mississippi, United States",
-     "https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-INFRASTRUCTURE-&-SUSTAINABILITY-Miss/1430056400/",
-     "title_exclude_unless",
-     "infrastructure & sustainability",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1330996400",
-     "STRUCTURAL/CIVIL ENGINEER SKILLBRIDGE INTERN(PLANT OPERATIONS",
-     "Newport News, Virginia, United States",
-     "https://careers.huntingtoningalls.com/job/Newport-News-STRUCTURALCIVIL-ENGINEER-SKILLBRIDGE-INTERN%28PLANT-OPERATIONS-Virg/1330996400/",
-     "title_exclude",
-     "skillbridge",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 4
-  },
-  "Tenneco": {
-   "rows": [
-    [
-     "1456703700",
-     "HR Intern (Manufacturing)",
-     "Manitowoc, WI, US",
-     "https://jobs.tenneco.com/job/Manitowoc-HR-Intern-%28Manufacturing%29-WI-54220/1456703700/",
-     "title_exclude",
-     "hr",
-     {
-      "posted": "2026-12-08",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
-  "Arkema": {
-   "rows": [],
-   "n": 0
-  },
-  "AGCO": {
-   "rows": [],
-   "n": 0
-  },
-  "Timken": {
-   "rows": [],
-   "n": 0
-  },
-  "Kennametal": {
-   "rows": [],
-   "n": 0
-  },
-  "Skyworks": {
-   "rows": [
-    [
-     "1445151900",
-     "Software Engineer Intern",
-     "Richardson, US, 75080",
-     "https://careers.skyworksinc.com/job/Richardson-Software-Engineer-Intern-TX-75080/1445151900/",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-12-26",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1445078400",
-     "Software Engineer Intern",
-     "Bend, US, 97703",
-     "https://careers.skyworksinc.com/job/Bend-Software-Engineer-Intern-MO-97703/1445078400/",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-12-26",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1445108300",
-     "Analog Design Engineering Intern",
-     "San Jose, US, 95134",
-     "https://careers.skyworksinc.com/job/San-Jose-Analog-Design-Engineering-Intern-CA-95134/1445108300/",
-     "title_exclude_unless",
-     "analog",
-     {
-      "posted": "2026-12-26",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1424302600",
-     "Data Engineering Summer/Fall Co-Op (June - Dec '27)",
-     "Irvine, CA, US, 92617",
-     "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1424302600/",
-     "title_exclude",
-     "data engineering",
-     {
-      "posted": "2026-12-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1433516700",
-     "RF Front-End Engineer Summer/Fall Co-Op (June-Dec '27)",
-     "San Jose, CA, US, 95134",
-     "https://careers.skyworksinc.com/job/San-Jose-RF-Front-End-Engineer-SummerFall-Co-Op-%28June-Dec-'27%29-CA-95134/1433516700/",
-     "title_exclude_unless",
-     "rf",
-     {
-      "posted": "2026-12-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1422974400",
-     "RF Validation Engineer Co-op (Summer/Fall 2027)",
-     "Cedar Rapids, IA, US, 52411",
-     "https://careers.skyworksinc.com/job/Cedar-Rapids-RF-Validation-Engineer-Co-op-%28SummerFall-2027%29-IA-52411/1422974400/",
-     "title_exclude_unless",
-     "rf",
-     {
-      "posted": "2026-12-19",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 6
-  },
-  "onsemi": {
-   "rows": [],
-   "n": 0
-  },
-  "Fluor": {
-   "rows": [
-    [
-     "1099557906785",
-     "Infrastructure Construction Engineering Intern",
-     "College Station, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099557906785",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-12-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557788354",
-     "Electrical/Civil Engineering - Summer Internship (SRPPF)",
-     "Aiken, US-SC, United States",
-     "https://careers.fluor.com/careers/job/1099557788354",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557786744",
-     "Construction Engineering Aide - Summer Internship - Ohio (Centrus)",
-     "Piketon, US-OH, United States",
-     "https://careers.fluor.com/careers/job/1099557786744",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-12-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557780862",
-     "Project Controls Tech - Summer Internship - Ohio (Centrus))",
-     "Piketon, US-OH, United States",
-     "https://careers.fluor.com/careers/job/1099557780862",
-     "title_exclude",
-     "project controls",
-     {
-      "posted": "2026-12-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557687026",
-     "Construction Engineering Aide - Summer Internship (SRPPF)",
-     "Aiken, US-SC, United States",
-     "https://careers.fluor.com/careers/job/1099557687026",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-12-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557677661",
-     "Project Controls Tech - Summer Internship (SRPPF)",
-     "Aiken, US-SC, United States",
-     "https://careers.fluor.com/careers/job/1099557677661",
-     "title_exclude",
-     "project controls",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557654301",
-     "Structural Engineering Intern (Part-Time)",
-     "Aliso Viejo, US-CA, United States",
-     "https://careers.fluor.com/careers/job/1099557654301",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556889731",
-     "Construction Engineering Aide I- Summer Internship",
-     "Lebanon, US-IN, United States",
-     "https://careers.fluor.com/careers/job/1099556889731",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556886863",
-     "Construction Engineering Aide II- Summer Internship",
-     "Lebanon, US-IN, United States",
-     "https://careers.fluor.com/careers/job/1099556886863",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556860687",
-     "Engineering Technician I - Civil Structural Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556860687",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-10-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556232674",
-     "Engineering Technician I- Piping Material Engineer Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556232674",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556157513",
-     "Engineering Technician I- Control Systems Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556157513",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556157507",
-     "Engineering Technician I- Control Systems Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556157507",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556137670",
-     "Project Controls Tech II - Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556137670",
-     "title_exclude",
-     "project controls",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556116892",
-     "Engineering Technician I- Chemical Engineering Internship",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556116892",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556116838",
-     "Engineering Technician I- Nuclear Engineering Internship",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556116838",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556046337",
-     "Engineering Technician I- Mechanical Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556046337",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-08",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 17
-  },
-  "Black and Veatch": {
-   "rows": [
-    [
-     "1434100833",
-     "Structural Engineer Intern, Transmission Line (East Region)",
-     "Ann Arbor, MI, US",
-     "https://careers.bv.com/job/Ann-Arbor-Structural-Engineer-Intern%2C-Transmission-Line-%28East-Region%29-MI-48103/1434100833/",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1434101033",
-     "Structural Engineer Intern, Transmission Line (Central Region)",
-     "Overland Park, KS, US",
-     "https://careers.bv.com/job/Overland-Park-Structural-Engineer-Intern%2C-Transmission-Line-%28Central-Region%29-KS-66062/1434101033/",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1434101633",
-     "Structural Engineer Intern, Transmission Line (West Region)",
-     "Tualatin, OR, US",
-     "https://careers.bv.com/job/Tualatin-Structural-Engineer-Intern%2C-Transmission-Line-%28West-Region%29-OR/1434101633/",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1434103233",
-     "Structural Engineer Intern, Substation (West Region)",
-     "Greenwood Village, CO, US",
-     "https://careers.bv.com/job/Greenwood-Village-Structural-Engineer-Intern%2C-Substation-%28West-Region%29-CO-80110/1434103233/",
-     "title_exclude_unless",
-     "substation",
-     {
-      "posted": "2026-12-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1434103733",
-     "Structural Engineer Intern, Substation (East Region)",
-     "Cary, NC, US",
-     "https://careers.bv.com/job/Cary-Structural-Engineer-Intern%2C-Substation-%28East-Region%29-NC/1434103733/",
-     "title_exclude_unless",
-     "substation",
-     {
-      "posted": "2026-12-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1434138333",
-     "Structural Engineer Intern, Water",
-     "Cary, NC, US",
-     "https://careers.bv.com/job/Cary-Structural-Engineer-Intern%2C-Water-NC/1434138333/",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1450985533",
-     "Civil Engineer Intern - Water (Oklahoma City)",
-     "Oklahoma City, OK, US",
-     "https://careers.bv.com/job/Oklahoma-City-Civil-Engineer-Intern-Water-%28Oklahoma-City%29-OK-73101/1450985533/",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-12-21",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 7
-  },
-  "Kemira": {
-   "rows": [],
-   "n": 0
-  },
-  "BWX Technologies": {
-   "rows": [
-    [
-     "1452135500",
-     "Intern, Materials & Inventory Analyst",
-     "Barberton, OH, US",
-     "https://careers.bwxt.com/job/Barberton-Intern%2C-Materials-&-Inventory-Analyst-OH/1452135500/",
-     "title_exclude",
-     "inventory analyst",
-     {
-      "posted": "2026-12-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1459167200",
-     "Environmental Health & Safety (EHS) Intern",
-     "Lynchburg, VA, US",
-     "https://careers.bwxt.com/job/Lynchburg-Environmental-Health-&-Safety-%28EHS%29-Intern-VA-24501/1459167200/",
-     "title_exclude_unless",
-     "environmental health",
-     {
-      "posted": "2026-12-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1451051300",
-     "Intern, Electrical Engineer",
-     "Barberton, OH, US",
-     "https://careers.bwxt.com/job/Barberton-Intern%2C-Electrical-Engineer-OH/1451051300/",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1457778700",
-     "Structural Design Intern",
-     "Lynchburg, VA, US",
-     "https://careers.bwxt.com/job/Lynchburg-Structural-Design-Intern-VA-24501/1457778700/",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 4
-  },
-  "Olympus America": {
-   "rows": [],
-   "n": 0
-  },
-  "Oura": {
-   "rows": [],
-   "n": 0
-  },
-  "NextEra Energy": {
-   "rows": [],
-   "n": 0
-  },
-  "Cheniere": {
-   "rows": [],
-   "n": 0
-  },
-  "Orthofix": {
-   "rows": [],
-   "n": 0
-  },
-  "Dentsply Sirona": {
-   "rows": [],
-   "n": 0
-  },
-  "Stantec": {
-   "rows": [
-    [
-     "1009466",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Denver, CO, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009466",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009468",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Phoenix, AZ, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009468",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009469",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Boise, ID, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009469",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009509",
-     "Power Delivery Engineering Intern",
-     "Salt Lake City, UT, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009509",
-     "title_exclude_unless",
-     "power delivery",
-     {
-      "posted": "2026-12-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008075",
-     "Civil/Geotechnical Engineering Intern - Energy & Resources (Summer 2027)",
-     "Denver, CO, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008075",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-12-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009441",
-     "Transportation Planning Intern/Co-op - Infrastructure (Summer 2027)",
-     "Boston, MA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009441",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-12-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009457",
-     "Transmission Line Engineering Intern - Energy & Resources (Spring 2027)",
-     "Salt Lake City, UT, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009457",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-12-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009205",
-     "Structural Engineering Intern - Mining (Summer 2027)",
-     "Bakersfield, CA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009205",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007361",
-     "Roadway Design Intern - Infrastructure (Summer 2027)",
-     "Raleigh, NC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007361",
-     "title_exclude_unless",
-     "roadway",
-     {
-      "posted": "2026-08-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007497",
-     "Roadway Design Co-op Student - Infrastructure (Fall 2026/Spring 2027)",
-     "Raleigh, NC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007497",
-     "title_exclude",
-     "fall 2026",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007528",
-     "Transportation Roadway Intern (Summer 2027)",
-     "Minneapolis, MN, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007528",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007628",
-     "Transportation Roadway Intern (Summer 2027)",
-     "Fargo, ND, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007628",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007774",
-     "Transportation Engineering Intern - Infrastructure (Summer 2027)",
-     "Houston, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007774",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007776",
-     "Transportation Engineering Intern - Infrastructure (Summer 2027)",
-     "Plano, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007776",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007777",
-     "Transportation Engineering Intern - Infrastructure (Summer 2027)",
-     "Austin, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007777",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007840",
-     "Electrical Engineering Intern/Co-op - Buildings (Summer 2027)",
-     "Rochester, NY, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007840",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007807",
-     "Civil Engineer Intern (EIT)",
-     "Naples, FL, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007807",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007798",
-     "Civil Engineering Intern \u2013 Water (Summer 2027)",
-     "Salt Lake City, UT, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007798",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007815",
-     "Transportation Engineering Co-op/Intern (Summer 2027)",
-     "New York, NY, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007815",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007852",
-     "Electrical Engineering Intern - Water (Summer 2027)",
-     "Phoenix, AZ, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007852",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007861",
-     "Civil Engineering Internship - Community Development (Summer 2027)",
-     "Mequon, WI, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007861",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007908",
-     "Transportation Co-op/Intern - Fuel System (Summer 2027)",
-     "Portland, ME, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007908",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007942",
-     "Civil Engineering Intern - Water (Summer 2027)",
-     "Nashville, TN, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007942",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007943",
-     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
-     "Nashville, TN, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007943",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-09-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1007964",
-     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
-     "Lexington, KY, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007964",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008016",
-     "Civil Engineering Intern - Water (Summer 2027)",
-     "Charleston, SC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008016",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008018",
-     "Mining Engineering Intern - Energy & Resources (Summer 2027)",
-     "Phoenix, AZ, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008018",
-     "title_exclude_unless",
-     "mining",
-     {
-      "posted": "2026-10-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008019",
-     "Mining Engineering Intern - Energy & Resources (Summer 2027)",
-     "Denver, CO, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008019",
-     "title_exclude_unless",
-     "mining",
-     {
-      "posted": "2026-10-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008052",
-     "Data Science Intern - Infrastructure (Summer 2027)",
-     "Orlando, FL, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008052",
-     "title_exclude_unless",
-     "data science",
-     {
-      "posted": "2026-09-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008055",
-     "Project Coordinator Intern - Infrastructure (Summer 2027)",
-     "Burlington, MA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008055",
-     "title_exclude",
-     "project coordinator",
-     {
-      "posted": "2026-09-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008076",
-     "Geological/Environmental Engineering Intern - Energy & Resources (Summer 2027)",
-     "Denver, CO, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008076",
-     "title_exclude_unless",
-     "geological",
-     {
-      "posted": "2026-10-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008114",
-     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
-     "Atlanta, GA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008114",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008115",
-     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
-     "Saint Louis, MO, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008115",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008120",
-     "Civil Engineering Intern - Water (Summer 2027)",
-     "Charlotte, NC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008120",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008131",
-     "Structural Engineering Intern/Co-op \u2013 Transportation (Summer 2027)",
-     "New York, NY, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008131",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008210",
-     "Civil/Transportation Engineering Intern - Infrastructure (Summer 2027)",
-     "Charleston, SC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008210",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-10-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008240",
-     "Bridge Design Intern - Infrastructure (Summer 2027)",
-     "Columbia, SC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008240",
-     "title_exclude_unless",
-     "bridge",
-     {
-      "posted": "2026-10-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008287",
-     "Structural Engineering Intern - Buildings (Summer 2027)",
-     "Los Angeles, CA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008287",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008288",
-     "Structural Engineering Intern - Buildings (Summer 2027)",
-     "Sacramento, CA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008288",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008296",
-     "Structural Engineering Intern - Buildings (Summer 2027)",
-     "San Diego, CA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008296",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008302",
-     "Civil Engineering Intern - Water (Summer 2027)",
-     "Orlando, FL, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008302",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008346",
-     "Civil Engineering Intern - Community Development (Summer 2027)",
-     "Pasadena, CA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008346",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008372",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Austin, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008372",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-10-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008412",
-     "Structural Engineering Intern - Buildings (Summer 2027)",
-     "Dallas, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008412",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008416",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Plano, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008416",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-10-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008417",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Dallas, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008417",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-10-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008421",
-     "Structural Engineering Intern - Buildings (Summer 2027)",
-     "Houston, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008421",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008423",
-     "Structural Engineering Intern - Buildings (Summer 2027)",
-     "Raleigh, NC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008423",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008446",
-     "Civil Engineering Intern - Infrastructure (Summer 2027)",
-     "Fort Myers, FL, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008446",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008448",
-     "Civil Engineering Intern - Infrastructure (Summer 2027)",
-     "Naples, FL, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008448",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008539",
-     "Civil Engineering Intern - Water (Summer 2027)",
-     "Coral Gables, FL, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008539",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008550",
-     "Coastal Engineering Intern - Water (Summer 2027)",
-     "Austin, TX, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008550",
-     "title_exclude_unless",
-     "coastal",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008928",
-     "Civil/Environmental Engineering Co-op/Intern \u2013 Water (Summer 2027)",
-     "Richmond, VA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008928",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-11-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008990",
-     "Civil Engineering Intern - Water (Summer 2027)",
-     "Phoenix, AZ, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008990",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-11-30",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1008995",
-     "Civil Engineering Intern - Infrastructure (Summer 2027)",
-     "Charleston, SC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008995",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-11-19",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009012",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Lynnwood, WA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009012",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009013",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Lynnwood, WA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009013",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009024",
-     "Electrical Engineering Intern - Buildings (Summer 2027)",
-     "Seattle, WA, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009024",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009068",
-     "Civil Engineering Intern - Community Development (Summer 2027)",
-     "Honolulu, HI, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009068",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-12-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009203",
-     "Structural Engineering Internship (Summer 2027)",
-     "Cincinnati, OH, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009203",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1009204",
-     "Structural Engineering Intern - Mining (Summer 2027)",
-     "Chandler, AZ, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009204",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 61
-  },
-  "Hensel Phelps": {
-   "rows": [
-    [
-     "1430284000",
-     "Estimating Intern",
-     "US",
-     "https://careers.henselphelps.com/job/Estimating-Intern/1430284000/",
-     "title_exclude_unless",
-     "estimating",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
-  "Vertiv": {
-   "rows": [
-    [
-     "20293044",
-     "Electrical Engineering Intern (Spring/Winter 2027)",
-     "United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293044",
-     "title_exclude",
-     "spring",
-     {
-      "posted": "2026-12-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20278720",
-     "Technical Sales Engineering Intern - IT Channel (Summer 2027)",
-     "Columbus, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278720",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-08-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20278957",
-     "Firmware Engineer Intern (Graduate Level) (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278957",
-     "title_exclude",
-     "firmware engineer",
-     {
-      "posted": "2026-08-26",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20278959",
-     "Product Management Intern - MBA (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278959",
-     "title_exclude",
-     "product management intern - mba",
-     {
-      "posted": "2026-08-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279047",
-     "Product Management Intern - Product Marketing (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279047",
-     "title_exclude",
-     "marketing",
-     {
-      "posted": "2026-08-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279030",
-     "Technical Sales Engineering Intern - IT Channel (Summer 2027)",
-     "Westerville, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279030",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-08-31",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279239",
-     "IT Systems Product Management Intern (Summer 2027)",
-     "Westerville, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279239",
-     "title_exclude_unless",
-     "it systems",
-     {
-      "posted": "2026-08-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279203",
-     "Procurement Intern - Infrastructure Solutions (Summer 2027)",
-     "Greenville, SC, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279203",
-     "title_exclude",
-     "procurement",
-     {
-      "posted": "2026-10-09",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279303",
-     "Engineering Intern - AC Power (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279303",
-     "title_exclude_unless",
-     "ac power",
-     {
-      "posted": "2026-08-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279305",
-     "Software Engineering Test Intern (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279305",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-09-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20279952",
-     "DC Power Product Management MBA Intern (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279952",
-     "title_exclude",
-     "product management mba",
-     {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20281025",
-     "Electrical Engineering Intern \u2013 Product Architecture (Summer 2027)",
-     "Delaware, OH, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20281025",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-10-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "20284817",
-     "Software Engineering Intern (Graduate) (Summer 2027)",
-     "Huntsville, AL, United States",
-     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284817",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-11",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 13
-  },
-  "J.S. Held": {
-   "rows": [],
-   "n": 0
-  },
-  "Voyager Technologies": {
-   "rows": [],
-   "n": 0
-  },
-  "Elveo": {
-   "rows": [],
-   "n": 0
-  },
-  "Stratolaunch": {
-   "rows": [],
-   "n": 0
-  },
-  "Saint-Gobain": {
-   "rows": [],
-   "n": 0
-  },
-  "Lunar Outpost": {
-   "rows": [],
-   "n": 0
-  },
-  "Torch Technologies": {
-   "rows": [],
-   "n": 0
-  },
-  "Enovix": {
-   "rows": [],
-   "n": 0
-  },
-  "CaptiveAire": {
-   "rows": [
-    [
-     "8647550002",
-     "Technical Sales Intern - Tampa",
-     "Tampa, FL",
-     "https://www.captiveaire.com/Careers/Opening.asp?id=8647550002&gh_jid=8647550002",
-     "title_exclude",
-     "sales",
-     {
-      "posted": "2026-07-23",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
-  "AAON": {
-   "rows": [],
-   "n": 0
-  },
-  "Simpson Gumpertz & Heger": {
-   "rows": [
-    [
-     "8879385002",
-     "Technical Co-op, Advanced Structural Analysis Spring 2027",
-     "Waltham, Massachusetts, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8879385002?gh_jid=8879385002",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-10-08",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8803206002",
-     "Technical Intern, Civil Engineering Summer 2027",
-     "Waltham, Massachusetts, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8803206002?gh_jid=8803206002",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8803590002",
-     "Technical Intern, Geotechnical Summer 2027",
-     "Waltham, Massachusetts, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8803590002?gh_jid=8803590002",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-09-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8827599002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Denver, Colorado, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8827599002?gh_jid=8827599002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-09-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8816500002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Houston, Texas, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8816500002?gh_jid=8816500002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-09-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8827635002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Los Angeles, California, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8827635002?gh_jid=8827635002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-09-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8806894002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Washington, District of Columbia, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8806894002?gh_jid=8806894002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-09-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8757448002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Waltham, Massachusetts, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8757448002?gh_jid=8757448002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-08-27",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8924066002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Oakland, California, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8924066002?gh_jid=8924066002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8827748002",
-     "Technical Intern, Structural Engineering Summer 2027",
-     "Chicago, Illinois, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8827748002?gh_jid=8827748002",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-09-21",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 10
-  },
-  "KPFF": {
-   "rows": [
-    [
-     "3743990017540026",
-     "Civil Engineering Intern \u2013 Summer 2027",
-     "New York, NY, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017540026",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-12-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990017206246",
-     "2027 Structural Engineer Summer Internship - Current Juniors",
-     "Irvine, CA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206246",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990017206126",
-     "2027 Structural Engineer Summer Internship - Current Juniors",
-     "Los Angeles, CA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206126",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990017206076",
-     "2027 Structural Engineer Summer Internship - Seniors and MS Students",
-     "Irvine, CA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206076",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990017206026",
-     "2027 Structural Engineer Summer Internship - Seniors and MS Students",
-     "Los Angeles, CA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206026",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990017173946",
-     "Civil Engineering Internship",
-     "Seattle, WA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017173946",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-12-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990016663836",
-     "Structural Engineering Internship - Summer 2027",
-     "San Francisco, CA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990016663836",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-11-05",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990016464336",
-     "Survey - Land Surveying Intern",
-     "Los Angeles, CA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990016464336",
-     "title_exclude_unless",
-     "survey",
-     {
-      "posted": "2026-10-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990015862167",
-     "Structural Engineering Intern",
-     "Long Beach, CA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015862167",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990015734838",
-     "Structural Engineering Internship - Summer 2027",
-     "San Diego, CA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015734838",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-09-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990015734928",
-     "Structural Engineering Internship - Summer 2027",
-     "Austin, TX, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015734928",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-09-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990015612236",
-     "2027 Civil Engineer Internship",
-     "Sacramento, CA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015612236",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990015612146",
-     "2027 Civil Engineer Internship ",
-     "San Francisco, CA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015612146",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990015271676",
-     "Engineering - Civil Engineering Internship",
-     "Los Angeles, CA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015271676",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "3743990014959785",
-     "2027 Structural Engineering Intern",
-     "Boise, ID, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990014959785",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-08-31",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 15
-  },
-  "\ufeffGeneral Matter": {
-   "rows": [
-    [
-     "5377122008",
-     "Summer 2027 Internship - Civil Engineering",
-     "Los Angeles, CA",
-     "https://job-boards.greenhouse.io/generalmatter/jobs/5377122008",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5376639008",
-     "Summer 2027 Internship - Electrical Engineering (Buildings) ",
-     "Los Angeles, CA",
-     "https://job-boards.greenhouse.io/generalmatter/jobs/5376639008",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-08-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5376633008",
-     "Summer 2027 Internship - Environmental, Health & Safety (EHS)",
-     "Los Angeles, CA",
-     "https://job-boards.greenhouse.io/generalmatter/jobs/5376633008",
-     "title_exclude_unless",
-     "health & safety",
-     {
-      "posted": "2026-08-26",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5448019008",
-     "Summer 2027 Internship - Information Security Engineer",
-     "Los Angeles, CA",
-     "https://job-boards.greenhouse.io/generalmatter/jobs/5448019008",
-     "title_exclude_unless",
-     "information security",
-     {
-      "posted": "2026-10-15",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 4
-  },
-  "Carlisle": {
-   "rows": [
-    [
-     "3743990017193706",
-     "R&D Analytical Intern (Spring Semester)",
-     "Carlisle, Pennsylvania, us",
-     "https://jobs.smartrecruiters.com/Carlisle/3743990017193706",
-     "title_exclude",
-     "spring",
-     {
-      "posted": "2026-12-02",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
-  "Farnsworth Group": {
-   "rows": [
-    [
-     "4424994009",
-     "Civil Engineering Co-Op - Renewables (May - Dec 2027)",
-     "St. Louis, MO",
-     "https://www.f-w.com/job-search/?gh_jid=4424994009",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-10-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4418516009",
-     "Civil Engineering Intern - Summer 2027",
-     "Tinley Park, IL",
-     "https://www.f-w.com/job-search/?gh_jid=4418516009",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4418419009",
-     "Civil or Mechanical Engineering Telecom Co-Op (Jan \u2013 Aug 2027)",
-     "Charlotte, NC; Frisco, TX; Lisle, IL; St. Louis, MO",
-     "https://www.f-w.com/job-search/?gh_jid=4418419009",
-     "internship_season",
-     "months",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4415045009",
-     "Electrical Engineering Intern - Summer 2027",
-     "St. Louis, MO",
-     "https://www.f-w.com/job-search/?gh_jid=4415045009",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4415038009",
-     "Electrical Engineering Intern - Summer 2027",
-     "Colorado Springs, CO",
-     "https://www.f-w.com/job-search/?gh_jid=4415038009",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4418554009",
-     " Transportation Engineering Intern - Summer 2027",
-     "Peoria, IL",
-     "https://www.f-w.com/job-search/?gh_jid=4418554009",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4418564009",
-     " Transportation Engineering Intern - Summer 2027",
-     "Nashville, TN",
-     "https://www.f-w.com/job-search/?gh_jid=4418564009",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4418533009",
-     " Transportation Engineering Intern - Summer 2027",
-     "Champaign, IL",
-     "https://www.f-w.com/job-search/?gh_jid=4418533009",
-     "title_exclude_unless",
-     "transportation",
-     {
-      "posted": "2026-09-24",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 8
-  },
-  "Rocket Lab": {
-   "rows": [
-    [
-     "7990683003",
-     "Electrical Engineering Intern Summer 2027",
-     "Long Beach, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "7998598003",
-     "Electrical Engineering Intern Summer 2027",
-     "Pasadena, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8042094003",
-     "Ground Systems Engineering Intern Spring 2027",
-     "Middle River, MD",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/8042094003",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-11-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "7987020003",
-     "Manufacturing Engineering Intern Spring 2027",
-     "Middle River, MD",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "7984943003",
-     "Manufacturing Engineering Intern Spring 2027",
-     "Long Beach, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8042031003",
-     "Quality Engineering Intern Spring 2027",
-     "Long Beach, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/8042031003",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 6
-  },
-  "SpaceX": {
-   "rows": [],
-   "n": 0
-  },
-  "Astra": {
-   "rows": [],
-   "n": 0
-  },
-  "Archer Aviation": {
-   "rows": [],
-   "n": 0
-  },
-  "Epirus": {
-   "rows": [],
-   "n": 0
-  },
-  "Divergent": {
-   "rows": [
-    [
-     "5510181008",
-     "Summer 2027 Business Development (Aerospace & Defense) Intern",
-     "Washington, District of Columbia, United States",
-     "https://job-boards.greenhouse.io/divergent/jobs/5510181008",
-     "title_exclude_unless",
-     "business",
-     {
-      "posted": "2026-12-21",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
   },
   "Waymo": {
    "rows": [
@@ -15546,6 +13384,10 @@
    ],
    "n": 4
   },
+  "Fervo Energy": {
+   "rows": [],
+   "n": 0
+  },
   "Zoox": {
    "rows": [
     [
@@ -15647,7 +13489,19 @@
    ],
    "n": 8
   },
+  "Sila Nano": {
+   "rows": [],
+   "n": 0
+  },
+  "Redwood Materials": {
+   "rows": [],
+   "n": 0
+  },
   "1X": {
+   "rows": [],
+   "n": 0
+  },
+  "Hyliion": {
    "rows": [],
    "n": 0
   },
@@ -15820,11 +13674,19 @@
    "rows": [],
    "n": 0
   },
+  "PsiQuantum": {
+   "rows": [],
+   "n": 0
+  },
   "IonQ": {
    "rows": [],
    "n": 0
   },
   "Form Energy": {
+   "rows": [],
+   "n": 0
+  },
+  "Aeva": {
    "rows": [],
    "n": 0
   },
@@ -15927,9 +13789,30 @@
    "rows": [],
    "n": 0
   },
+  "Diligent Robotics": {
+   "rows": [],
+   "n": 0
+  },
   "Bright Machines": {
    "rows": [],
    "n": 0
+  },
+  "Kodiak Robotics": {
+   "rows": [
+    [
+     "4562504009",
+     "Hardware Internships - General Application",
+     "Mountain View, CA",
+     "https://job-boards.greenhouse.io/kodiak/jobs/4562504009",
+     "title_exclude_unless",
+     "hardware",
+     {
+      "posted": "2026-12-21",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
   },
   "Torc Robotics": {
    "rows": [],
@@ -15963,11 +13846,23 @@
    "rows": [],
    "n": 0
   },
+  "Twelve": {
+   "rows": [],
+   "n": 0
+  },
   "Xometry": {
    "rows": [],
    "n": 0
   },
   "Fictiv": {
+   "rows": [],
+   "n": 0
+  },
+  "Seurat Technologies": {
+   "rows": [],
+   "n": 0
+  },
+  "SES AI": {
    "rows": [],
    "n": 0
   },
@@ -15983,7 +13878,57 @@
    "rows": [],
    "n": 0
   },
+  "Kairos Power": {
+   "rows": [
+    [
+     "6123620004",
+     "Civil Engineering Internship - Summer 2027",
+     "Alameda, CA, Albuquerque, NM or Oak Ridge TN ",
+     "https://job-boards.greenhouse.io/kairospower/jobs/6123620004",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-07-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "6123657004",
+     "Electrical Engineering Internship - Summer 2027",
+     "Alameda, CA, Albuquerque, NM or Oak Ridge, TN ",
+     "https://job-boards.greenhouse.io/kairospower/jobs/6123657004",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-07-23",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 2
+  },
   "Valar Atomics": {
+   "rows": [],
+   "n": 0
+  },
+  "Pacific Fusion": {
+   "rows": [
+    [
+     "4505668009",
+     "Summer 2027 HPC/DevOps Engineering Intern",
+     "San Leandro, CA",
+     "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009",
+     "title_exclude",
+     "devops",
+     {
+      "posted": "2026-11-16",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
+  "Malta": {
    "rows": [],
    "n": 0
   },
@@ -16153,6 +14098,10 @@
    ],
    "n": 3
   },
+  "Stellantis": {
+   "rows": [],
+   "n": 0
+  },
   "Toyota Research Institute": {
    "rows": [
     [
@@ -16270,6 +14219,10 @@
    "rows": [],
    "n": 0
   },
+  "Continental": {
+   "rows": [],
+   "n": 0
+  },
   "Avery Dennison": {
    "rows": [],
    "n": 0
@@ -16278,7 +14231,15 @@
    "rows": [],
    "n": 0
   },
-  "Zebra": {
+  "Kimberly-Clark": {
+   "rows": [],
+   "n": 0
+  },
+  "Crown Holdings": {
+   "rows": [],
+   "n": 0
+  },
+  "Otis": {
    "rows": [],
    "n": 0
   },
@@ -16570,6 +14531,10 @@
    "rows": [],
    "n": 0
   },
+  "Protolabs": {
+   "rows": [],
+   "n": 0
+  },
   "Neros": {
    "rows": [],
    "n": 0
@@ -16828,6 +14793,10 @@
    "rows": [],
    "n": 0
   },
+  "Albedo": {
+   "rows": [],
+   "n": 0
+  },
   "Quindar": {
    "rows": [],
    "n": 0
@@ -16947,6 +14916,59 @@
    ],
    "n": 2
   },
+  "Huntington Ingalls": {
+   "rows": [
+    [
+     "1330996900",
+     "MECHANICAL ENGINEER SKILLBRIDGE INTERN (PLANT OPERATIONS",
+     "Newport News, Virginia, United States",
+     "https://careers.huntingtoningalls.com/job/Newport-News-MECHANICAL-ENGINEER-SKILLBRIDGE-INTERN-%28PLANT-OPERATIONS-Virg/1330996900/",
+     "title_exclude",
+     "skillbridge",
+     {
+      "posted": "2026-12-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1314827300",
+     "PROJECT MANAGEMENT ANALYST SKILLBRIDGE INTERN",
+     "Newport News, Virginia, United States",
+     "https://careers.huntingtoningalls.com/job/Newport-News-PROJECT-MANAGEMENT-ANALYST-SKILLBRIDGE-INTERN-Virg/1314827300/",
+     "title_exclude",
+     "skillbridge",
+     {
+      "posted": "2026-12-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1430056400",
+     "2027 COLLEGE SUMMER INTERN - INFRASTRUCTURE & SUSTAINABILITY",
+     "Pascagoula, Mississippi, United States",
+     "https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-INFRASTRUCTURE-&-SUSTAINABILITY-Miss/1430056400/",
+     "title_exclude_unless",
+     "infrastructure & sustainability",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1330996400",
+     "STRUCTURAL/CIVIL ENGINEER SKILLBRIDGE INTERN(PLANT OPERATIONS",
+     "Newport News, Virginia, United States",
+     "https://careers.huntingtoningalls.com/job/Newport-News-STRUCTURALCIVIL-ENGINEER-SKILLBRIDGE-INTERN%28PLANT-OPERATIONS-Virg/1330996400/",
+     "title_exclude",
+     "skillbridge",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 4
+  },
   "Ford": {
    "rows": [],
    "n": 0
@@ -16992,11 +15014,36 @@
    "rows": [],
    "n": 0
   },
+  "Tenneco": {
+   "rows": [
+    [
+     "1456703700",
+     "HR Intern (Manufacturing)",
+     "Manitowoc, WI, US",
+     "https://jobs.tenneco.com/job/Manitowoc-HR-Intern-%28Manufacturing%29-WI-54220/1456703700/",
+     "title_exclude",
+     "hr",
+     {
+      "posted": "2026-12-08",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
   "Eastman": {
    "rows": [],
    "n": 0
   },
+  "Arkema": {
+   "rows": [],
+   "n": 0
+  },
   "Ball Corp": {
+   "rows": [],
+   "n": 0
+  },
+  "AGCO": {
    "rows": [],
    "n": 0
   },
@@ -17017,20 +15064,12 @@
    ],
    "n": 1
   },
+  "Timken": {
+   "rows": [],
+   "n": 0
+  },
   "Lincoln Electric": {
    "rows": [
-    [
-     "1423592433",
-     "Electrical Engineering Assistant-Intern",
-     "Coldwater, OH, US, 45828",
-     "https://jobs.lincolnelectric.com/job/Coldwater-Electrical-Engineering-Assistant-Intern-OH-45828/1423592433/",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-28",
-      "first_seen": ""
-     }
-    ],
     [
      "1449588133",
      "Engineering Fall 2027 Co-op (Euclid, OH)",
@@ -17080,7 +15119,11 @@
      }
     ]
    ],
-   "n": 5
+   "n": 4
+  },
+  "Kennametal": {
+   "rows": [],
+   "n": 0
   },
   "Honeywell": {
    "rows": [
@@ -17493,6 +15536,83 @@
    ],
    "n": 8
   },
+  "Skyworks": {
+   "rows": [
+    [
+     "1445151900",
+     "Software Engineer Intern",
+     "Richardson, US, 75080",
+     "https://careers.skyworksinc.com/job/Richardson-Software-Engineer-Intern-TX-75080/1445151900/",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-12-26",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1445078400",
+     "Software Engineer Intern",
+     "Bend, US, 97703",
+     "https://careers.skyworksinc.com/job/Bend-Software-Engineer-Intern-MO-97703/1445078400/",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-12-26",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1445108300",
+     "Analog Design Engineering Intern",
+     "San Jose, US, 95134",
+     "https://careers.skyworksinc.com/job/San-Jose-Analog-Design-Engineering-Intern-CA-95134/1445108300/",
+     "title_exclude_unless",
+     "analog",
+     {
+      "posted": "2026-12-26",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1424302600",
+     "Data Engineering Summer/Fall Co-Op (June - Dec '27)",
+     "Irvine, CA, US, 92617",
+     "https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1424302600/",
+     "title_exclude",
+     "data engineering",
+     {
+      "posted": "2026-12-22",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1433516700",
+     "RF Front-End Engineer Summer/Fall Co-Op (June-Dec '27)",
+     "San Jose, CA, US, 95134",
+     "https://careers.skyworksinc.com/job/San-Jose-RF-Front-End-Engineer-SummerFall-Co-Op-%28June-Dec-'27%29-CA-95134/1433516700/",
+     "title_exclude_unless",
+     "rf",
+     {
+      "posted": "2026-12-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1422974400",
+     "RF Validation Engineer Co-op (Summer/Fall 2027)",
+     "Cedar Rapids, IA, US, 52411",
+     "https://careers.skyworksinc.com/job/Cedar-Rapids-RF-Validation-Engineer-Co-op-%28SummerFall-2027%29-IA-52411/1422974400/",
+     "title_exclude_unless",
+     "rf",
+     {
+      "posted": "2026-12-19",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 6
+  },
   "Qorvo": {
    "rows": [
     [
@@ -17510,6 +15630,10 @@
    ],
    "n": 1
   },
+  "onsemi": {
+   "rows": [],
+   "n": 0
+  },
   "Oak Ridge": {
    "rows": [],
    "n": 0
@@ -17517,6 +15641,292 @@
   "Vaya Space": {
    "rows": [],
    "n": 0
+  },
+  "Fluor": {
+   "rows": [
+    [
+     "1099557906785",
+     "Infrastructure Construction Engineering Intern",
+     "College Station, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099557906785",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-12-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557788354",
+     "Electrical/Civil Engineering - Summer Internship (SRPPF)",
+     "Aiken, US-SC, United States",
+     "https://careers.fluor.com/careers/job/1099557788354",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557786744",
+     "Construction Engineering Aide - Summer Internship - Ohio (Centrus)",
+     "Piketon, US-OH, United States",
+     "https://careers.fluor.com/careers/job/1099557786744",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557780862",
+     "Project Controls Tech - Summer Internship - Ohio (Centrus))",
+     "Piketon, US-OH, United States",
+     "https://careers.fluor.com/careers/job/1099557780862",
+     "title_exclude",
+     "project controls",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557687026",
+     "Construction Engineering Aide - Summer Internship (SRPPF)",
+     "Aiken, US-SC, United States",
+     "https://careers.fluor.com/careers/job/1099557687026",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-12-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557677661",
+     "Project Controls Tech - Summer Internship (SRPPF)",
+     "Aiken, US-SC, United States",
+     "https://careers.fluor.com/careers/job/1099557677661",
+     "title_exclude",
+     "project controls",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557654301",
+     "Structural Engineering Intern (Part-Time)",
+     "Aliso Viejo, US-CA, United States",
+     "https://careers.fluor.com/careers/job/1099557654301",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556889731",
+     "Construction Engineering Aide I- Summer Internship",
+     "Lebanon, US-IN, United States",
+     "https://careers.fluor.com/careers/job/1099556889731",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556886863",
+     "Construction Engineering Aide II- Summer Internship",
+     "Lebanon, US-IN, United States",
+     "https://careers.fluor.com/careers/job/1099556886863",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556860687",
+     "Engineering Technician I - Civil Structural Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556860687",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-10-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556232674",
+     "Engineering Technician I- Piping Material Engineer Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556232674",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556157513",
+     "Engineering Technician I- Control Systems Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556157513",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556157507",
+     "Engineering Technician I- Control Systems Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556157507",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556137670",
+     "Project Controls Tech II - Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556137670",
+     "title_exclude",
+     "project controls",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556116892",
+     "Engineering Technician I- Chemical Engineering Internship",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556116892",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556116838",
+     "Engineering Technician I- Nuclear Engineering Internship",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556116838",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556046337",
+     "Engineering Technician I- Mechanical Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556046337",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-08",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 17
+  },
+  "Black and Veatch": {
+   "rows": [
+    [
+     "1434101633",
+     "Structural Engineer Intern, Transmission Line (West Region)",
+     "Tualatin, OR, US",
+     "https://careers.bv.com/job/Tualatin-Structural-Engineer-Intern%2C-Transmission-Line-%28West-Region%29-OR/1434101633/",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1434103233",
+     "Structural Engineer Intern, Substation (West Region)",
+     "Greenwood Village, CO, US",
+     "https://careers.bv.com/job/Greenwood-Village-Structural-Engineer-Intern%2C-Substation-%28West-Region%29-CO-80110/1434103233/",
+     "title_exclude_unless",
+     "substation",
+     {
+      "posted": "2026-12-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1434103733",
+     "Structural Engineer Intern, Substation (East Region)",
+     "Cary, NC, US",
+     "https://careers.bv.com/job/Cary-Structural-Engineer-Intern%2C-Substation-%28East-Region%29-NC/1434103733/",
+     "title_exclude_unless",
+     "substation",
+     {
+      "posted": "2026-12-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1434101033",
+     "Structural Engineer Intern, Transmission Line (Central Region)",
+     "Overland Park, KS, US",
+     "https://careers.bv.com/job/Overland-Park-Structural-Engineer-Intern%2C-Transmission-Line-%28Central-Region%29-KS-66062/1434101033/",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1434100833",
+     "Structural Engineer Intern, Transmission Line (East Region)",
+     "Ann Arbor, MI, US",
+     "https://careers.bv.com/job/Ann-Arbor-Structural-Engineer-Intern%2C-Transmission-Line-%28East-Region%29-MI-48103/1434100833/",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1450985533",
+     "Civil Engineer Intern - Water (Oklahoma City)",
+     "Oklahoma City, OK, US",
+     "https://careers.bv.com/job/Oklahoma-City-Civil-Engineer-Intern-Water-%28Oklahoma-City%29-OK-73101/1450985533/",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-21",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 6
   },
   "Terracon": {
    "rows": [
@@ -17529,18 +15939,6 @@
      "geotechnical",
      {
       "posted": "2026-12-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4659",
-     "Geotechnical Intern (Alternate Delivery)",
-     "Charlotte, NC, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4659",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-12-15",
       "first_seen": ""
      }
     ],
@@ -18337,6 +16735,18 @@
      }
     ],
     [
+     "4659",
+     "Geotechnical Intern (Alternate Delivery)",
+     "Charlotte, NC, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4659",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-12-15",
+      "first_seen": ""
+     }
+    ],
+    [
      "4707",
      "Geotechnical Intern",
      "Theodore, AL, United States",
@@ -18442,15 +16852,72 @@
    "rows": [],
    "n": 0
   },
-  "Kinetico": {
+  "Kemira": {
    "rows": [],
    "n": 0
+  },
+  "BWX Technologies": {
+   "rows": [
+    [
+     "1452135500",
+     "Intern, Materials & Inventory Analyst",
+     "Barberton, OH, US",
+     "https://careers.bwxt.com/job/Barberton-Intern%2C-Materials-&-Inventory-Analyst-OH/1452135500/",
+     "title_exclude",
+     "inventory analyst",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1459167200",
+     "Environmental Health & Safety (EHS) Intern",
+     "Lynchburg, VA, US",
+     "https://careers.bwxt.com/job/Lynchburg-Environmental-Health-&-Safety-%28EHS%29-Intern-VA-24501/1459167200/",
+     "title_exclude_unless",
+     "environmental health",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1451051300",
+     "Intern, Electrical Engineer",
+     "Barberton, OH, US",
+     "https://careers.bwxt.com/job/Barberton-Intern%2C-Electrical-Engineer-OH/1451051300/",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1457778700",
+     "Structural Design Intern",
+     "Lynchburg, VA, US",
+     "https://careers.bwxt.com/job/Lynchburg-Structural-Design-Intern-VA-24501/1457778700/",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 4
   },
   "Centrus Energy": {
    "rows": [],
    "n": 0
   },
   "Terumo": {
+   "rows": [],
+   "n": 0
+  },
+  "Olympus America": {
    "rows": [],
    "n": 0
   },
@@ -18597,6 +17064,14 @@
    "rows": [],
    "n": 0
   },
+  "Yeti": {
+   "rows": [],
+   "n": 0
+  },
+  "Oura": {
+   "rows": [],
+   "n": 0
+  },
   "Whoop": {
    "rows": [],
    "n": 0
@@ -18609,11 +17084,19 @@
    "rows": [],
    "n": 0
   },
+  "NextEra Energy": {
+   "rows": [],
+   "n": 0
+  },
   "Con Edison": {
    "rows": [],
    "n": 0
   },
   "Entergy": {
+   "rows": [],
+   "n": 0
+  },
+  "Cheniere": {
    "rows": [],
    "n": 0
   },
@@ -19018,44 +17501,745 @@
    "rows": [],
    "n": 0
   },
-  "Michael Baker International": {
+  "Nevro": {
+   "rows": [],
+   "n": 0
+  },
+  "Orthofix": {
+   "rows": [],
+   "n": 0
+  },
+  "Dentsply Sirona": {
+   "rows": [],
+   "n": 0
+  },
+  "Stantec": {
    "rows": [
     [
-     "310299",
-     "Civil Engineering Intern, Water/Wastewater",
+     "1008180",
+     "Civil Engineering Internship - Infrastructure (Summer 2027)",
+     "Okemos, MI, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008180",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008526",
+     "Civil Engineering Internship - Community Development (Summer 2027)",
+     "Minneapolis, MN, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008526",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009466",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Denver, CO, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009466",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009468",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
      "Phoenix, AZ, United States",
-     "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310299",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009468",
      "title_exclude_unless",
-     "civil",
+     "electrical",
      {
-      "posted": "2026-12-15",
+      "posted": "2026-12-28",
       "first_seen": ""
      }
     ],
     [
-     "310300",
-     "Civil Engineering Intern, Water/Wastewater",
-     "Greenville, SC, United States",
-     "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310300",
+     "1009469",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Boise, ID, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009469",
      "title_exclude_unless",
-     "civil",
+     "electrical",
      {
-      "posted": "2026-12-15",
+      "posted": "2026-12-28",
       "first_seen": ""
      }
     ],
     [
-     "310297",
-     "Civil Engineering Intern, Water/Wastewater",
-     "Baltimore, MD, United States",
-     "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310297",
+     "1009509",
+     "Power Delivery Engineering Intern",
+     "Salt Lake City, UT, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009509",
+     "title_exclude_unless",
+     "power delivery",
+     {
+      "posted": "2026-12-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009457",
+     "Transmission Line Engineering Intern - Energy & Resources (Spring 2027)",
+     "Salt Lake City, UT, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009457",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-12-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008075",
+     "Civil/Geotechnical Engineering Intern - Energy & Resources (Summer 2027)",
+     "Denver, CO, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008075",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-12-22",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009441",
+     "Transportation Planning Intern/Co-op - Infrastructure (Summer 2027)",
+     "Boston, MA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009441",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-12-22",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007361",
+     "Roadway Design Intern - Infrastructure (Summer 2027)",
+     "Raleigh, NC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007361",
+     "title_exclude_unless",
+     "roadway",
+     {
+      "posted": "2026-08-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007497",
+     "Roadway Design Co-op Student - Infrastructure (Fall 2026/Spring 2027)",
+     "Raleigh, NC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007497",
+     "title_exclude",
+     "fall 2026",
+     {
+      "posted": "2026-09-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007528",
+     "Transportation Roadway Intern (Summer 2027)",
+     "Minneapolis, MN, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007528",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-08",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007628",
+     "Transportation Roadway Intern (Summer 2027)",
+     "Fargo, ND, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007628",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007774",
+     "Transportation Engineering Intern - Infrastructure (Summer 2027)",
+     "Houston, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007774",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007776",
+     "Transportation Engineering Intern - Infrastructure (Summer 2027)",
+     "Plano, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007776",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007777",
+     "Transportation Engineering Intern - Infrastructure (Summer 2027)",
+     "Austin, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007777",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007840",
+     "Electrical Engineering Intern/Co-op - Buildings (Summer 2027)",
+     "Rochester, NY, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007840",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007807",
+     "Civil Engineer Intern (EIT)",
+     "Naples, FL, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007807",
      "title_exclude_unless",
      "civil",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007798",
+     "Civil Engineering Intern \u2013 Water (Summer 2027)",
+     "Salt Lake City, UT, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007798",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007815",
+     "Transportation Engineering Co-op/Intern (Summer 2027)",
+     "New York, NY, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007815",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007852",
+     "Electrical Engineering Intern - Water (Summer 2027)",
+     "Phoenix, AZ, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007852",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007861",
+     "Civil Engineering Internship - Community Development (Summer 2027)",
+     "Mequon, WI, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007861",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007908",
+     "Transportation Co-op/Intern - Fuel System (Summer 2027)",
+     "Portland, ME, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007908",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-22",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007942",
+     "Civil Engineering Intern - Water (Summer 2027)",
+     "Nashville, TN, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007942",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-22",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007943",
+     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
+     "Nashville, TN, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007943",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-09-22",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1007964",
+     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
+     "Lexington, KY, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1007964",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008016",
+     "Civil Engineering Intern - Water (Summer 2027)",
+     "Charleston, SC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008016",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008018",
+     "Mining Engineering Intern - Energy & Resources (Summer 2027)",
+     "Phoenix, AZ, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008018",
+     "title_exclude_unless",
+     "mining",
+     {
+      "posted": "2026-10-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008052",
+     "Data Science Intern - Infrastructure (Summer 2027)",
+     "Orlando, FL, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008052",
+     "title_exclude_unless",
+     "data science",
+     {
+      "posted": "2026-09-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008055",
+     "Project Coordinator Intern - Infrastructure (Summer 2027)",
+     "Burlington, MA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008055",
+     "title_exclude",
+     "project coordinator",
+     {
+      "posted": "2026-09-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008114",
+     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
+     "Atlanta, GA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008114",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008115",
+     "Civil/Geotechnical Engineering Intern - Water (Summer 2027)",
+     "Saint Louis, MO, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008115",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008120",
+     "Civil Engineering Intern - Water (Summer 2027)",
+     "Charlotte, NC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008120",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008131",
+     "Structural Engineering Intern/Co-op \u2013 Transportation (Summer 2027)",
+     "New York, NY, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008131",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008210",
+     "Civil/Transportation Engineering Intern - Infrastructure (Summer 2027)",
+     "Charleston, SC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008210",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-10-08",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008240",
+     "Bridge Design Intern - Infrastructure (Summer 2027)",
+     "Columbia, SC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008240",
+     "title_exclude_unless",
+     "bridge",
+     {
+      "posted": "2026-10-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008288",
+     "Structural Engineering Intern - Buildings (Summer 2027)",
+     "Sacramento, CA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008288",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008296",
+     "Structural Engineering Intern - Buildings (Summer 2027)",
+     "San Diego, CA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008296",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008302",
+     "Civil Engineering Intern - Water (Summer 2027)",
+     "Orlando, FL, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008302",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008346",
+     "Civil Engineering Intern - Community Development (Summer 2027)",
+     "Pasadena, CA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008346",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008372",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Austin, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008372",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-10-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008412",
+     "Structural Engineering Intern - Buildings (Summer 2027)",
+     "Dallas, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008412",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008416",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Plano, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008416",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-10-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008417",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Dallas, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008417",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-10-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008421",
+     "Structural Engineering Intern - Buildings (Summer 2027)",
+     "Houston, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008421",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008423",
+     "Structural Engineering Intern - Buildings (Summer 2027)",
+     "Raleigh, NC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008423",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008446",
+     "Civil Engineering Intern - Infrastructure (Summer 2027)",
+     "Fort Myers, FL, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008446",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008448",
+     "Civil Engineering Intern - Infrastructure (Summer 2027)",
+     "Naples, FL, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008448",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008539",
+     "Civil Engineering Intern - Water (Summer 2027)",
+     "Coral Gables, FL, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008539",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008550",
+     "Coastal Engineering Intern - Water (Summer 2027)",
+     "Austin, TX, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008550",
+     "title_exclude_unless",
+     "coastal",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008928",
+     "Civil/Environmental Engineering Co-op/Intern \u2013 Water (Summer 2027)",
+     "Richmond, VA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008928",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-11-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008990",
+     "Civil Engineering Intern - Water (Summer 2027)",
+     "Phoenix, AZ, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008990",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-11-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1008995",
+     "Civil Engineering Intern - Infrastructure (Summer 2027)",
+     "Charleston, SC, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008995",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-11-19",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009012",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Lynnwood, WA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009012",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009013",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Lynnwood, WA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009013",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009024",
+     "Electrical Engineering Intern - Buildings (Summer 2027)",
+     "Seattle, WA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009024",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009068",
+     "Civil Engineering Intern - Community Development (Summer 2027)",
+     "Honolulu, HI, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009068",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009203",
+     "Structural Engineering Internship (Summer 2027)",
+     "Cincinnati, OH, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009203",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-08",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009204",
+     "Structural Engineering Intern - Mining (Summer 2027)",
+     "Chandler, AZ, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009204",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1009205",
+     "Structural Engineering Intern - Mining (Summer 2027)",
+     "Bakersfield, CA, United States",
+     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1009205",
+     "title_exclude_unless",
+     "structural",
      {
       "posted": "2026-12-15",
       "first_seen": ""
      }
-    ],
+    ]
+   ],
+   "n": 60
+  },
+  "Michael Baker International": {
+   "rows": [
     [
      "310298",
      "Civil Engineering Intern, Water/Wastewater",
@@ -19307,6 +18491,42 @@
       "posted": "2026-12-04",
       "first_seen": ""
      }
+    ],
+    [
+     "310299",
+     "Civil Engineering Intern, Water/Wastewater",
+     "Phoenix, AZ, United States",
+     "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310299",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "310300",
+     "Civil Engineering Intern, Water/Wastewater",
+     "Greenville, SC, United States",
+     "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310300",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "310297",
+     "Civil Engineering Intern, Water/Wastewater",
+     "Baltimore, MD, United States",
+     "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310297",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-15",
+      "first_seen": ""
+     }
     ]
    ],
    "n": 24
@@ -19314,6 +18534,23 @@
   "Sundt Construction": {
    "rows": [],
    "n": 0
+  },
+  "Hensel Phelps": {
+   "rows": [
+    [
+     "1430284000",
+     "Estimating Intern",
+     "US",
+     "https://careers.henselphelps.com/job/Estimating-Intern/1430284000/",
+     "title_exclude_unless",
+     "estimating",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
   },
   "Holder Construction": {
    "rows": [],
@@ -19551,20 +18788,145 @@
    ],
    "n": 1
   },
-  "Qualcomm": {
+  "Vertiv": {
    "rows": [
     [
-     "446720740529",
-     "Software Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740529",
-     "title_exclude_unless",
-     "software",
+     "20278720",
+     "Technical Sales Engineering Intern - IT Channel (Summer 2027)",
+     "Columbus, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278720",
+     "title_exclude",
+     "sales",
      {
-      "posted": "2026-09-18",
+      "posted": "2026-08-13",
       "first_seen": ""
      }
     ],
+    [
+     "20278957",
+     "Firmware Engineer Intern (Graduate Level) (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278957",
+     "title_exclude",
+     "firmware engineer",
+     {
+      "posted": "2026-08-26",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20278959",
+     "Product Management Intern - MBA (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278959",
+     "title_exclude",
+     "product management intern - mba",
+     {
+      "posted": "2026-08-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20279047",
+     "Product Management Intern - Product Marketing (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279047",
+     "title_exclude",
+     "marketing",
+     {
+      "posted": "2026-08-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20279239",
+     "IT Systems Product Management Intern (Summer 2027)",
+     "Westerville, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279239",
+     "title_exclude_unless",
+     "it systems",
+     {
+      "posted": "2026-08-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20279203",
+     "Procurement Intern - Infrastructure Solutions (Summer 2027)",
+     "Greenville, SC, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279203",
+     "title_exclude",
+     "procurement",
+     {
+      "posted": "2026-10-09",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20279303",
+     "Engineering Intern - AC Power (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279303",
+     "title_exclude_unless",
+     "ac power",
+     {
+      "posted": "2026-08-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20279305",
+     "Software Engineering Test Intern (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279305",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-09-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20279952",
+     "DC Power Product Management MBA Intern (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279952",
+     "title_exclude",
+     "product management mba",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20281025",
+     "Electrical Engineering Intern \u2013 Product Architecture (Summer 2027)",
+     "Delaware, OH, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20281025",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-10-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "20284817",
+     "Software Engineering Intern (Graduate) (Summer 2027)",
+     "Huntsville, AL, United States",
+     "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284817",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-11",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 11
+  },
+  "Qualcomm": {
+   "rows": [
     [
      "446720737089",
      "Embedded Engineering Internship - Summer 2027",
@@ -19584,6 +18946,30 @@
      "https://careers.qualcomm.com/careers/job/446720740525",
      "title_exclude",
      "machine learning",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740529",
+     "Software Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740529",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-09-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740540",
+     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740540",
+     "title_exclude",
+     "citizenship required",
      {
       "posted": "2026-09-18",
       "first_seen": ""
@@ -19650,18 +19036,6 @@
      }
     ],
     [
-     "446720740540",
-     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740540",
-     "title_exclude",
-     "citizenship required",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
      "446720741668",
      "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
      "San Diego, California, United States of America",
@@ -19686,7 +19060,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "first_seen": ""
      }
     ],
@@ -19698,7 +19072,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "first_seen": ""
      }
     ],
@@ -19710,7 +19084,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-08",
+      "posted": "2026-12-09",
       "first_seen": ""
      }
     ],
@@ -19722,7 +19096,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-08",
+      "posted": "2026-12-09",
       "first_seen": ""
      }
     ],
@@ -19734,7 +19108,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "first_seen": ""
      }
     ],
@@ -19746,7 +19120,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "first_seen": ""
      }
     ],
@@ -19758,7 +19132,7 @@
      "title_exclude_unless",
      "construction",
      {
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "first_seen": ""
      }
     ],
@@ -19770,7 +19144,7 @@
      "title_exclude_unless",
      "construction",
      {
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "first_seen": ""
      }
     ],
@@ -19782,7 +19156,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "first_seen": ""
      }
     ],
@@ -20454,6 +19828,10 @@
    ],
    "n": 1
   },
+  "J.S. Held": {
+   "rows": [],
+   "n": 0
+  },
   "Hadrian": {
    "rows": [
     [
@@ -20564,6 +19942,10 @@
    "rows": [],
    "n": 0
   },
+  "Voyager Technologies": {
+   "rows": [],
+   "n": 0
+  },
   "Starfish Space": {
    "rows": [
     [
@@ -20597,11 +19979,27 @@
    "rows": [],
    "n": 0
   },
+  "Elveo": {
+   "rows": [],
+   "n": 0
+  },
   "ENSCO": {
    "rows": [],
    "n": 0
   },
   "Skyryse": {
+   "rows": [],
+   "n": 0
+  },
+  "Stratolaunch": {
+   "rows": [],
+   "n": 0
+  },
+  "Saint-Gobain": {
+   "rows": [],
+   "n": 0
+  },
+  "Lunar Outpost": {
    "rows": [],
    "n": 0
   },
@@ -20658,11 +20056,40 @@
    "rows": [],
    "n": 0
   },
+  "Torch Technologies": {
+   "rows": [],
+   "n": 0
+  },
+  "Enovix": {
+   "rows": [],
+   "n": 0
+  },
   "Konecranes": {
    "rows": [],
    "n": 0
   },
+  "CaptiveAire": {
+   "rows": [
+    [
+     "8647550002",
+     "Technical Sales Intern - Tampa",
+     "Tampa, FL",
+     "https://www.captiveaire.com/Careers/Opening.asp?id=8647550002&gh_jid=8647550002",
+     "title_exclude",
+     "sales",
+     {
+      "posted": "2026-07-23",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
   "Cornerstone Building Brands": {
+   "rows": [],
+   "n": 0
+  },
+  "AAON": {
    "rows": [],
    "n": 0
   },
@@ -20682,6 +20109,131 @@
     ]
    ],
    "n": 1
+  },
+  "Simpson Gumpertz & Heger": {
+   "rows": [
+    [
+     "8879385002",
+     "Technical Co-op, Advanced Structural Analysis Spring 2027",
+     "Waltham, Massachusetts, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8879385002?gh_jid=8879385002",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-10-08",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8803206002",
+     "Technical Intern, Civil Engineering Summer 2027",
+     "Waltham, Massachusetts, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8803206002?gh_jid=8803206002",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8803590002",
+     "Technical Intern, Geotechnical Summer 2027",
+     "Waltham, Massachusetts, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8803590002?gh_jid=8803590002",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-09-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8827599002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Denver, Colorado, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8827599002?gh_jid=8827599002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-09-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8816500002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Houston, Texas, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8816500002?gh_jid=8816500002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-09-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8827635002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Los Angeles, California, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8827635002?gh_jid=8827635002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-09-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8806894002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Washington, District of Columbia, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8806894002?gh_jid=8806894002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-09-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8757448002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Waltham, Massachusetts, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8757448002?gh_jid=8757448002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-08-27",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8924066002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Oakland, California, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8924066002?gh_jid=8924066002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8827748002",
+     "Technical Intern, Structural Engineering Summer 2027",
+     "Chicago, Illinois, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8827748002?gh_jid=8827748002",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-09-21",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 10
   },
   "Stanley Consultants": {
    "rows": [
@@ -20723,6 +20275,195 @@
     ]
    ],
    "n": 3
+  },
+  "Koppers": {
+   "rows": [],
+   "n": 0
+  },
+  "KPFF": {
+   "rows": [
+    [
+     "3743990017540026",
+     "Civil Engineering Intern \u2013 Summer 2027",
+     "New York, NY, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017540026",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990017206246",
+     "2027 Structural Engineer Summer Internship - Current Juniors",
+     "Irvine, CA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206246",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990017206126",
+     "2027 Structural Engineer Summer Internship - Current Juniors",
+     "Los Angeles, CA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206126",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990017206076",
+     "2027 Structural Engineer Summer Internship - Seniors and MS Students",
+     "Irvine, CA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206076",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990017206026",
+     "2027 Structural Engineer Summer Internship - Seniors and MS Students",
+     "Los Angeles, CA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017206026",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990017173946",
+     "Civil Engineering Internship",
+     "Seattle, WA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017173946",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990016663836",
+     "Structural Engineering Internship - Summer 2027",
+     "San Francisco, CA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990016663836",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-11-05",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990016464336",
+     "Survey - Land Surveying Intern",
+     "Los Angeles, CA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990016464336",
+     "title_exclude_unless",
+     "survey",
+     {
+      "posted": "2026-10-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990015862167",
+     "Structural Engineering Intern",
+     "Long Beach, CA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015862167",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990015734838",
+     "Structural Engineering Internship - Summer 2027",
+     "San Diego, CA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015734838",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-09-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990015734928",
+     "Structural Engineering Internship - Summer 2027",
+     "Austin, TX, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015734928",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-09-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990015612236",
+     "2027 Civil Engineer Internship",
+     "Sacramento, CA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015612236",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990015612146",
+     "2027 Civil Engineer Internship ",
+     "San Francisco, CA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015612146",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990015271676",
+     "Engineering - Civil Engineering Internship",
+     "Los Angeles, CA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015271676",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990014959785",
+     "2027 Structural Engineering Intern",
+     "Boise, ID, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990014959785",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-08-31",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 15
   },
   "Merit Medical": {
    "rows": [],
@@ -20781,6 +20522,10 @@
    "rows": [],
    "n": 0
   },
+  "Sulzer": {
+   "rows": [],
+   "n": 0
+  },
   "Lexington Medical": {
    "rows": [],
    "n": 0
@@ -20813,6 +20558,165 @@
     ]
    ],
    "n": 2
+  },
+  "\ufeffGeneral Matter": {
+   "rows": [
+    [
+     "5377122008",
+     "Summer 2027 Internship - Civil Engineering",
+     "Los Angeles, CA",
+     "https://job-boards.greenhouse.io/generalmatter/jobs/5377122008",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5376639008",
+     "Summer 2027 Internship - Electrical Engineering (Buildings) ",
+     "Los Angeles, CA",
+     "https://job-boards.greenhouse.io/generalmatter/jobs/5376639008",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-08-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5376633008",
+     "Summer 2027 Internship - Environmental, Health & Safety (EHS)",
+     "Los Angeles, CA",
+     "https://job-boards.greenhouse.io/generalmatter/jobs/5376633008",
+     "title_exclude_unless",
+     "health & safety",
+     {
+      "posted": "2026-08-26",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5448019008",
+     "Summer 2027 Internship - Information Security Engineer",
+     "Los Angeles, CA",
+     "https://job-boards.greenhouse.io/generalmatter/jobs/5448019008",
+     "title_exclude_unless",
+     "information security",
+     {
+      "posted": "2026-10-15",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 4
+  },
+  "Carlisle": {
+   "rows": [
+    [
+     "3743990017193706",
+     "R&D Analytical Intern (Spring Semester)",
+     "Carlisle, Pennsylvania, us",
+     "https://jobs.smartrecruiters.com/Carlisle/3743990017193706",
+     "title_exclude",
+     "spring",
+     {
+      "posted": "2026-12-02",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
+  "Farnsworth Group": {
+   "rows": [
+    [
+     "4424994009",
+     "Civil Engineering Co-Op - Renewables (May - Dec 2027)",
+     "St. Louis, MO",
+     "https://www.f-w.com/job-search/?gh_jid=4424994009",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-10-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4418516009",
+     "Civil Engineering Intern - Summer 2027",
+     "Tinley Park, IL",
+     "https://www.f-w.com/job-search/?gh_jid=4418516009",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4418419009",
+     "Civil or Mechanical Engineering Telecom Co-Op (Jan \u2013 Aug 2027)",
+     "Charlotte, NC; Frisco, TX; Lisle, IL; St. Louis, MO",
+     "https://www.f-w.com/job-search/?gh_jid=4418419009",
+     "internship_season",
+     "months",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4415038009",
+     "Electrical Engineering Intern - Summer 2027",
+     "Colorado Springs, CO",
+     "https://www.f-w.com/job-search/?gh_jid=4415038009",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4418564009",
+     " Transportation Engineering Intern - Summer 2027",
+     "Nashville, TN",
+     "https://www.f-w.com/job-search/?gh_jid=4418564009",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4418554009",
+     " Transportation Engineering Intern - Summer 2027",
+     "Peoria, IL",
+     "https://www.f-w.com/job-search/?gh_jid=4418554009",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4418533009",
+     " Transportation Engineering Intern - Summer 2027",
+     "Champaign, IL",
+     "https://www.f-w.com/job-search/?gh_jid=4418533009",
+     "title_exclude_unless",
+     "transportation",
+     {
+      "posted": "2026-09-24",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 7
   },
   "Nintendo": {
    "rows": [
