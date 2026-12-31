@@ -11979,71 +11979,6 @@
    "rows": [],
    "n": 0
   },
-  "Clark Construction": {
-   "rows": [
-    [
-     "/job/Charleston-SC/Summer-Associate---Water-Wastewater--Summer-2027-_R5025813",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Charleston, SC",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Charleston-SC/Summer-Associate---Water-Wastewater--Summer-2027-_R5025813",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-12-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Myrtle-Beach-SC/Summer-Associate--Summer-2027-_R5025417",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Myrtle Beach, SC",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Myrtle-Beach-SC/Summer-Associate--Summer-2027-_R5025417",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-12-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Louisa-VA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024347-1",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Louisa, VA",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Louisa-VA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024347-1",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-12-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Atlanta-GA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024348-1",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Atlanta, GA",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Atlanta-GA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024348-1",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-12-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Philadelphia-PA/Summer-Associate---Water-Wastewater--Summer-2027-_R5025590",
-     "Summer Associate - Water/Wastewater (Summer 2027)",
-     "Philadelphia, PA\u00a0",
-     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Philadelphia-PA/Summer-Associate---Water-Wastewater--Summer-2027-_R5025590",
-     "title_exclude_unless",
-     "wastewater",
-     {
-      "posted": "2026-12-09",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 5
-  },
   "Daimler Truck North America": {
    "rows": [],
    "n": 0
@@ -12377,14 +12312,6 @@
    "rows": [],
    "n": 0
   },
-  "Sulzer": {
-   "rows": [],
-   "n": 0
-  },
-  "Zebra": {
-   "rows": [],
-   "n": 0
-  },
   "iRhythm": {
    "rows": [
     [
@@ -12406,24 +12333,73 @@
    "rows": [],
    "n": 0
   },
+  "Crown Holdings": {
+   "rows": [],
+   "n": 0
+  },
+  "Graco": {
+   "rows": [
+    [
+     "/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
+     "Environment, Health and Safety (EHS) Data Analytics Intern",
+     "Dayton, Minnesota, USA (French Lake)",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
+     "title_exclude",
+     "analytics intern",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
+     "Engineering Technician Intern",
+     "Dayton, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-12-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
+     "Electrical Engineering Intern",
+     "Dexter, Michigan, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
+  "Yeti": {
+   "rows": [],
+   "n": 0
+  },
+  "Kaiser Aluminum": {
+   "rows": [],
+   "n": 0
+  },
+  "Merit Medical": {
+   "rows": [],
+   "n": 0
+  },
+  "QuidelOrtho": {
+   "rows": [],
+   "n": 0
+  },
   "Relativity Space": {
    "rows": [],
    "n": 0
   },
   "Rocket Lab": {
    "rows": [
-    [
-     "7998598003",
-     "Electrical Engineering Intern Summer 2027",
-     "Pasadena, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-17",
-      "first_seen": ""
-     }
-    ],
     [
      "7990683003",
      "Electrical Engineering Intern Summer 2027",
@@ -12433,6 +12409,18 @@
      "electrical",
      {
       "posted": "2026-09-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "7998598003",
+     "Electrical Engineering Intern Summer 2027",
+     "Pasadena, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-17",
       "first_seen": ""
      }
     ],
@@ -12449,18 +12437,6 @@
      }
     ],
     [
-     "7984943003",
-     "Manufacturing Engineering Intern Spring 2027",
-     "Long Beach, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
      "8042031003",
      "Quality Engineering Intern Spring 2027",
      "Long Beach, CA",
@@ -12473,7 +12449,7 @@
      }
     ]
    ],
-   "n": 5
+   "n": 4
   },
   "SpaceX": {
    "rows": [],
@@ -14155,50 +14131,9 @@
    "rows": [],
    "n": 0
   },
-  "Crown Holdings": {
+  "Zebra": {
    "rows": [],
    "n": 0
-  },
-  "Graco": {
-   "rows": [
-    [
-     "/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
-     "Environment, Health and Safety (EHS) Data Analytics Intern",
-     "Dayton, Minnesota, USA (French Lake)",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
-     "title_exclude",
-     "analytics intern",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
-     "Engineering Technician Intern",
-     "Dayton, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-12-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
-     "Electrical Engineering Intern",
-     "Dexter, Michigan, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
   },
   "Fluence": {
    "rows": [],
@@ -15265,18 +15200,6 @@
      }
     ],
     [
-     "121344",
-     "High School Intern (WA) - Engineering (US Persons)",
-     "Redmond, WA, United States",
-     "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121344",
-     "title_exclude",
-     "high school",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ],
-    [
      "121380",
      "Honeywell Aerospace IT Intern / Co-Op",
      "United States",
@@ -15349,7 +15272,7 @@
      }
     ]
    ],
-   "n": 23
+   "n": 22
   },
   "Boston Scientific": {
    "rows": [
@@ -15578,18 +15501,6 @@
      }
     ],
     [
-     "1099557786744",
-     "Construction Engineering Aide - Summer Internship - Ohio (Centrus)",
-     "Piketon, US-OH, United States",
-     "https://careers.fluor.com/careers/job/1099557786744",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-12-16",
-      "first_seen": ""
-     }
-    ],
-    [
      "1099557780862",
      "Project Controls Tech - Summer Internship - Ohio (Centrus))",
      "Piketon, US-OH, United States",
@@ -15758,7 +15669,7 @@
      }
     ]
    ],
-   "n": 17
+   "n": 16
   },
   "Black and Veatch": {
    "rows": [
@@ -15869,24 +15780,24 @@
       "posted": "2026-12-10",
       "first_seen": ""
      }
+    ],
+    [
+     "1465171233",
+     "Civil Engineer Intern - Water (Charleston)",
+     "Charleston, SC, US",
+     "https://careers.bv.com/job/Charleston-Civil-Engineer-Intern-Water-%28Charleston%29-SC-29401/1465171233/",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
     ]
    ],
-   "n": 9
+   "n": 10
   },
   "Terracon": {
    "rows": [
-    [
-     "4722",
-     "Intern (Geotechnical)",
-     "Tucson, AZ, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4722",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-12-22",
-      "first_seen": ""
-     }
-    ],
     [
      "2573",
      "Materials  Intern",
@@ -16692,7 +16603,7 @@
      }
     ]
    ],
-   "n": 68
+   "n": 67
   },
   "Westinghouse": {
    "rows": [
@@ -16998,10 +16909,6 @@
    "n": 0
   },
   "Peloton": {
-   "rows": [],
-   "n": 0
-  },
-  "Yeti": {
    "rows": [],
    "n": 0
   },
@@ -18440,6 +18347,71 @@
    "rows": [],
    "n": 0
   },
+  "Clark Construction": {
+   "rows": [
+    [
+     "/job/Charleston-SC/Summer-Associate---Water-Wastewater--Summer-2027-_R5025813",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Charleston, SC",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Charleston-SC/Summer-Associate---Water-Wastewater--Summer-2027-_R5025813",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-12-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Myrtle-Beach-SC/Summer-Associate--Summer-2027-_R5025417",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Myrtle Beach, SC",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Myrtle-Beach-SC/Summer-Associate--Summer-2027-_R5025417",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-12-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Louisa-VA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024347-1",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Louisa, VA",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Louisa-VA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024347-1",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-12-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Atlanta-GA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024348-1",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Atlanta, GA",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Atlanta-GA/Summer-Associate---Water-Wastewater--Summer-2027-_R5024348-1",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-12-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Philadelphia-PA/Summer-Associate---Water-Wastewater--Summer-2027-_R5025590",
+     "Summer Associate - Water/Wastewater (Summer 2027)",
+     "Philadelphia, PA\u00a0",
+     "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Philadelphia-PA/Summer-Associate---Water-Wastewater--Summer-2027-_R5025590",
+     "title_exclude_unless",
+     "wastewater",
+     {
+      "posted": "2026-12-09",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 5
+  },
   "Hensel Phelps": {
    "rows": [],
    "n": 0
@@ -18808,18 +18780,6 @@
      }
     ],
     [
-     "446720740525",
-     "Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | New York City, New York, United States of America | Raleigh, North Carolina, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740525",
-     "title_exclude",
-     "machine learning",
-     {
-      "posted": "2026-09-18",
-      "first_seen": ""
-     }
-    ],
-    [
      "446720740636",
      "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
      "San Diego, California, United States of America",
@@ -18888,6 +18848,18 @@
      "cloud",
      {
       "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "446720740525",
+     "Machine Learning & Artificial Intelligence Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | New York City, New York, United States of America | Raleigh, North Carolina, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740525",
+     "title_exclude",
+     "machine learning",
+     {
+      "posted": "2026-09-18",
       "first_seen": ""
      }
     ],
@@ -19867,10 +19839,6 @@
    "rows": [],
    "n": 0
   },
-  "Kaiser Aluminum": {
-   "rows": [],
-   "n": 0
-  },
   "Saint-Gobain": {
    "rows": [],
    "n": 0
@@ -20175,18 +20143,6 @@
      }
     ],
     [
-     "3743990017669416",
-     "Civil Engineering Internship ",
-     "Long Beach, CA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017669416",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-12-30",
-      "first_seen": ""
-     }
-    ],
-    [
      "3743990017666596",
      "Civil Engineering Internship",
      "Seattle, WA, us",
@@ -20343,11 +20299,7 @@
      }
     ]
    ],
-   "n": 16
-  },
-  "Merit Medical": {
-   "rows": [],
-   "n": 0
+   "n": 15
   },
   "Repligen": {
    "rows": [],
@@ -20402,7 +20354,7 @@
    "rows": [],
    "n": 0
   },
-  "QuidelOrtho": {
+  "Sulzer": {
    "rows": [],
    "n": 0
   },
