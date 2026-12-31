@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "companies": {
   "AtkinsRealis": {
    "rows": [
@@ -12442,10 +12442,6 @@
    "rows": [],
    "n": 0
   },
-  "Sulzer": {
-   "rows": [],
-   "n": 0
-  },
   "Toyota Motor North America": {
    "rows": [],
    "n": 0
@@ -12479,20 +12475,342 @@
    "rows": [],
    "n": 0
   },
-  "Rocket Lab": {
+  "Dexterity": {
+   "rows": [],
+   "n": 0
+  },
+  "Via Separations": {
+   "rows": [],
+   "n": 0
+  },
+  "BlackSky": {
+   "rows": [],
+   "n": 0
+  },
+  "Diligent Robotics": {
+   "rows": [],
+   "n": 0
+  },
+  "Donaldson": {
+   "rows": [],
+   "n": 0
+  },
+  "Zebra": {
+   "rows": [],
+   "n": 0
+  },
+  "Western Digital": {
    "rows": [
     [
-     "7998598003",
-     "Electrical Engineering Intern Summer 2027",
-     "Pasadena, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+     "744000160975864",
+     "Summer 2027 Intern - Hardware Engineering",
+     "San Jose, CA, us",
+     "https://jobs.smartrecruiters.com/WesternDigital/744000160975864",
      "title_exclude_unless",
-     "electrical",
+     "hardware",
      {
-      "posted": "2026-09-17",
+      "posted": "2026-11-10",
       "first_seen": ""
      }
     ],
+    [
+     "744000160975819",
+     "Summer 2027 Intern - Software Engineering",
+     "San Jose, CA, us",
+     "https://jobs.smartrecruiters.com/WesternDigital/744000160975819",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-11-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "744000152261929",
+     "Winter 2027 Intern/Co-op Development Engineer ",
+     "Rochester, MN, us",
+     "https://jobs.smartrecruiters.com/WesternDigital/744000152261929",
+     "title_exclude",
+     "winter 2027",
+     {
+      "posted": "2026-09-28",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
+  "Fluor": {
+   "rows": [
+    [
+     "1099557906785",
+     "Infrastructure Construction Engineering Intern",
+     "College Station, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099557906785",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-12-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557788354",
+     "Electrical/Civil Engineering - Summer Internship (SRPPF)",
+     "Aiken, US-SC, United States",
+     "https://careers.fluor.com/careers/job/1099557788354",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557786744",
+     "Construction Engineering Aide - Summer Internship - Ohio (Centrus)",
+     "Piketon, US-OH, United States",
+     "https://careers.fluor.com/careers/job/1099557786744",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557780862",
+     "Project Controls Tech - Summer Internship - Ohio (Centrus))",
+     "Piketon, US-OH, United States",
+     "https://careers.fluor.com/careers/job/1099557780862",
+     "title_exclude",
+     "project controls",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557687026",
+     "Construction Engineering Aide - Summer Internship (SRPPF)",
+     "Aiken, US-SC, United States",
+     "https://careers.fluor.com/careers/job/1099557687026",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-12-13",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557677661",
+     "Project Controls Tech - Summer Internship (SRPPF)",
+     "Aiken, US-SC, United States",
+     "https://careers.fluor.com/careers/job/1099557677661",
+     "title_exclude",
+     "project controls",
+     {
+      "posted": "2026-12-11",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099557654301",
+     "Structural Engineering Intern (Part-Time)",
+     "Aliso Viejo, US-CA, United States",
+     "https://careers.fluor.com/careers/job/1099557654301",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556889731",
+     "Construction Engineering Aide I- Summer Internship",
+     "Lebanon, US-IN, United States",
+     "https://careers.fluor.com/careers/job/1099556889731",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556886863",
+     "Construction Engineering Aide II- Summer Internship",
+     "Lebanon, US-IN, United States",
+     "https://careers.fluor.com/careers/job/1099556886863",
+     "title_exclude_unless",
+     "construction",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556860687",
+     "Engineering Technician I - Civil Structural Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556860687",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-10-28",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556232674",
+     "Engineering Technician I- Piping Material Engineer Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556232674",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556157513",
+     "Engineering Technician I- Control Systems Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556157513",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556157507",
+     "Engineering Technician I- Control Systems Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556157507",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-16",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556137670",
+     "Project Controls Tech II - Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556137670",
+     "title_exclude",
+     "project controls",
+     {
+      "posted": "2026-09-15",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556116892",
+     "Engineering Technician I- Chemical Engineering Internship",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556116892",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556116838",
+     "Engineering Technician I- Nuclear Engineering Internship",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556116838",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-14",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1099556046337",
+     "Engineering Technician I- Mechanical Intern",
+     "Houston, US-TX, United States",
+     "https://careers.fluor.com/careers/job/1099556046337",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "2026-09-08",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 17
+  },
+  "Berkshire Grey": {
+   "rows": [],
+   "n": 0
+  },
+  "Kinetico": {
+   "rows": [],
+   "n": 0
+  },
+  "Zone 5 Technologies": {
+   "rows": [],
+   "n": 0
+  },
+  "Nevro": {
+   "rows": [],
+   "n": 0
+  },
+  "Dentsply Sirona": {
+   "rows": [],
+   "n": 0
+  },
+  "Sundt Construction": {
+   "rows": [],
+   "n": 0
+  },
+  "Norfolk Southern": {
+   "rows": [],
+   "n": 0
+  },
+  "Autodesk": {
+   "rows": [],
+   "n": 0
+  },
+  "Walt Disney Company": {
+   "rows": [],
+   "n": 0
+  },
+  "Voyager Technologies": {
+   "rows": [],
+   "n": 0
+  },
+  "Wing": {
+   "rows": [],
+   "n": 0
+  },
+  "Cornerstone Building Brands": {
+   "rows": [],
+   "n": 0
+  },
+  "Accuray": {
+   "rows": [],
+   "n": 0
+  },
+  "QuidelOrtho": {
+   "rows": [],
+   "n": 0
+  },
+  "Lexington Medical": {
+   "rows": [],
+   "n": 0
+  },
+  "Rocket Lab": {
+   "rows": [
     [
      "7990683003",
      "Electrical Engineering Intern Summer 2027",
@@ -12502,6 +12820,18 @@
      "electrical",
      {
       "posted": "2026-09-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "7998598003",
+     "Electrical Engineering Intern Summer 2027",
+     "Pasadena, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-17",
       "first_seen": ""
      }
     ],
@@ -12777,6 +13107,18 @@
      }
     ],
     [
+     "8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+     "Embedded Software Engineer Intern - Fall 2027",
+     "San Mateo, California, United States",
+     "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+     "title_exclude",
+     "fall 2027",
+     {
+      "posted": "2026-12-30",
+      "first_seen": ""
+     }
+    ],
+    [
      "8a237302-3fe8-4403-b32b-7690f333ba52",
      "Mobile Software Engineer Intern - Summer 2027",
      "San Mateo, California, United States",
@@ -12849,7 +13191,7 @@
      }
     ]
    ],
-   "n": 10
+   "n": 11
   },
   "Vast": {
    "rows": [],
@@ -13195,10 +13537,6 @@
    "n": 0
   },
   "Locus Robotics": {
-   "rows": [],
-   "n": 0
-  },
-  "Dexterity": {
    "rows": [],
    "n": 0
   },
@@ -13638,10 +13976,6 @@
    ],
    "n": 13
   },
-  "Via Separations": {
-   "rows": [],
-   "n": 0
-  },
   "Helion": {
    "rows": [],
    "n": 0
@@ -13659,10 +13993,6 @@
    "n": 0
   },
   "Aeva": {
-   "rows": [],
-   "n": 0
-  },
-  "BlackSky": {
    "rows": [],
    "n": 0
   },
@@ -13758,10 +14088,6 @@
    "n": 1
   },
   "Energy Recovery": {
-   "rows": [],
-   "n": 0
-  },
-  "Diligent Robotics": {
    "rows": [],
    "n": 0
   },
@@ -14195,14 +14521,6 @@
    "rows": [],
    "n": 0
   },
-  "Donaldson": {
-   "rows": [],
-   "n": 0
-  },
-  "Zebra": {
-   "rows": [],
-   "n": 0
-  },
   "Fluence": {
    "rows": [],
    "n": 0
@@ -14251,47 +14569,6 @@
   "Wolfspeed": {
    "rows": [],
    "n": 0
-  },
-  "Western Digital": {
-   "rows": [
-    [
-     "744000160975864",
-     "Summer 2027 Intern - Hardware Engineering",
-     "San Jose, CA, us",
-     "https://jobs.smartrecruiters.com/WesternDigital/744000160975864",
-     "title_exclude_unless",
-     "hardware",
-     {
-      "posted": "2026-11-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "744000160975819",
-     "Summer 2027 Intern - Software Engineering",
-     "San Jose, CA, us",
-     "https://jobs.smartrecruiters.com/WesternDigital/744000160975819",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-11-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "744000152261929",
-     "Winter 2027 Intern/Co-op Development Engineer ",
-     "Rochester, MN, us",
-     "https://jobs.smartrecruiters.com/WesternDigital/744000152261929",
-     "title_exclude",
-     "winter 2027",
-     {
-      "posted": "2026-09-28",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
   },
   "Lawrence Livermore": {
    "rows": [
@@ -14782,21 +15059,9 @@
       "posted": "2026-10-09",
       "first_seen": ""
      }
-    ],
-    [
-     "7999929003",
-     "Flight Test Engineer Intern (Spring 2027)",
-     "South San Francisco, California, USA",
-     "https://www.zipline.com/open-roles/7999929003?gh_jid=7999929003",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-09-21",
-      "first_seen": ""
-     }
     ]
    ],
-   "n": 2
+   "n": 1
   },
   "Electric Hydrogen": {
    "rows": [],
@@ -15614,215 +15879,6 @@
    "rows": [],
    "n": 0
   },
-  "Fluor": {
-   "rows": [
-    [
-     "1099557906785",
-     "Infrastructure Construction Engineering Intern",
-     "College Station, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099557906785",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-12-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557788354",
-     "Electrical/Civil Engineering - Summer Internship (SRPPF)",
-     "Aiken, US-SC, United States",
-     "https://careers.fluor.com/careers/job/1099557788354",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557786744",
-     "Construction Engineering Aide - Summer Internship - Ohio (Centrus)",
-     "Piketon, US-OH, United States",
-     "https://careers.fluor.com/careers/job/1099557786744",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-12-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557780862",
-     "Project Controls Tech - Summer Internship - Ohio (Centrus))",
-     "Piketon, US-OH, United States",
-     "https://careers.fluor.com/careers/job/1099557780862",
-     "title_exclude",
-     "project controls",
-     {
-      "posted": "2026-12-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557687026",
-     "Construction Engineering Aide - Summer Internship (SRPPF)",
-     "Aiken, US-SC, United States",
-     "https://careers.fluor.com/careers/job/1099557687026",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-12-13",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557677661",
-     "Project Controls Tech - Summer Internship (SRPPF)",
-     "Aiken, US-SC, United States",
-     "https://careers.fluor.com/careers/job/1099557677661",
-     "title_exclude",
-     "project controls",
-     {
-      "posted": "2026-12-11",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099557654301",
-     "Structural Engineering Intern (Part-Time)",
-     "Aliso Viejo, US-CA, United States",
-     "https://careers.fluor.com/careers/job/1099557654301",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556889731",
-     "Construction Engineering Aide I- Summer Internship",
-     "Lebanon, US-IN, United States",
-     "https://careers.fluor.com/careers/job/1099556889731",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556886863",
-     "Construction Engineering Aide II- Summer Internship",
-     "Lebanon, US-IN, United States",
-     "https://careers.fluor.com/careers/job/1099556886863",
-     "title_exclude_unless",
-     "construction",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556860687",
-     "Engineering Technician I - Civil Structural Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556860687",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-10-28",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556232674",
-     "Engineering Technician I- Piping Material Engineer Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556232674",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556157513",
-     "Engineering Technician I- Control Systems Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556157513",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556157507",
-     "Engineering Technician I- Control Systems Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556157507",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-16",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556137670",
-     "Project Controls Tech II - Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556137670",
-     "title_exclude",
-     "project controls",
-     {
-      "posted": "2026-09-15",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556116892",
-     "Engineering Technician I- Chemical Engineering Internship",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556116892",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556116838",
-     "Engineering Technician I- Nuclear Engineering Internship",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556116838",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-14",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1099556046337",
-     "Engineering Technician I- Mechanical Intern",
-     "Houston, US-TX, United States",
-     "https://careers.fluor.com/careers/job/1099556046337",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "2026-09-08",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 17
-  },
   "Black and Veatch": {
    "rows": [
     [
@@ -15947,18 +16003,6 @@
      "geotechnical",
      {
       "posted": "2026-12-22",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4732",
-     "Geotechnical Intern 2027",
-     "Springfield, MO, United States",
-     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4732",
-     "title_exclude_unless",
-     "geotechnical",
-     {
-      "posted": "2026-12-16",
       "first_seen": ""
      }
     ],
@@ -16753,6 +16797,18 @@
       "posted": "2026-12-14",
       "first_seen": ""
      }
+    ],
+    [
+     "4732",
+     "Geotechnical Intern 2027",
+     "Springfield, MO, United States",
+     "https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4732",
+     "title_exclude_unless",
+     "geotechnical",
+     {
+      "posted": "2026-12-16",
+      "first_seen": ""
+     }
     ]
    ],
    "n": 68
@@ -16802,10 +16858,6 @@
    "rows": [],
    "n": 0
   },
-  "Berkshire Grey": {
-   "rows": [],
-   "n": 0
-  },
   "Kraton": {
    "rows": [],
    "n": 0
@@ -16832,10 +16884,6 @@
    "n": 0
   },
   "RPM International": {
-   "rows": [],
-   "n": 0
-  },
-  "Kinetico": {
    "rows": [],
    "n": 0
   },
@@ -17255,18 +17303,6 @@
      }
     ],
     [
-     "1457785100",
-     "Winter Engineering Intern",
-     "Collegeville, PA, US, 19426",
-     "https://jobs.ametek.com/job/Collegeville-Winter-Engineering-Intern-PA-19426/1457785100/",
-     "title_exclude",
-     "winter",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
      "1457438700",
      "FPGA Engineering Intern",
      "San Diego, CA, US, 92121",
@@ -17285,6 +17321,18 @@
      "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/",
      "title_exclude_unless",
      "ai",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1457785100",
+     "Winter Engineering Intern",
+     "Collegeville, PA, US, 19426",
+     "https://jobs.ametek.com/job/Collegeville-Winter-Engineering-Intern-PA-19426/1457785100/",
+     "title_exclude",
+     "winter",
      {
       "posted": "2026-12-10",
       "first_seen": ""
@@ -17419,10 +17467,6 @@
    ],
    "n": 3
   },
-  "Zone 5 Technologies": {
-   "rows": [],
-   "n": 0
-  },
   "Reliable Robotics": {
    "rows": [
     [
@@ -17481,14 +17525,6 @@
    "n": 0
   },
   "Pacific Biosciences": {
-   "rows": [],
-   "n": 0
-  },
-  "Nevro": {
-   "rows": [],
-   "n": 0
-  },
-  "Dentsply Sirona": {
    "rows": [],
    "n": 0
   },
@@ -18023,18 +18059,6 @@
      }
     ],
     [
-     "1008423",
-     "Structural Engineering Intern - Buildings (Summer 2027)",
-     "Raleigh, NC, United States",
-     "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1008423",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-21",
-      "first_seen": ""
-     }
-    ],
-    [
      "1008446",
      "Civil Engineering Intern - Infrastructure (Summer 2027)",
      "Fort Myers, FL, United States",
@@ -18203,7 +18227,7 @@
      }
     ]
    ],
-   "n": 59
+   "n": 58
   },
   "Michael Baker International": {
    "rows": [
@@ -18498,10 +18522,6 @@
    ],
    "n": 24
   },
-  "Sundt Construction": {
-   "rows": [],
-   "n": 0
-  },
   "Hensel Phelps": {
    "rows": [],
    "n": 0
@@ -18534,10 +18554,10 @@
   "Olsson": {
    "rows": [
     [
-     "5408678008",
+     "5408723008",
      "Civil Engineering Internship - Data Centers Site Design",
-     "Fort Worth, TX",
-     "https://job-boards.greenhouse.io/olsson/jobs/5408678008",
+     "Des Moines, IA",
+     "https://job-boards.greenhouse.io/olsson/jobs/5408723008",
      "title_exclude_unless",
      "site design",
      {
@@ -18558,10 +18578,10 @@
      }
     ],
     [
-     "5408723008",
+     "5408678008",
      "Civil Engineering Internship - Data Centers Site Design",
-     "Des Moines, IA",
-     "https://job-boards.greenhouse.io/olsson/jobs/5408723008",
+     "Fort Worth, TX",
+     "https://job-boards.greenhouse.io/olsson/jobs/5408678008",
      "title_exclude_unless",
      "site design",
      {
@@ -18693,21 +18713,9 @@
       "posted": "2026-11-09",
       "first_seen": ""
      }
-    ],
-    [
-     "2e4ae867-e08f-41a6-ab3a-dab77e869a6c",
-     "Electrical Engineering Intern - Summer 2027 (Seattle, WA)",
-     "Seattle, WA, USA",
-     "https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/OpportunityDetail?opportunityId=2e4ae867-e08f-41a6-ab3a-dab77e869a6c",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-09",
-      "first_seen": ""
-     }
     ]
    ],
-   "n": 5
+   "n": 4
   },
   "Union Pacific": {
    "rows": [],
@@ -18717,15 +18725,7 @@
    "rows": [],
    "n": 0
   },
-  "Norfolk Southern": {
-   "rows": [],
-   "n": 0
-  },
   "Cemex USA": {
-   "rows": [],
-   "n": 0
-  },
-  "Autodesk": {
    "rows": [],
    "n": 0
   },
@@ -18874,12 +18874,12 @@
   "Qualcomm": {
    "rows": [
     [
-     "446720737089",
-     "Embedded Engineering Internship - Summer 2027",
-     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720737089",
-     "title_exclude_unless",
-     "embedded",
+     "446720740540",
+     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+     "San Diego, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740540",
+     "title_exclude",
+     "citizenship required",
      {
       "posted": "2026-09-18",
       "first_seen": ""
@@ -18934,26 +18934,14 @@
      }
     ],
     [
-     "446720740912",
-     "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Santa Clara, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740912",
+     "446720737089",
+     "Embedded Engineering Internship - Summer 2027",
+     "San Diego, California, United States of America | Boxborough, Massachusetts, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720737089",
      "title_exclude_unless",
-     "rf",
+     "embedded",
      {
-      "posted": "2026-08-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "446720741668",
-     "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
-     "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720741668",
-     "title_exclude",
-     "cloud",
-     {
-      "posted": "2026-08-25",
+      "posted": "2026-09-18",
       "first_seen": ""
      }
     ],
@@ -18970,6 +18958,18 @@
      }
     ],
     [
+     "446720740912",
+     "RF/Analog Design/Mixed-Signal Engineering Internship \u2013 Summer 2027",
+     "San Diego, California, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Santa Clara, California, United States of America",
+     "https://careers.qualcomm.com/careers/job/446720740912",
+     "title_exclude_unless",
+     "rf",
+     {
+      "posted": "2026-08-25",
+      "first_seen": ""
+     }
+    ],
+    [
      "446720740529",
      "Software Engineering Internship - Summer 2027",
      "San Diego, California, United States of America | Austin, Texas, United States of America | Boxborough, Massachusetts, United States of America | New Jersey, United States of America | Tempe, Arizona, United States of America | Irvine, California, United States of America | Louisville, Kentucky, United States of America | New York City, New York, United States of America",
@@ -18982,14 +18982,14 @@
      }
     ],
     [
-     "446720740540",
-     "Qualcomm Government Technologies (QGOV) Engineering Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+     "446720741668",
+     "IT Infrastructure & Cloud Engineering Internship \u2013 Summer 2027",
      "San Diego, California, United States of America",
-     "https://careers.qualcomm.com/careers/job/446720740540",
+     "https://careers.qualcomm.com/careers/job/446720741668",
      "title_exclude",
-     "citizenship required",
+     "cloud",
      {
-      "posted": "2026-09-18",
+      "posted": "2026-08-25",
       "first_seen": ""
      }
     ]
@@ -19006,7 +19006,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "first_seen": ""
      }
     ],
@@ -19018,7 +19018,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "first_seen": ""
      }
     ],
@@ -19030,7 +19030,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-08",
+      "posted": "2026-12-09",
       "first_seen": ""
      }
     ],
@@ -19042,7 +19042,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-08",
+      "posted": "2026-12-09",
       "first_seen": ""
      }
     ],
@@ -19054,7 +19054,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "first_seen": ""
      }
     ],
@@ -19066,7 +19066,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "first_seen": ""
      }
     ],
@@ -19078,7 +19078,7 @@
      "title_exclude_unless",
      "construction",
      {
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "first_seen": ""
      }
     ],
@@ -19090,7 +19090,7 @@
      "title_exclude_unless",
      "construction",
      {
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "first_seen": ""
      }
     ],
@@ -19102,7 +19102,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "first_seen": ""
      }
     ],
@@ -19778,10 +19778,6 @@
    "rows": [],
    "n": 0
   },
-  "Walt Disney Company": {
-   "rows": [],
-   "n": 0
-  },
   "Hadrian": {
    "rows": [
     [
@@ -19892,10 +19888,6 @@
    "rows": [],
    "n": 0
   },
-  "Voyager Technologies": {
-   "rows": [],
-   "n": 0
-  },
   "Starfish Space": {
    "rows": [
     [
@@ -19950,10 +19942,6 @@
    "n": 0
   },
   "Lunar Outpost": {
-   "rows": [],
-   "n": 0
-  },
-  "Wing": {
    "rows": [],
    "n": 0
   },
@@ -20034,10 +20022,6 @@
     ]
    ],
    "n": 1
-  },
-  "Cornerstone Building Brands": {
-   "rows": [],
-   "n": 0
   },
   "AAON": {
    "rows": [],
@@ -20229,6 +20213,42 @@
   "KPFF": {
    "rows": [
     [
+     "3743990017670496",
+     "Structural Engineering Intern | Summer 2027",
+     "New York, NY, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017670496",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990017669416",
+     "Civil Engineering Internship ",
+     "Long Beach, CA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017669416",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-30",
+      "first_seen": ""
+     }
+    ],
+    [
+     "3743990017669286",
+     "Structural Engineering Intern",
+     "Long Beach, CA, us",
+     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017669286",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-30",
+      "first_seen": ""
+     }
+    ],
+    [
      "3743990017666596",
      "Civil Engineering Internship",
      "Seattle, WA, us",
@@ -20325,18 +20345,6 @@
      }
     ],
     [
-     "3743990015862167",
-     "Structural Engineering Intern",
-     "Long Beach, CA, us",
-     "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990015862167",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-02",
-      "first_seen": ""
-     }
-    ],
-    [
      "3743990015734838",
      "Structural Engineering Internship - Summer 2027",
      "San Diego, CA, us",
@@ -20409,7 +20417,7 @@
      }
     ]
    ],
-   "n": 15
+   "n": 17
   },
   "Merit Medical": {
    "rows": [],
@@ -20464,19 +20472,11 @@
    ],
    "n": 3
   },
-  "Accuray": {
-   "rows": [],
-   "n": 0
-  },
   "RES": {
    "rows": [],
    "n": 0
   },
-  "QuidelOrtho": {
-   "rows": [],
-   "n": 0
-  },
-  "Lexington Medical": {
+  "Sulzer": {
    "rows": [],
    "n": 0
   },
@@ -20842,18 +20842,6 @@
   "DLR Group": {
    "rows": [
     [
-     "5441194008",
-     "Electrical Engineering Intern | Summer 2027 ",
-     "Minneapolis, Minnesota, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ],
-    [
      "5441880008",
      "Electrical Engineering Intern | Summer 2027 ",
      "Cleveland, Ohio, United States",
@@ -20878,14 +20866,26 @@
      }
     ],
     [
-     "5486592008",
+     "5441194008",
+     "Electrical Engineering Intern | Summer 2027 ",
+     "Minneapolis, Minnesota, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5441213008",
      "Structural Engineering Intern | Summer 2027 ",
-     "Chicago, Illinois, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5486592008",
+     "Minneapolis, Minnesota, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441213008",
      "title_exclude_unless",
      "structural",
      {
-      "posted": "2026-11-18",
+      "posted": "2026-10-01",
       "first_seen": ""
      }
     ],
@@ -20902,14 +20902,14 @@
      }
     ],
     [
-     "5441213008",
+     "5486592008",
      "Structural Engineering Intern | Summer 2027 ",
-     "Minneapolis, Minnesota, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441213008",
+     "Chicago, Illinois, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5486592008",
      "title_exclude_unless",
      "structural",
      {
-      "posted": "2026-10-01",
+      "posted": "2026-11-18",
       "first_seen": ""
      }
     ]
