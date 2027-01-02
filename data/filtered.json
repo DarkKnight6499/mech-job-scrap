@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "companies": {
   "AtkinsRealis": {
    "rows": [
@@ -12218,10 +12218,6 @@
    "rows": [],
    "n": 0
   },
-  "Talen Energy": {
-   "rows": [],
-   "n": 0
-  },
   "Stellantis": {
    "rows": [],
    "n": 0
@@ -12256,10 +12252,6 @@
    "n": 1
   },
   "Koppers": {
-   "rows": [],
-   "n": 0
-  },
-  "Donaldson": {
    "rows": [],
    "n": 0
   },
@@ -12373,10 +12365,6 @@
    "rows": [],
    "n": 0
   },
-  "Sulzer": {
-   "rows": [],
-   "n": 0
-  },
   "Array Technologies": {
    "rows": [],
    "n": 0
@@ -12398,445 +12386,9 @@
    ],
    "n": 1
   },
-  "Astra": {
-   "rows": [],
-   "n": 0
-  },
-  "Torc Robotics": {
-   "rows": [],
-   "n": 0
-  },
-  "Xometry": {
-   "rows": [],
-   "n": 0
-  },
-  "Kairos Power": {
-   "rows": [
-    [
-     "6123620004",
-     "Civil Engineering Internship - Summer 2027",
-     "Alameda, CA, Albuquerque, NM or Oak Ridge TN ",
-     "https://job-boards.greenhouse.io/kairospower/jobs/6123620004",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-07-23",
-      "first_seen": ""
-     }
-    ],
-    [
-     "6123657004",
-     "Electrical Engineering Internship - Summer 2027",
-     "Alameda, CA, Albuquerque, NM or Oak Ridge, TN ",
-     "https://job-boards.greenhouse.io/kairospower/jobs/6123657004",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-07-23",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 2
-  },
-  "Pacific Fusion": {
-   "rows": [
-    [
-     "4505668009",
-     "Summer 2027 HPC/DevOps Engineering Intern",
-     "San Leandro, CA",
-     "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009",
-     "title_exclude",
-     "devops",
-     {
-      "posted": "2026-11-16",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
-  "Trojan Technologies": {
-   "rows": [],
-   "n": 0
-  },
-  "Commonwealth Fusion Systems": {
-   "rows": [
-    [
-     "7d1080e7-395c-41ea-b166-641094725747",
-     "Intern - Electrical Engineer - Spring 2027",
-     "Devens, MA",
-     "https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-11-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "a3a36962-1f34-40d3-b138-401b4e0c24e0",
-     "Intern - Electrical Engineer, RF Heating Systems - Spring 2027",
-     "Devens, MA",
-     "https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-11-20",
-      "first_seen": ""
-     }
-    ],
-    [
-     "deff5f97-d48c-45fe-800b-55cc0f359568",
-     "Intern - R&D Multiphysics Simulation Intern  - Spring or Summer 2027",
-     "Somerville, MA",
-     "https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568",
-     "title_exclude",
-     "spring",
-     {
-      "posted": "2026-11-03",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
-  },
-  "TAE Technologies": {
-   "rows": [],
-   "n": 0
-  },
-  "Mach Industries": {
-   "rows": [
-    [
-     "4397035009",
-     "Spring 2027 Engineering Internship",
-     "Huntington Beach, California, United States; San Francisco, California, United States; San Luis Obispo, California, United States; Victorville, California, United States",
-     "https://job-boards.greenhouse.io/machindustries/jobs/4397035009",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-09-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4420623009",
-     "Summer 2027 Engineering Internship, Electrical",
-     "Huntington Beach, California, United States; San Francisco, California, United States",
-     "https://job-boards.greenhouse.io/machindustries/jobs/4420623009",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-25",
-      "first_seen": ""
-     }
-    ],
-    [
-     "4420626009",
-     "Summer 2027 Engineering Internship, Software/GNC",
-     "Huntington Beach, California, United States; San Francisco, California, United States",
-     "https://job-boards.greenhouse.io/machindustries/jobs/4420626009",
-     "title_exclude_unless",
-     "software",
-     {
-      "posted": "2026-09-25",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
-  },
-  "Harley-Davidson": {
-   "rows": [],
-   "n": 0
-  },
-  "Vaya Space": {
-   "rows": [],
-   "n": 0
-  },
-  "Black and Veatch": {
-   "rows": [
-    [
-     "1434100833",
-     "Structural Engineer Intern, Transmission Line (East Region)",
-     "Ann Arbor, MI, US",
-     "https://careers.bv.com/job/Ann-Arbor-Structural-Engineer-Intern%2C-Transmission-Line-%28East-Region%29-MI-48103/1434100833/",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1434101633",
-     "Structural Engineer Intern, Transmission Line (West Region)",
-     "Tualatin, OR, US",
-     "https://careers.bv.com/job/Tualatin-Structural-Engineer-Intern%2C-Transmission-Line-%28West-Region%29-OR/1434101633/",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1434101033",
-     "Structural Engineer Intern, Transmission Line (Central Region)",
-     "Overland Park, KS, US",
-     "https://careers.bv.com/job/Overland-Park-Structural-Engineer-Intern%2C-Transmission-Line-%28Central-Region%29-KS-66062/1434101033/",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-12-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1434103733",
-     "Structural Engineer Intern, Substation (East Region)",
-     "Cary, NC, US",
-     "https://careers.bv.com/job/Cary-Structural-Engineer-Intern%2C-Substation-%28East-Region%29-NC/1434103733/",
-     "title_exclude_unless",
-     "substation",
-     {
-      "posted": "2026-12-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1434103233",
-     "Structural Engineer Intern, Substation (West Region)",
-     "Greenwood Village, CO, US",
-     "https://careers.bv.com/job/Greenwood-Village-Structural-Engineer-Intern%2C-Substation-%28West-Region%29-CO-80110/1434103233/",
-     "title_exclude_unless",
-     "substation",
-     {
-      "posted": "2026-12-29",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1450985533",
-     "Civil Engineer Intern - Water (Oklahoma City)",
-     "Oklahoma City, OK, US",
-     "https://careers.bv.com/job/Oklahoma-City-Civil-Engineer-Intern-Water-%28Oklahoma-City%29-OK-73101/1450985533/",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-12-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1467495833",
-     "Civil Engineer Intern - Dams",
-     "Tampa, FL, US",
-     "https://careers.bv.com/job/Tampa-Civil-Engineer-Intern-Dams-FL-33601/1467495833/",
-     "title_exclude_unless",
-     "civil",
-     {
-      "posted": "2026-12-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1439142533",
-     "Structural Engineer Intern, Substation (Central Region)",
-     "Overland Park, KS, US",
-     "https://careers.bv.com/job/Overland-Park-Structural-Engineer-Intern%2C-Substation-%28Central-Region%29-KS-66062/1439142533/",
-     "title_exclude_unless",
-     "substation",
-     {
-      "posted": "2026-12-14",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 8
-  },
-  "Centrus Energy": {
-   "rows": [],
-   "n": 0
-  },
-  "SK hynix America": {
-   "rows": [],
-   "n": 0
-  },
   "Nevro": {
    "rows": [],
    "n": 0
-  },
-  "Venture Global": {
-   "rows": [],
-   "n": 0
-  },
-  "Voyager Technologies": {
-   "rows": [],
-   "n": 0
-  },
-  "DLR Group": {
-   "rows": [
-    [
-     "5441194008",
-     "Electrical Engineering Intern | Summer 2027 ",
-     "Minneapolis, Minnesota, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5441880008",
-     "Electrical Engineering Intern | Summer 2027 ",
-     "Cleveland, Ohio, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441880008",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5486589008",
-     "Electrical Engineering Intern | Summer 2027 ",
-     "Chicago, Illinois, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5486589008",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-11-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5486592008",
-     "Structural Engineering Intern | Summer 2027 ",
-     "Chicago, Illinois, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5486592008",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-11-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5441805008",
-     "Structural Engineering Intern | Summer 2027 ",
-     "Dallas, Texas, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ],
-    [
-     "5441213008",
-     "Structural Engineering Intern | Summer 2027 ",
-     "Minneapolis, Minnesota, United States",
-     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441213008",
-     "title_exclude_unless",
-     "structural",
-     {
-      "posted": "2026-10-01",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 6
-  },
-  "Relativity Space": {
-   "rows": [],
-   "n": 0
-  },
-  "Rocket Lab": {
-   "rows": [
-    [
-     "7990683003",
-     "Electrical Engineering Intern Summer 2027",
-     "Long Beach, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "7998598003",
-     "Electrical Engineering Intern Summer 2027",
-     "Pasadena, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-09-17",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8042094003",
-     "Ground Systems Engineering Intern Spring 2027",
-     "Middle River, MD",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/8042094003",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-11-02",
-      "first_seen": ""
-     }
-    ],
-    [
-     "8042031003",
-     "Quality Engineering Intern Spring 2027",
-     "Long Beach, CA",
-     "https://job-boards.greenhouse.io/rocketlab/jobs/8042031003",
-     "title_exclude",
-     "spring 2027",
-     {
-      "posted": "2026-10-29",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 4
-  },
-  "SpaceX": {
-   "rows": [],
-   "n": 0
-  },
-  "Archer Aviation": {
-   "rows": [],
-   "n": 0
-  },
-  "Epirus": {
-   "rows": [],
-   "n": 0
-  },
-  "Divergent": {
-   "rows": [
-    [
-     "5510181008",
-     "Summer 2027 Business Development (Aerospace & Defense) Intern",
-     "Washington, District of Columbia, United States",
-     "https://job-boards.greenhouse.io/divergent/jobs/5510181008",
-     "title_exclude_unless",
-     "business",
-     {
-      "posted": "2026-12-21",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
   },
   "Hermeus": {
    "rows": [
@@ -12986,6 +12538,331 @@
     ]
    ],
    "n": 12
+  },
+  "PsiQuantum": {
+   "rows": [],
+   "n": 0
+  },
+  "Re:Build": {
+   "rows": [
+    [
+     "4755765005",
+     "Environmental, Health & Safety (EHS) Co-Op",
+     "Rochester, NY",
+     "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4755765005",
+     "title_exclude_unless",
+     "health & safety",
+     {
+      "posted": "2026-11-18",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
+  },
+  "Bright Machines": {
+   "rows": [],
+   "n": 0
+  },
+  "Brimstone": {
+   "rows": [],
+   "n": 0
+  },
+  "Twelve": {
+   "rows": [],
+   "n": 0
+  },
+  "Continental": {
+   "rows": [],
+   "n": 0
+  },
+  "Graco": {
+   "rows": [
+    [
+     "/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
+     "Environment, Health and Safety (EHS) Data Analytics Intern",
+     "Dayton, Minnesota, USA (French Lake)",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
+     "title_exclude",
+     "analytics intern",
+     {
+      "posted": "2026-12-03",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
+     "Engineering Technician Intern",
+     "Dayton, Minnesota, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
+     "title_exclude",
+     "technician",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ],
+    [
+     "/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
+     "Electrical Engineering Intern",
+     "Dexter, Michigan, USA",
+     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
+  "Arkema": {
+   "rows": [],
+   "n": 0
+  },
+  "Peloton": {
+   "rows": [],
+   "n": 0
+  },
+  "Oura": {
+   "rows": [],
+   "n": 0
+  },
+  "AMETEK": {
+   "rows": [
+    [
+     "1460551600",
+     "Electrical Engineer Intern, Power Electronics",
+     "San Diego, CA, US, 92121",
+     "https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern%2C-Power-Electronics-CA-92121/1460551600/",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1452079200",
+     "Manufacturing Engineer Spring Intern",
+     "Aurora, IL, US, 60504",
+     "https://jobs.ametek.com/job/Aurora-Manufacturing-Engineer-Spring-Intern-IL-60504/1452079200/",
+     "title_exclude",
+     "spring",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1459933500",
+     "Winter Engineering Intern - Hamilton Precision Metals",
+     "Lancaster, PA, US, 17601",
+     "https://jobs.ametek.com/job/Lancaster-Winter-Engineering-Intern-Hamilton-Precision-Metals-PA-17601/1459933500/",
+     "title_exclude",
+     "winter",
+     {
+      "posted": "2026-12-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1420689600",
+     "AI Automation Intern",
+     "Orange, CA, US, 92865",
+     "https://jobs.ametek.com/job/Orange-AI-Automation-Intern-CA-92865/1420689600/",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-12-12",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1457785100",
+     "Winter Engineering Intern",
+     "Collegeville, PA, US, 19426",
+     "https://jobs.ametek.com/job/Collegeville-Winter-Engineering-Intern-PA-19426/1457785100/",
+     "title_exclude",
+     "winter",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1457438700",
+     "FPGA Engineering Intern",
+     "San Diego, CA, US, 92121",
+     "https://jobs.ametek.com/job/San-Diego-FPGA-Engineering-Intern-CA-92121/1457438700/",
+     "title_exclude_unless",
+     "fpga",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1457438800",
+     "Engineering Automation and AI Intern",
+     "San Diego, CA, US, 92121",
+     "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/",
+     "title_exclude_unless",
+     "ai",
+     {
+      "posted": "2026-12-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1438454000",
+     "Electrical Engineering Co-op - Summer 2027",
+     "Kent, OH, US, 44240",
+     "https://jobs.ametek.com/job/Kent-Electrical-Engineering-Co-op-Summer-2027-OH-44240/1438454000/",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-05",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1443124100",
+     "Electrical Engineering Intern - Summer 2027",
+     "Kent, OH, US, 44240",
+     "https://jobs.ametek.com/job/Kent-Electrical-Engineering-Intern-Summer-2027-OH-44240/1443124100/",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-12-20",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 9
+  },
+  "Fujifilm Diosynth": {
+   "rows": [],
+   "n": 0
+  },
+  "Cemex USA": {
+   "rows": [],
+   "n": 0
+  },
+  "Autodesk": {
+   "rows": [],
+   "n": 0
+  },
+  "Walt Disney Company": {
+   "rows": [],
+   "n": 0
+  },
+  "ENSCO": {
+   "rows": [],
+   "n": 0
+  },
+  "Kaiser Aluminum": {
+   "rows": [],
+   "n": 0
+  },
+  "QuidelOrtho": {
+   "rows": [],
+   "n": 0
+  },
+  "Varex Imaging": {
+   "rows": [],
+   "n": 0
+  },
+  "Relativity Space": {
+   "rows": [],
+   "n": 0
+  },
+  "Rocket Lab": {
+   "rows": [
+    [
+     "7990683003",
+     "Electrical Engineering Intern Summer 2027",
+     "Long Beach, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "7998598003",
+     "Electrical Engineering Intern Summer 2027",
+     "Pasadena, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8042094003",
+     "Ground Systems Engineering Intern Spring 2027",
+     "Middle River, MD",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/8042094003",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-11-02",
+      "first_seen": ""
+     }
+    ],
+    [
+     "8042031003",
+     "Quality Engineering Intern Spring 2027",
+     "Long Beach, CA",
+     "https://job-boards.greenhouse.io/rocketlab/jobs/8042031003",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-10-29",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 4
+  },
+  "SpaceX": {
+   "rows": [],
+   "n": 0
+  },
+  "Astra": {
+   "rows": [],
+   "n": 0
+  },
+  "Archer Aviation": {
+   "rows": [],
+   "n": 0
+  },
+  "Epirus": {
+   "rows": [],
+   "n": 0
+  },
+  "Divergent": {
+   "rows": [
+    [
+     "5510181008",
+     "Summer 2027 Business Development (Aerospace & Defense) Intern",
+     "Washington, District of Columbia, United States",
+     "https://job-boards.greenhouse.io/divergent/jobs/5510181008",
+     "title_exclude_unless",
+     "business",
+     {
+      "posted": "2026-12-21",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
   },
   "Skydio": {
    "rows": [
@@ -13932,10 +13809,6 @@
    "rows": [],
    "n": 0
   },
-  "PsiQuantum": {
-   "rows": [],
-   "n": 0
-  },
   "IonQ": {
    "rows": [],
    "n": 0
@@ -14005,23 +13878,6 @@
    "rows": [],
    "n": 0
   },
-  "Re:Build": {
-   "rows": [
-    [
-     "4755765005",
-     "Environmental, Health & Safety (EHS) Co-Op",
-     "Rochester, NY",
-     "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4755765005",
-     "title_exclude_unless",
-     "health & safety",
-     {
-      "posted": "2026-11-18",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 1
-  },
   "Formic": {
    "rows": [],
    "n": 0
@@ -14051,10 +13907,6 @@
    "rows": [],
    "n": 0
   },
-  "Bright Machines": {
-   "rows": [],
-   "n": 0
-  },
   "Kodiak Robotics": {
    "rows": [
     [
@@ -14071,6 +13923,10 @@
     ]
    ],
    "n": 1
+  },
+  "Torc Robotics": {
+   "rows": [],
+   "n": 0
   },
   "Ambi Robotics": {
    "rows": [],
@@ -14096,11 +13952,7 @@
    "rows": [],
    "n": 0
   },
-  "Brimstone": {
-   "rows": [],
-   "n": 0
-  },
-  "Twelve": {
+  "Xometry": {
    "rows": [],
    "n": 0
   },
@@ -14128,9 +13980,55 @@
    "rows": [],
    "n": 0
   },
+  "Kairos Power": {
+   "rows": [
+    [
+     "6123620004",
+     "Civil Engineering Internship - Summer 2027",
+     "Alameda, CA, Albuquerque, NM or Oak Ridge TN ",
+     "https://job-boards.greenhouse.io/kairospower/jobs/6123620004",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-07-23",
+      "first_seen": ""
+     }
+    ],
+    [
+     "6123657004",
+     "Electrical Engineering Internship - Summer 2027",
+     "Alameda, CA, Albuquerque, NM or Oak Ridge, TN ",
+     "https://job-boards.greenhouse.io/kairospower/jobs/6123657004",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-07-23",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 2
+  },
   "Valar Atomics": {
    "rows": [],
    "n": 0
+  },
+  "Pacific Fusion": {
+   "rows": [
+    [
+     "4505668009",
+     "Summer 2027 HPC/DevOps Engineering Intern",
+     "San Leandro, CA",
+     "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009",
+     "title_exclude",
+     "devops",
+     {
+      "posted": "2026-11-16",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 1
   },
   "Malta": {
    "rows": [],
@@ -14419,10 +14317,6 @@
    "rows": [],
    "n": 0
   },
-  "Continental": {
-   "rows": [],
-   "n": 0
-  },
   "Avery Dennison": {
    "rows": [],
    "n": 0
@@ -14431,46 +14325,13 @@
    "rows": [],
    "n": 0
   },
-  "Graco": {
-   "rows": [
-    [
-     "/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
-     "Environment, Health and Safety (EHS) Data Analytics Intern",
-     "Dayton, Minnesota, USA (French Lake)",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530",
-     "title_exclude",
-     "analytics intern",
-     {
-      "posted": "2026-12-03",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
-     "Engineering Technician Intern",
-     "Dayton, Minnesota, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145",
-     "title_exclude",
-     "technician",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ],
-    [
-     "/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
-     "Electrical Engineering Intern",
-     "Dexter, Michigan, USA",
-     "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 3
+  "Donaldson": {
+   "rows": [],
+   "n": 0
+  },
+  "Trojan Technologies": {
+   "rows": [],
+   "n": 0
   },
   "Fluence": {
    "rows": [],
@@ -14715,6 +14576,51 @@
    "rows": [],
    "n": 0
   },
+  "Commonwealth Fusion Systems": {
+   "rows": [
+    [
+     "7d1080e7-395c-41ea-b166-641094725747",
+     "Intern - Electrical Engineer - Spring 2027",
+     "Devens, MA",
+     "https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-11-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "a3a36962-1f34-40d3-b138-401b4e0c24e0",
+     "Intern - Electrical Engineer, RF Heating Systems - Spring 2027",
+     "Devens, MA",
+     "https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-11-20",
+      "first_seen": ""
+     }
+    ],
+    [
+     "deff5f97-d48c-45fe-800b-55cc0f359568",
+     "Intern - R&D Multiphysics Simulation Intern  - Spring or Summer 2027",
+     "Somerville, MA",
+     "https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568",
+     "title_exclude",
+     "spring",
+     {
+      "posted": "2026-11-03",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
+  },
+  "TAE Technologies": {
+   "rows": [],
+   "n": 0
+  },
   "Protolabs": {
    "rows": [],
    "n": 0
@@ -14722,6 +14628,47 @@
   "Neros": {
    "rows": [],
    "n": 0
+  },
+  "Mach Industries": {
+   "rows": [
+    [
+     "4397035009",
+     "Spring 2027 Engineering Internship",
+     "Huntington Beach, California, United States; San Francisco, California, United States; San Luis Obispo, California, United States; Victorville, California, United States",
+     "https://job-boards.greenhouse.io/machindustries/jobs/4397035009",
+     "title_exclude",
+     "spring 2027",
+     {
+      "posted": "2026-09-10",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4420623009",
+     "Summer 2027 Engineering Internship, Electrical",
+     "Huntington Beach, California, United States; San Francisco, California, United States",
+     "https://job-boards.greenhouse.io/machindustries/jobs/4420623009",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-09-25",
+      "first_seen": ""
+     }
+    ],
+    [
+     "4420626009",
+     "Summer 2027 Engineering Internship, Software/GNC",
+     "Huntington Beach, California, United States; San Francisco, California, United States",
+     "https://job-boards.greenhouse.io/machindustries/jobs/4420626009",
+     "title_exclude_unless",
+     "software",
+     {
+      "posted": "2026-09-25",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 3
   },
   "Chaos Industries": {
    "rows": [],
@@ -15137,6 +15084,10 @@
    "rows": [],
    "n": 0
   },
+  "Harley-Davidson": {
+   "rows": [],
+   "n": 0
+  },
   "Lear": {
    "rows": [],
    "n": 0
@@ -15159,10 +15110,6 @@
    "n": 1
   },
   "Eastman": {
-   "rows": [],
-   "n": 0
-  },
-  "Arkema": {
    "rows": [],
    "n": 0
   },
@@ -15678,10 +15625,10 @@
   "Skyworks": {
    "rows": [
     [
-     "1447657600",
-     "RF Design Automation & Validation Summer/Fall Co-Op (June - Dec '27)",
-     "Andover, MA, US, 01810",
-     "https://careers.skyworksinc.com/job/Andover-RF-Design-Automation-&-Validation-SummerFall-Co-Op-%28June-Dec-'27%29-MA-01810/1447657600/",
+     "1421247500",
+     "RF Module Design Engineer Co-op (Summer/Fall 2027)",
+     "Cedar Rapids, IA, US, 52411",
+     "https://careers.skyworksinc.com/job/Cedar-Rapids-RF-Module-Design-Engineer-Co-op-%28SummerFall-2027%29-IA-52411/1421247500/",
      "title_exclude_unless",
      "rf",
      {
@@ -15690,10 +15637,10 @@
      }
     ],
     [
-     "1421247500",
-     "RF Module Design Engineer Co-op (Summer/Fall 2027)",
-     "Cedar Rapids, IA, US, 52411",
-     "https://careers.skyworksinc.com/job/Cedar-Rapids-RF-Module-Design-Engineer-Co-op-%28SummerFall-2027%29-IA-52411/1421247500/",
+     "1447657600",
+     "RF Design Automation & Validation Summer/Fall Co-Op (June - Dec '27)",
+     "Andover, MA, US, 01810",
+     "https://careers.skyworksinc.com/job/Andover-RF-Design-Automation-&-Validation-SummerFall-Co-Op-%28June-Dec-'27%29-MA-01810/1447657600/",
      "title_exclude_unless",
      "rf",
      {
@@ -15750,6 +15697,10 @@
    "n": 0
   },
   "Oak Ridge": {
+   "rows": [],
+   "n": 0
+  },
+  "Vaya Space": {
    "rows": [],
    "n": 0
   },
@@ -15949,6 +15900,107 @@
     ]
    ],
    "n": 16
+  },
+  "Black and Veatch": {
+   "rows": [
+    [
+     "1434100833",
+     "Structural Engineer Intern, Transmission Line (East Region)",
+     "Ann Arbor, MI, US",
+     "https://careers.bv.com/job/Ann-Arbor-Structural-Engineer-Intern%2C-Transmission-Line-%28East-Region%29-MI-48103/1434100833/",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1434101633",
+     "Structural Engineer Intern, Transmission Line (West Region)",
+     "Tualatin, OR, US",
+     "https://careers.bv.com/job/Tualatin-Structural-Engineer-Intern%2C-Transmission-Line-%28West-Region%29-OR/1434101633/",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1434101033",
+     "Structural Engineer Intern, Transmission Line (Central Region)",
+     "Overland Park, KS, US",
+     "https://careers.bv.com/job/Overland-Park-Structural-Engineer-Intern%2C-Transmission-Line-%28Central-Region%29-KS-66062/1434101033/",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-12-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1434103733",
+     "Structural Engineer Intern, Substation (East Region)",
+     "Cary, NC, US",
+     "https://careers.bv.com/job/Cary-Structural-Engineer-Intern%2C-Substation-%28East-Region%29-NC/1434103733/",
+     "title_exclude_unless",
+     "substation",
+     {
+      "posted": "2026-12-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1434103233",
+     "Structural Engineer Intern, Substation (West Region)",
+     "Greenwood Village, CO, US",
+     "https://careers.bv.com/job/Greenwood-Village-Structural-Engineer-Intern%2C-Substation-%28West-Region%29-CO-80110/1434103233/",
+     "title_exclude_unless",
+     "substation",
+     {
+      "posted": "2026-12-29",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1450985533",
+     "Civil Engineer Intern - Water (Oklahoma City)",
+     "Oklahoma City, OK, US",
+     "https://careers.bv.com/job/Oklahoma-City-Civil-Engineer-Intern-Water-%28Oklahoma-City%29-OK-73101/1450985533/",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-21",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1467495833",
+     "Civil Engineer Intern - Dams",
+     "Tampa, FL, US",
+     "https://careers.bv.com/job/Tampa-Civil-Engineer-Intern-Dams-FL-33601/1467495833/",
+     "title_exclude_unless",
+     "civil",
+     {
+      "posted": "2026-12-17",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1439142533",
+     "Structural Engineer Intern, Substation (Central Region)",
+     "Overland Park, KS, US",
+     "https://careers.bv.com/job/Overland-Park-Structural-Engineer-Intern%2C-Substation-%28Central-Region%29-KS-66062/1439142533/",
+     "title_exclude_unless",
+     "substation",
+     {
+      "posted": "2026-12-14",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 8
   },
   "Terracon": {
    "rows": [
@@ -16911,6 +16963,10 @@
    ],
    "n": 4
   },
+  "Centrus Energy": {
+   "rows": [],
+   "n": 0
+  },
   "Terumo": {
    "rows": [],
    "n": 0
@@ -17058,11 +17114,7 @@
    ],
    "n": 8
   },
-  "Peloton": {
-   "rows": [],
-   "n": 0
-  },
-  "Oura": {
+  "SK hynix America": {
    "rows": [],
    "n": 0
   },
@@ -17215,119 +17267,6 @@
    ],
    "n": 9
   },
-  "AMETEK": {
-   "rows": [
-    [
-     "1460551600",
-     "Electrical Engineer Intern, Power Electronics",
-     "San Diego, CA, US, 92121",
-     "https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern%2C-Power-Electronics-CA-92121/1460551600/",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-21",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1452079200",
-     "Manufacturing Engineer Spring Intern",
-     "Aurora, IL, US, 60504",
-     "https://jobs.ametek.com/job/Aurora-Manufacturing-Engineer-Spring-Intern-IL-60504/1452079200/",
-     "title_exclude",
-     "spring",
-     {
-      "posted": "2026-12-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1459933500",
-     "Winter Engineering Intern - Hamilton Precision Metals",
-     "Lancaster, PA, US, 17601",
-     "https://jobs.ametek.com/job/Lancaster-Winter-Engineering-Intern-Hamilton-Precision-Metals-PA-17601/1459933500/",
-     "title_exclude",
-     "winter",
-     {
-      "posted": "2026-12-18",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1420689600",
-     "AI Automation Intern",
-     "Orange, CA, US, 92865",
-     "https://jobs.ametek.com/job/Orange-AI-Automation-Intern-CA-92865/1420689600/",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-12-12",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1457785100",
-     "Winter Engineering Intern",
-     "Collegeville, PA, US, 19426",
-     "https://jobs.ametek.com/job/Collegeville-Winter-Engineering-Intern-PA-19426/1457785100/",
-     "title_exclude",
-     "winter",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1457438700",
-     "FPGA Engineering Intern",
-     "San Diego, CA, US, 92121",
-     "https://jobs.ametek.com/job/San-Diego-FPGA-Engineering-Intern-CA-92121/1457438700/",
-     "title_exclude_unless",
-     "fpga",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1457438800",
-     "Engineering Automation and AI Intern",
-     "San Diego, CA, US, 92121",
-     "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/",
-     "title_exclude_unless",
-     "ai",
-     {
-      "posted": "2026-12-10",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1438454000",
-     "Electrical Engineering Co-op - Summer 2027",
-     "Kent, OH, US, 44240",
-     "https://jobs.ametek.com/job/Kent-Electrical-Engineering-Co-op-Summer-2027-OH-44240/1438454000/",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-05",
-      "first_seen": ""
-     }
-    ],
-    [
-     "1443124100",
-     "Electrical Engineering Intern - Summer 2027",
-     "Kent, OH, US, 44240",
-     "https://jobs.ametek.com/job/Kent-Electrical-Engineering-Intern-Summer-2027-OH-44240/1443124100/",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-20",
-      "first_seen": ""
-     }
-    ]
-   ],
-   "n": 9
-  },
   "Nucor": {
    "rows": [
     [
@@ -17355,24 +17294,24 @@
      }
     ],
     [
-     "1435727400",
-     "NTP Decatur - Summer 2027 Electrical Engineer Internship",
-     "Decatur, AL, US, 35601",
-     "https://jobs.nucor.com/job/Decatur-NTP-Decatur-Summer-2027-Electrical-Engineer-Internship-AL-35601/1435727400/",
-     "title_exclude_unless",
-     "electrical",
-     {
-      "posted": "2026-12-22",
-      "first_seen": ""
-     }
-    ],
-    [
      "1453154300",
      "Structural Engineer Intern",
      "Rock Hill, SC, US, 29730",
      "https://jobs.nucor.com/job/Rock-Hill-Structural-Engineer-Intern-SC-29730/1453154300/",
      "title_exclude_unless",
      "structural",
+     {
+      "posted": "2026-12-22",
+      "first_seen": ""
+     }
+    ],
+    [
+     "1435727400",
+     "NTP Decatur - Summer 2027 Electrical Engineer Internship",
+     "Decatur, AL, US, 35601",
+     "https://jobs.nucor.com/job/Decatur-NTP-Decatur-Summer-2027-Electrical-Engineer-Internship-AL-35601/1435727400/",
+     "title_exclude_unless",
+     "electrical",
      {
       "posted": "2026-12-22",
       "first_seen": ""
@@ -17496,10 +17435,6 @@
    "n": 0
   },
   "Dentsply Sirona": {
-   "rows": [],
-   "n": 0
-  },
-  "Fujifilm Diosynth": {
    "rows": [],
    "n": 0
   },
@@ -18708,14 +18643,6 @@
    "rows": [],
    "n": 0
   },
-  "Cemex USA": {
-   "rows": [],
-   "n": 0
-  },
-  "Autodesk": {
-   "rows": [],
-   "n": 0
-  },
   "Komatsu America": {
    "rows": [
     [
@@ -18993,7 +18920,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "first_seen": ""
      }
     ],
@@ -19005,7 +18932,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-09",
+      "posted": "2026-12-10",
       "first_seen": ""
      }
     ],
@@ -19017,7 +18944,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-08",
+      "posted": "2026-12-09",
       "first_seen": ""
      }
     ],
@@ -19029,7 +18956,7 @@
      "title_exclude",
      "sales",
      {
-      "posted": "2026-12-08",
+      "posted": "2026-12-09",
       "first_seen": ""
      }
     ],
@@ -19041,7 +18968,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "first_seen": ""
      }
     ],
@@ -19053,7 +18980,7 @@
      "title_exclude",
      "technician",
      {
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "first_seen": ""
      }
     ],
@@ -19065,7 +18992,7 @@
      "title_exclude_unless",
      "construction",
      {
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "first_seen": ""
      }
     ],
@@ -19077,7 +19004,7 @@
      "title_exclude_unless",
      "construction",
      {
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "first_seen": ""
      }
     ],
@@ -19732,7 +19659,15 @@
    ],
    "n": 62
   },
+  "Talen Energy": {
+   "rows": [],
+   "n": 0
+  },
   "Expand Energy": {
+   "rows": [],
+   "n": 0
+  },
+  "Venture Global": {
    "rows": [],
    "n": 0
   },
@@ -19758,10 +19693,6 @@
    "n": 1
   },
   "J.S. Held": {
-   "rows": [],
-   "n": 0
-  },
-  "Walt Disney Company": {
    "rows": [],
    "n": 0
   },
@@ -19875,6 +19806,10 @@
    "rows": [],
    "n": 0
   },
+  "Voyager Technologies": {
+   "rows": [],
+   "n": 0
+  },
   "Starfish Space": {
    "rows": [
     [
@@ -19912,19 +19847,11 @@
    "rows": [],
    "n": 0
   },
-  "ENSCO": {
-   "rows": [],
-   "n": 0
-  },
   "Skyryse": {
    "rows": [],
    "n": 0
   },
   "Stratolaunch": {
-   "rows": [],
-   "n": 0
-  },
-  "Kaiser Aluminum": {
    "rows": [],
    "n": 0
   },
@@ -20126,10 +20053,10 @@
      }
     ],
     [
-     "8827635002",
+     "8827599002",
      "Technical Intern, Structural Engineering Summer 2027",
-     "Los Angeles, California, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8827635002?gh_jid=8827635002",
+     "Denver, Colorado, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8827599002?gh_jid=8827599002",
      "title_exclude_unless",
      "structural",
      {
@@ -20138,10 +20065,10 @@
      }
     ],
     [
-     "8827599002",
+     "8827635002",
      "Technical Intern, Structural Engineering Summer 2027",
-     "Denver, Colorado, United States",
-     "https://www.sgh.com/careers/job-openings/view-job/8827599002?gh_jid=8827599002",
+     "Los Angeles, California, United States",
+     "https://www.sgh.com/careers/job-openings/view-job/8827635002?gh_jid=8827635002",
      "title_exclude_unless",
      "structural",
      {
@@ -20443,11 +20370,7 @@
    "rows": [],
    "n": 0
   },
-  "QuidelOrtho": {
-   "rows": [],
-   "n": 0
-  },
-  "Varex Imaging": {
+  "Sulzer": {
    "rows": [],
    "n": 0
   },
@@ -20813,6 +20736,83 @@
     ]
    ],
    "n": 2
+  },
+  "DLR Group": {
+   "rows": [
+    [
+     "5441194008",
+     "Electrical Engineering Intern | Summer 2027 ",
+     "Minneapolis, Minnesota, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5441880008",
+     "Electrical Engineering Intern | Summer 2027 ",
+     "Cleveland, Ohio, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441880008",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5486589008",
+     "Electrical Engineering Intern | Summer 2027 ",
+     "Chicago, Illinois, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5486589008",
+     "title_exclude_unless",
+     "electrical",
+     {
+      "posted": "2026-11-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5486592008",
+     "Structural Engineering Intern | Summer 2027 ",
+     "Chicago, Illinois, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5486592008",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-11-18",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5441805008",
+     "Structural Engineering Intern | Summer 2027 ",
+     "Dallas, Texas, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ],
+    [
+     "5441213008",
+     "Structural Engineering Intern | Summer 2027 ",
+     "Minneapolis, Minnesota, United States",
+     "https://job-boards.greenhouse.io/dlrgroup/jobs/5441213008",
+     "title_exclude_unless",
+     "structural",
+     {
+      "posted": "2026-10-01",
+      "first_seen": ""
+     }
+    ]
+   ],
+   "n": 6
   }
  }
 }
